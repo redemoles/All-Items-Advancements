@@ -1,7 +1,7 @@
 # 💎 All Items Advancements
 
 **All Items Advancements** is a datapack playable in **singleplayer** and **multiplayer**, with or without opponents.
-It groups all collectible items, enchantments, and potions in 13 different categories.
+It groups all obtainable items, enchantments and potions into 13 different categories.
 
 ![Woods collection](https://cdn.modrinth.com/data/cached_images/a558dfca9bdbac4e664a3f783f208d1a38e8a8ea.png)
 ### 📌 The 3 commands you need to know:

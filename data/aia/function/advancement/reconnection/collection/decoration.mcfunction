@@ -1,7 +1,7 @@
 
-#> aia:in_game/players_settings/reconnect/advancement/collection/decoration
+#> aia:advancement/reconnection/collection/decoration
 #
-# @within			aia:in_game/players_settings/reconnect/advancement/
+# @within			aia:advancement/reconnection/advancement/
 #
 #
 # @description		Liste des items à actualiser
@@ -61,8 +61,10 @@ execute if entity @p[tag=aia.temp,advancements={aia:decoration/pitcher_plant=fal
 execute if entity @p[tag=aia.temp,advancements={aia:decoration/pitcher_pod=false}] if score @s aia.data.item.pitcher_pod matches 1 run advancement grant @p[tag=aia.temp] only aia:decoration/pitcher_pod
 execute if entity @p[tag=aia.temp,advancements={aia:decoration/podzol=false}] if score @s aia.data.item.podzol matches 1 run advancement grant @p[tag=aia.temp] only aia:decoration/podzol
 execute if entity @p[tag=aia.temp,advancements={aia:decoration/poppy=false}] if score @s aia.data.item.poppy matches 1 run advancement grant @p[tag=aia.temp] only aia:decoration/poppy
+execute if entity @p[tag=aia.temp,advancements={aia:decoration/red_shrub=false}] if score @s aia.data.item.red_shrub matches 1 run advancement grant @p[tag=aia.temp] only aia:decoration/red_shrub
 execute if entity @p[tag=aia.temp,advancements={aia:decoration/red_tulip=false}] if score @s aia.data.item.red_tulip matches 1 run advancement grant @p[tag=aia.temp] only aia:decoration/red_tulip
 execute if entity @p[tag=aia.temp,advancements={aia:decoration/rose_bush=false}] if score @s aia.data.item.rose_bush matches 1 run advancement grant @p[tag=aia.temp] only aia:decoration/rose_bush
+execute if entity @p[tag=aia.temp,advancements={aia:decoration/shelf_mushroom=false}] if score @s aia.data.item.shelf_mushroom matches 1 run advancement grant @p[tag=aia.temp] only aia:decoration/shelf_mushroom
 execute if entity @p[tag=aia.temp,advancements={aia:decoration/short_dry_grass=false}] if score @s aia.data.item.short_dry_grass matches 1 run advancement grant @p[tag=aia.temp] only aia:decoration/short_dry_grass
 execute if entity @p[tag=aia.temp,advancements={aia:decoration/short_grass=false}] if score @s aia.data.item.short_grass matches 1 run advancement grant @p[tag=aia.temp] only aia:decoration/short_grass
 execute if entity @p[tag=aia.temp,advancements={aia:decoration/sniffer_egg=false}] if score @s aia.data.item.sniffer_egg matches 1 run advancement grant @p[tag=aia.temp] only aia:decoration/sniffer_egg
@@ -72,6 +74,7 @@ execute if entity @p[tag=aia.temp,advancements={aia:decoration/snowball=false}] 
 execute if entity @p[tag=aia.temp,advancements={aia:decoration/sunflower=false}] if score @s aia.data.item.sunflower matches 1 run advancement grant @p[tag=aia.temp] only aia:decoration/sunflower
 execute if entity @p[tag=aia.temp,advancements={aia:decoration/suspicious_gravel=false}] if score @s aia.data.item.suspicious_gravel matches 1 run advancement grant @p[tag=aia.temp] only aia:decoration/suspicious_gravel
 execute if entity @p[tag=aia.temp,advancements={aia:decoration/suspicious_sand=false}] if score @s aia.data.item.suspicious_sand matches 1 run advancement grant @p[tag=aia.temp] only aia:decoration/suspicious_sand
+execute if entity @p[tag=aia.temp,advancements={aia:decoration/straw_bed=false}] if score @s aia.data.item.straw_bed matches 1 run advancement grant @p[tag=aia.temp] only aia:decoration/straw_bed
 execute if entity @p[tag=aia.temp,advancements={aia:decoration/tall_dry_grass=false}] if score @s aia.data.item.tall_dry_grass matches 1 run advancement grant @p[tag=aia.temp] only aia:decoration/tall_dry_grass
 execute if entity @p[tag=aia.temp,advancements={aia:decoration/tall_grass=false}] if score @s aia.data.item.tall_grass matches 1 run advancement grant @p[tag=aia.temp] only aia:decoration/tall_grass
 execute if entity @p[tag=aia.temp,advancements={aia:decoration/torch=false}] if score @s aia.data.item.torch matches 1 run advancement grant @p[tag=aia.temp] only aia:decoration/torch

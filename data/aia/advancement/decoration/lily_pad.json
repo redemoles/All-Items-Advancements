@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:decoration/firefly_bush",
+	"parent": "aia:decoration/shelf_mushroom",
 	"rewards": {
 		"function": "aia:advancement/item/lily_pad"
 	}

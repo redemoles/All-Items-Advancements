@@ -4,5 +4,5 @@
 			"trigger": "minecraft:impossible"
 		}
 	},
-	"parent": "aia:_root_08"
+	"parent": "aia:_root_08_ocean"
 }

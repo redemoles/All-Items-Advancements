@@ -1,8 +1,0 @@
-{
-	"criteria": {
-		"gamemode": {
-			"trigger": "minecraft:location"
-		}
-	},
-	"parent": "aia:colored_blocks/black_wool"
-}

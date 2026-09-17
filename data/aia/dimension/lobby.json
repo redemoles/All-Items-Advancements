@@ -3,7 +3,7 @@
     "generator": {
         "type": "minecraft:flat",
         "settings": {
-            "biome": "aia:lobby",
+            "biome": "minecraft:plains",
             "lakes": false,
             "features": false,
             "layers": [

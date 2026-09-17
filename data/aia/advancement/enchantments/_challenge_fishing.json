@@ -16,15 +16,19 @@
 		"announce_to_chat": false,
 		"hidden": false
 	},
-	"parent": "aia:_root_12",
+	"parent": "aia:_root_12_enchantments",
 	"criteria": {
 		"luck_of_the_sea_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/luck_of_the_sea_1": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/luck_of_the_sea_1": true
+							}
 						}
 					}
 				}
@@ -33,10 +37,14 @@
 		"luck_of_the_sea_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/luck_of_the_sea_2": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/luck_of_the_sea_2": true
+							}
 						}
 					}
 				}
@@ -45,10 +53,14 @@
 		"luck_of_the_sea_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/luck_of_the_sea_3": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/luck_of_the_sea_3": true
+							}
 						}
 					}
 				}
@@ -57,10 +69,14 @@
 		"lure_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/lure_1": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/lure_1": true
+							}
 						}
 					}
 				}
@@ -69,10 +85,14 @@
 		"lure_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/lure_2": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/lure_2": true
+							}
 						}
 					}
 				}
@@ -81,10 +101,14 @@
 		"lure_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/lure_3": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/lure_3": true
+							}
 						}
 					}
 				}

@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "decorated_pot"
+		},
+		"title": {
+			"text": "Decorated Pot",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"decorated_pot"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:miscellaneous/_challenge_sherd",
+	"rewards": {
+		"function": "aia:advancement/item/decorated_pot"
+	}
+}

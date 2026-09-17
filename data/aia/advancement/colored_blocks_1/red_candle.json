@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "red_candle"
+		},
+		"title": {
+			"text": "Red Candle",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"red_candle"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:colored_blocks_1/orange_candle",
+	"rewards": {
+		"function": "aia:advancement/item/red_candle"
+	}
+}

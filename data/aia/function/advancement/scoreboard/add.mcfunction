@@ -7,6 +7,7 @@
 # @description		Création des objectifs par item et collection
 #
 
+scoreboard objectives add aia.data.item.abandoned_camp_map dummy
 scoreboard objectives add aia.data.item.acacia_boat dummy
 scoreboard objectives add aia.data.item.acacia_button dummy
 scoreboard objectives add aia.data.item.acacia_chest_boat dummy
@@ -103,6 +104,9 @@ scoreboard objectives add aia.data.item.black_candle dummy
 scoreboard objectives add aia.data.item.black_carpet dummy
 scoreboard objectives add aia.data.item.black_concrete dummy
 scoreboard objectives add aia.data.item.black_concrete_powder dummy
+scoreboard objectives add aia.data.item.black_concrete_slab dummy
+scoreboard objectives add aia.data.item.black_concrete_stairs dummy
+scoreboard objectives add aia.data.item.black_cushion dummy
 scoreboard objectives add aia.data.item.black_dye dummy
 scoreboard objectives add aia.data.item.black_glazed_terracotta dummy
 scoreboard objectives add aia.data.item.black_harness dummy
@@ -111,6 +115,8 @@ scoreboard objectives add aia.data.item.black_stained_glass dummy
 scoreboard objectives add aia.data.item.black_stained_glass_pane dummy
 scoreboard objectives add aia.data.item.black_terracotta dummy
 scoreboard objectives add aia.data.item.black_wool dummy
+scoreboard objectives add aia.data.item.black_wool_slab dummy
+scoreboard objectives add aia.data.item.black_wool_stairs dummy
 scoreboard objectives add aia.data.item.blackstone dummy
 scoreboard objectives add aia.data.item.blackstone_slab dummy
 scoreboard objectives add aia.data.item.blackstone_stairs dummy
@@ -126,6 +132,9 @@ scoreboard objectives add aia.data.item.blue_candle dummy
 scoreboard objectives add aia.data.item.blue_carpet dummy
 scoreboard objectives add aia.data.item.blue_concrete dummy
 scoreboard objectives add aia.data.item.blue_concrete_powder dummy
+scoreboard objectives add aia.data.item.blue_concrete_slab dummy
+scoreboard objectives add aia.data.item.blue_concrete_stairs dummy
+scoreboard objectives add aia.data.item.blue_cushion dummy
 scoreboard objectives add aia.data.item.blue_dye dummy
 scoreboard objectives add aia.data.item.blue_egg dummy
 scoreboard objectives add aia.data.item.blue_glazed_terracotta dummy
@@ -137,6 +146,8 @@ scoreboard objectives add aia.data.item.blue_stained_glass dummy
 scoreboard objectives add aia.data.item.blue_stained_glass_pane dummy
 scoreboard objectives add aia.data.item.blue_terracotta dummy
 scoreboard objectives add aia.data.item.blue_wool dummy
+scoreboard objectives add aia.data.item.blue_wool_slab dummy
+scoreboard objectives add aia.data.item.blue_wool_stairs dummy
 scoreboard objectives add aia.data.item.bolt_armor_trim_smithing_template dummy
 scoreboard objectives add aia.data.item.bone dummy
 scoreboard objectives add aia.data.item.bone_block dummy
@@ -165,6 +176,9 @@ scoreboard objectives add aia.data.item.brown_candle dummy
 scoreboard objectives add aia.data.item.brown_carpet dummy
 scoreboard objectives add aia.data.item.brown_concrete dummy
 scoreboard objectives add aia.data.item.brown_concrete_powder dummy
+scoreboard objectives add aia.data.item.brown_concrete_slab dummy
+scoreboard objectives add aia.data.item.brown_concrete_stairs dummy
+scoreboard objectives add aia.data.item.brown_cushion dummy
 scoreboard objectives add aia.data.item.brown_dye dummy
 scoreboard objectives add aia.data.item.brown_egg dummy
 scoreboard objectives add aia.data.item.brown_glazed_terracotta dummy
@@ -176,12 +190,17 @@ scoreboard objectives add aia.data.item.brown_stained_glass dummy
 scoreboard objectives add aia.data.item.brown_stained_glass_pane dummy
 scoreboard objectives add aia.data.item.brown_terracotta dummy
 scoreboard objectives add aia.data.item.brown_wool dummy
+scoreboard objectives add aia.data.item.brown_wool_slab dummy
+scoreboard objectives add aia.data.item.brown_wool_stairs dummy
 scoreboard objectives add aia.data.item.brush dummy
 scoreboard objectives add aia.data.item.bubble_coral dummy
 scoreboard objectives add aia.data.item.bubble_coral_block dummy
 scoreboard objectives add aia.data.item.bubble_coral_fan dummy
 scoreboard objectives add aia.data.item.bucket dummy
 scoreboard objectives add aia.data.item.bundle dummy
+scoreboard objectives add aia.data.item.buried_ancient_city_map dummy
+scoreboard objectives add aia.data.item.buried_mineshaft_map dummy
+scoreboard objectives add aia.data.item.buried_treasure_map dummy
 scoreboard objectives add aia.data.item.burn_pottery_sherd dummy
 scoreboard objectives add aia.data.item.bush dummy
 scoreboard objectives add aia.data.item.cactus dummy
@@ -224,6 +243,7 @@ scoreboard objectives add aia.data.item.chest_minecart dummy
 scoreboard objectives add aia.data.item.chicken dummy
 scoreboard objectives add aia.data.item.chipped_anvil dummy
 scoreboard objectives add aia.data.item.chiseled_bookshelf dummy
+scoreboard objectives add aia.data.item.chiseled_cinnabar dummy
 scoreboard objectives add aia.data.item.chiseled_copper dummy
 scoreboard objectives add aia.data.item.chiseled_deepslate dummy
 scoreboard objectives add aia.data.item.chiseled_nether_bricks dummy
@@ -233,10 +253,19 @@ scoreboard objectives add aia.data.item.chiseled_red_sandstone dummy
 scoreboard objectives add aia.data.item.chiseled_resin_bricks dummy
 scoreboard objectives add aia.data.item.chiseled_sandstone dummy
 scoreboard objectives add aia.data.item.chiseled_stone_bricks dummy
+scoreboard objectives add aia.data.item.chiseled_sulfur dummy
 scoreboard objectives add aia.data.item.chiseled_tuff dummy
 scoreboard objectives add aia.data.item.chiseled_tuff_bricks dummy
 scoreboard objectives add aia.data.item.chorus_flower dummy
 scoreboard objectives add aia.data.item.chorus_fruit dummy
+scoreboard objectives add aia.data.item.cinnabar dummy
+scoreboard objectives add aia.data.item.cinnabar_brick_slab dummy
+scoreboard objectives add aia.data.item.cinnabar_brick_stairs dummy
+scoreboard objectives add aia.data.item.cinnabar_brick_wall dummy
+scoreboard objectives add aia.data.item.cinnabar_bricks dummy
+scoreboard objectives add aia.data.item.cinnabar_slab dummy
+scoreboard objectives add aia.data.item.cinnabar_stairs dummy
+scoreboard objectives add aia.data.item.cinnabar_wall dummy
 scoreboard objectives add aia.data.item.clay dummy
 scoreboard objectives add aia.data.item.clay_ball dummy
 scoreboard objectives add aia.data.item.clock dummy
@@ -340,6 +369,9 @@ scoreboard objectives add aia.data.item.cyan_candle dummy
 scoreboard objectives add aia.data.item.cyan_carpet dummy
 scoreboard objectives add aia.data.item.cyan_concrete dummy
 scoreboard objectives add aia.data.item.cyan_concrete_powder dummy
+scoreboard objectives add aia.data.item.cyan_concrete_slab dummy
+scoreboard objectives add aia.data.item.cyan_concrete_stairs dummy
+scoreboard objectives add aia.data.item.cyan_cushion dummy
 scoreboard objectives add aia.data.item.cyan_dye dummy
 scoreboard objectives add aia.data.item.cyan_glazed_terracotta dummy
 scoreboard objectives add aia.data.item.cyan_harness dummy
@@ -348,6 +380,8 @@ scoreboard objectives add aia.data.item.cyan_stained_glass dummy
 scoreboard objectives add aia.data.item.cyan_stained_glass_pane dummy
 scoreboard objectives add aia.data.item.cyan_terracotta dummy
 scoreboard objectives add aia.data.item.cyan_wool dummy
+scoreboard objectives add aia.data.item.cyan_wool_slab dummy
+scoreboard objectives add aia.data.item.cyan_wool_stairs dummy
 scoreboard objectives add aia.data.item.damaged_anvil dummy
 scoreboard objectives add aia.data.item.dandelion dummy
 scoreboard objectives add aia.data.item.danger_pottery_sherd dummy
@@ -407,6 +441,8 @@ scoreboard objectives add aia.data.item.deepslate_tile_slab dummy
 scoreboard objectives add aia.data.item.deepslate_tile_stairs dummy
 scoreboard objectives add aia.data.item.deepslate_tile_wall dummy
 scoreboard objectives add aia.data.item.deepslate_tiles dummy
+scoreboard objectives add aia.data.item.desert_pyramid_map dummy
+scoreboard objectives add aia.data.item.desert_village_map dummy
 scoreboard objectives add aia.data.item.detector_rail dummy
 scoreboard objectives add aia.data.item.diamond dummy
 scoreboard objectives add aia.data.item.diamond_axe dummy
@@ -547,6 +583,9 @@ scoreboard objectives add aia.data.item.gray_candle dummy
 scoreboard objectives add aia.data.item.gray_carpet dummy
 scoreboard objectives add aia.data.item.gray_concrete dummy
 scoreboard objectives add aia.data.item.gray_concrete_powder dummy
+scoreboard objectives add aia.data.item.gray_concrete_slab dummy
+scoreboard objectives add aia.data.item.gray_concrete_stairs dummy
+scoreboard objectives add aia.data.item.gray_cushion dummy
 scoreboard objectives add aia.data.item.gray_dye dummy
 scoreboard objectives add aia.data.item.gray_glazed_terracotta dummy
 scoreboard objectives add aia.data.item.gray_harness dummy
@@ -555,6 +594,8 @@ scoreboard objectives add aia.data.item.gray_stained_glass dummy
 scoreboard objectives add aia.data.item.gray_stained_glass_pane dummy
 scoreboard objectives add aia.data.item.gray_terracotta dummy
 scoreboard objectives add aia.data.item.gray_wool dummy
+scoreboard objectives add aia.data.item.gray_wool_slab dummy
+scoreboard objectives add aia.data.item.gray_wool_stairs dummy
 scoreboard objectives add aia.data.item.green_banner dummy
 scoreboard objectives add aia.data.item.green_bed dummy
 scoreboard objectives add aia.data.item.green_bundle dummy
@@ -562,6 +603,9 @@ scoreboard objectives add aia.data.item.green_candle dummy
 scoreboard objectives add aia.data.item.green_carpet dummy
 scoreboard objectives add aia.data.item.green_concrete dummy
 scoreboard objectives add aia.data.item.green_concrete_powder dummy
+scoreboard objectives add aia.data.item.green_concrete_slab dummy
+scoreboard objectives add aia.data.item.green_concrete_stairs dummy
+scoreboard objectives add aia.data.item.green_cushion dummy
 scoreboard objectives add aia.data.item.green_dye dummy
 scoreboard objectives add aia.data.item.green_glazed_terracotta dummy
 scoreboard objectives add aia.data.item.green_harness dummy
@@ -570,6 +614,8 @@ scoreboard objectives add aia.data.item.green_stained_glass dummy
 scoreboard objectives add aia.data.item.green_stained_glass_pane dummy
 scoreboard objectives add aia.data.item.green_terracotta dummy
 scoreboard objectives add aia.data.item.green_wool dummy
+scoreboard objectives add aia.data.item.green_wool_slab dummy
+scoreboard objectives add aia.data.item.green_wool_stairs dummy
 scoreboard objectives add aia.data.item.grindstone dummy
 scoreboard objectives add aia.data.item.gunpowder dummy
 scoreboard objectives add aia.data.item.guster_banner_pattern dummy
@@ -621,6 +667,7 @@ scoreboard objectives add aia.data.item.jungle_boat dummy
 scoreboard objectives add aia.data.item.jungle_button dummy
 scoreboard objectives add aia.data.item.jungle_chest_boat dummy
 scoreboard objectives add aia.data.item.jungle_door dummy
+scoreboard objectives add aia.data.item.jungle_pyramid_map dummy
 scoreboard objectives add aia.data.item.jungle_fence dummy
 scoreboard objectives add aia.data.item.jungle_fence_gate dummy
 scoreboard objectives add aia.data.item.jungle_hanging_sign dummy
@@ -661,6 +708,9 @@ scoreboard objectives add aia.data.item.light_blue_candle dummy
 scoreboard objectives add aia.data.item.light_blue_carpet dummy
 scoreboard objectives add aia.data.item.light_blue_concrete dummy
 scoreboard objectives add aia.data.item.light_blue_concrete_powder dummy
+scoreboard objectives add aia.data.item.light_blue_concrete_slab dummy
+scoreboard objectives add aia.data.item.light_blue_concrete_stairs dummy
+scoreboard objectives add aia.data.item.light_blue_cushion dummy
 scoreboard objectives add aia.data.item.light_blue_dye dummy
 scoreboard objectives add aia.data.item.light_blue_glazed_terracotta dummy
 scoreboard objectives add aia.data.item.light_blue_harness dummy
@@ -669,6 +719,8 @@ scoreboard objectives add aia.data.item.light_blue_stained_glass dummy
 scoreboard objectives add aia.data.item.light_blue_stained_glass_pane dummy
 scoreboard objectives add aia.data.item.light_blue_terracotta dummy
 scoreboard objectives add aia.data.item.light_blue_wool dummy
+scoreboard objectives add aia.data.item.light_blue_wool_slab dummy
+scoreboard objectives add aia.data.item.light_blue_wool_stairs dummy
 scoreboard objectives add aia.data.item.light_gray_banner dummy
 scoreboard objectives add aia.data.item.light_gray_bed dummy
 scoreboard objectives add aia.data.item.light_gray_bundle dummy
@@ -676,6 +728,9 @@ scoreboard objectives add aia.data.item.light_gray_candle dummy
 scoreboard objectives add aia.data.item.light_gray_carpet dummy
 scoreboard objectives add aia.data.item.light_gray_concrete dummy
 scoreboard objectives add aia.data.item.light_gray_concrete_powder dummy
+scoreboard objectives add aia.data.item.light_gray_concrete_slab dummy
+scoreboard objectives add aia.data.item.light_gray_concrete_stairs dummy
+scoreboard objectives add aia.data.item.light_gray_cushion dummy
 scoreboard objectives add aia.data.item.light_gray_dye dummy
 scoreboard objectives add aia.data.item.light_gray_glazed_terracotta dummy
 scoreboard objectives add aia.data.item.light_gray_harness dummy
@@ -684,6 +739,8 @@ scoreboard objectives add aia.data.item.light_gray_stained_glass dummy
 scoreboard objectives add aia.data.item.light_gray_stained_glass_pane dummy
 scoreboard objectives add aia.data.item.light_gray_terracotta dummy
 scoreboard objectives add aia.data.item.light_gray_wool dummy
+scoreboard objectives add aia.data.item.light_gray_wool_slab dummy
+scoreboard objectives add aia.data.item.light_gray_wool_stairs dummy
 scoreboard objectives add aia.data.item.light_weighted_pressure_plate dummy
 scoreboard objectives add aia.data.item.lightning_rod dummy
 scoreboard objectives add aia.data.item.lilac dummy
@@ -696,6 +753,9 @@ scoreboard objectives add aia.data.item.lime_candle dummy
 scoreboard objectives add aia.data.item.lime_carpet dummy
 scoreboard objectives add aia.data.item.lime_concrete dummy
 scoreboard objectives add aia.data.item.lime_concrete_powder dummy
+scoreboard objectives add aia.data.item.lime_concrete_slab dummy
+scoreboard objectives add aia.data.item.lime_concrete_stairs dummy
+scoreboard objectives add aia.data.item.lime_cushion dummy
 scoreboard objectives add aia.data.item.lime_dye dummy
 scoreboard objectives add aia.data.item.lime_glazed_terracotta dummy
 scoreboard objectives add aia.data.item.lime_harness dummy
@@ -704,6 +764,8 @@ scoreboard objectives add aia.data.item.lime_stained_glass dummy
 scoreboard objectives add aia.data.item.lime_stained_glass_pane dummy
 scoreboard objectives add aia.data.item.lime_terracotta dummy
 scoreboard objectives add aia.data.item.lime_wool dummy
+scoreboard objectives add aia.data.item.lime_wool_slab dummy
+scoreboard objectives add aia.data.item.lime_wool_stairs dummy
 scoreboard objectives add aia.data.item.lodestone dummy
 scoreboard objectives add aia.data.item.loom dummy
 scoreboard objectives add aia.data.item.mace dummy
@@ -714,6 +776,9 @@ scoreboard objectives add aia.data.item.magenta_candle dummy
 scoreboard objectives add aia.data.item.magenta_carpet dummy
 scoreboard objectives add aia.data.item.magenta_concrete dummy
 scoreboard objectives add aia.data.item.magenta_concrete_powder dummy
+scoreboard objectives add aia.data.item.magenta_concrete_slab dummy
+scoreboard objectives add aia.data.item.magenta_concrete_stairs dummy
+scoreboard objectives add aia.data.item.magenta_cushion dummy
 scoreboard objectives add aia.data.item.magenta_dye dummy
 scoreboard objectives add aia.data.item.magenta_glazed_terracotta dummy
 scoreboard objectives add aia.data.item.magenta_harness dummy
@@ -722,6 +787,8 @@ scoreboard objectives add aia.data.item.magenta_stained_glass dummy
 scoreboard objectives add aia.data.item.magenta_stained_glass_pane dummy
 scoreboard objectives add aia.data.item.magenta_terracotta dummy
 scoreboard objectives add aia.data.item.magenta_wool dummy
+scoreboard objectives add aia.data.item.magenta_wool_slab dummy
+scoreboard objectives add aia.data.item.magenta_wool_stairs dummy
 scoreboard objectives add aia.data.item.magma_block dummy
 scoreboard objectives add aia.data.item.magma_cream dummy
 scoreboard objectives add aia.data.item.mangrove_boat dummy
@@ -775,6 +842,7 @@ scoreboard objectives add aia.data.item.music_disc_11 dummy
 scoreboard objectives add aia.data.item.music_disc_13 dummy
 scoreboard objectives add aia.data.item.music_disc_5 dummy
 scoreboard objectives add aia.data.item.music_disc_blocks dummy
+scoreboard objectives add aia.data.item.music_disc_bounce dummy
 scoreboard objectives add aia.data.item.music_disc_cat dummy
 scoreboard objectives add aia.data.item.music_disc_chirp dummy
 scoreboard objectives add aia.data.item.music_disc_creator dummy
@@ -846,6 +914,7 @@ scoreboard objectives add aia.data.item.oak_trapdoor dummy
 scoreboard objectives add aia.data.item.oak_wood dummy
 scoreboard objectives add aia.data.item.observer dummy
 scoreboard objectives add aia.data.item.obsidian dummy
+scoreboard objectives add aia.data.item.ocean_monument_map dummy
 scoreboard objectives add aia.data.item.ochre_froglight dummy
 scoreboard objectives add aia.data.item.ominous_trial_key dummy
 scoreboard objectives add aia.data.item.open_eyeblossom dummy
@@ -856,15 +925,21 @@ scoreboard objectives add aia.data.item.orange_candle dummy
 scoreboard objectives add aia.data.item.orange_carpet dummy
 scoreboard objectives add aia.data.item.orange_concrete dummy
 scoreboard objectives add aia.data.item.orange_concrete_powder dummy
+scoreboard objectives add aia.data.item.orange_concrete_slab dummy
+scoreboard objectives add aia.data.item.orange_concrete_stairs dummy
+scoreboard objectives add aia.data.item.orange_cushion dummy
 scoreboard objectives add aia.data.item.orange_dye dummy
 scoreboard objectives add aia.data.item.orange_glazed_terracotta dummy
 scoreboard objectives add aia.data.item.orange_harness dummy
+scoreboard objectives add aia.data.item.orange_poplar_leaves dummy
 scoreboard objectives add aia.data.item.orange_shulker_box dummy
 scoreboard objectives add aia.data.item.orange_stained_glass dummy
 scoreboard objectives add aia.data.item.orange_stained_glass_pane dummy
 scoreboard objectives add aia.data.item.orange_terracotta dummy
 scoreboard objectives add aia.data.item.orange_tulip dummy
 scoreboard objectives add aia.data.item.orange_wool dummy
+scoreboard objectives add aia.data.item.orange_wool_slab dummy
+scoreboard objectives add aia.data.item.orange_wool_stairs dummy
 scoreboard objectives add aia.data.item.oxeye_daisy dummy
 scoreboard objectives add aia.data.item.oxidized_chiseled_copper dummy
 scoreboard objectives add aia.data.item.oxidized_copper dummy
@@ -918,6 +993,9 @@ scoreboard objectives add aia.data.item.pink_candle dummy
 scoreboard objectives add aia.data.item.pink_carpet dummy
 scoreboard objectives add aia.data.item.pink_concrete dummy
 scoreboard objectives add aia.data.item.pink_concrete_powder dummy
+scoreboard objectives add aia.data.item.pink_concrete_slab dummy
+scoreboard objectives add aia.data.item.pink_concrete_stairs dummy
+scoreboard objectives add aia.data.item.pink_cushion dummy
 scoreboard objectives add aia.data.item.pink_dye dummy
 scoreboard objectives add aia.data.item.pink_glazed_terracotta dummy
 scoreboard objectives add aia.data.item.pink_harness dummy
@@ -928,9 +1006,12 @@ scoreboard objectives add aia.data.item.pink_stained_glass_pane dummy
 scoreboard objectives add aia.data.item.pink_terracotta dummy
 scoreboard objectives add aia.data.item.pink_tulip dummy
 scoreboard objectives add aia.data.item.pink_wool dummy
+scoreboard objectives add aia.data.item.pink_wool_slab dummy
+scoreboard objectives add aia.data.item.pink_wool_stairs dummy
 scoreboard objectives add aia.data.item.piston dummy
 scoreboard objectives add aia.data.item.pitcher_plant dummy
 scoreboard objectives add aia.data.item.pitcher_pod dummy
+scoreboard objectives add aia.data.item.plains_village_map dummy
 scoreboard objectives add aia.data.item.plenty_pottery_sherd dummy
 scoreboard objectives add aia.data.item.podzol dummy
 scoreboard objectives add aia.data.item.pointed_dripstone dummy
@@ -949,6 +1030,10 @@ scoreboard objectives add aia.data.item.polished_blackstone_pressure_plate dummy
 scoreboard objectives add aia.data.item.polished_blackstone_slab dummy
 scoreboard objectives add aia.data.item.polished_blackstone_stairs dummy
 scoreboard objectives add aia.data.item.polished_blackstone_wall dummy
+scoreboard objectives add aia.data.item.polished_cinnabar dummy
+scoreboard objectives add aia.data.item.polished_cinnabar_slab dummy
+scoreboard objectives add aia.data.item.polished_cinnabar_stairs dummy
+scoreboard objectives add aia.data.item.polished_cinnabar_wall dummy
 scoreboard objectives add aia.data.item.polished_deepslate dummy
 scoreboard objectives add aia.data.item.polished_deepslate_slab dummy
 scoreboard objectives add aia.data.item.polished_deepslate_stairs dummy
@@ -959,14 +1044,36 @@ scoreboard objectives add aia.data.item.polished_diorite_stairs dummy
 scoreboard objectives add aia.data.item.polished_granite dummy
 scoreboard objectives add aia.data.item.polished_granite_slab dummy
 scoreboard objectives add aia.data.item.polished_granite_stairs dummy
+scoreboard objectives add aia.data.item.polished_sulfur dummy
+scoreboard objectives add aia.data.item.polished_sulfur_slab dummy
+scoreboard objectives add aia.data.item.polished_sulfur_stairs dummy
+scoreboard objectives add aia.data.item.polished_sulfur_wall dummy
 scoreboard objectives add aia.data.item.polished_tuff dummy
 scoreboard objectives add aia.data.item.polished_tuff_slab dummy
 scoreboard objectives add aia.data.item.polished_tuff_stairs dummy
 scoreboard objectives add aia.data.item.polished_tuff_wall dummy
+scoreboard objectives add aia.data.item.poplar_boat dummy
+scoreboard objectives add aia.data.item.poplar_button dummy
+scoreboard objectives add aia.data.item.poplar_chest_boat dummy
+scoreboard objectives add aia.data.item.poplar_door dummy
+scoreboard objectives add aia.data.item.poplar_fence dummy
+scoreboard objectives add aia.data.item.poplar_fence_gate dummy
+scoreboard objectives add aia.data.item.poplar_hanging_sign dummy
+scoreboard objectives add aia.data.item.poplar_log dummy
+scoreboard objectives add aia.data.item.poplar_planks dummy
+scoreboard objectives add aia.data.item.poplar_pressure_plate dummy
+scoreboard objectives add aia.data.item.poplar_sapling dummy
+scoreboard objectives add aia.data.item.poplar_shelf dummy
+scoreboard objectives add aia.data.item.poplar_sign dummy
+scoreboard objectives add aia.data.item.poplar_slab dummy
+scoreboard objectives add aia.data.item.poplar_stairs dummy
+scoreboard objectives add aia.data.item.poplar_trapdoor dummy
+scoreboard objectives add aia.data.item.poplar_wood dummy
 scoreboard objectives add aia.data.item.popped_chorus_fruit dummy
 scoreboard objectives add aia.data.item.poppy dummy
 scoreboard objectives add aia.data.item.porkchop dummy
 scoreboard objectives add aia.data.item.potato dummy
+scoreboard objectives add aia.data.item.potent_sulfur dummy
 scoreboard objectives add aia.data.item.powder_snow_bucket dummy
 scoreboard objectives add aia.data.item.powered_rail dummy
 scoreboard objectives add aia.data.item.prismarine dummy
@@ -991,6 +1098,9 @@ scoreboard objectives add aia.data.item.purple_candle dummy
 scoreboard objectives add aia.data.item.purple_carpet dummy
 scoreboard objectives add aia.data.item.purple_concrete dummy
 scoreboard objectives add aia.data.item.purple_concrete_powder dummy
+scoreboard objectives add aia.data.item.purple_concrete_slab dummy
+scoreboard objectives add aia.data.item.purple_concrete_stairs dummy
+scoreboard objectives add aia.data.item.purple_cushion dummy
 scoreboard objectives add aia.data.item.purple_dye dummy
 scoreboard objectives add aia.data.item.purple_glazed_terracotta dummy
 scoreboard objectives add aia.data.item.purple_harness dummy
@@ -999,6 +1109,8 @@ scoreboard objectives add aia.data.item.purple_stained_glass dummy
 scoreboard objectives add aia.data.item.purple_stained_glass_pane dummy
 scoreboard objectives add aia.data.item.purple_terracotta dummy
 scoreboard objectives add aia.data.item.purple_wool dummy
+scoreboard objectives add aia.data.item.purple_wool_slab dummy
+scoreboard objectives add aia.data.item.purple_wool_stairs dummy
 scoreboard objectives add aia.data.item.purpur_block dummy
 scoreboard objectives add aia.data.item.purpur_pillar dummy
 scoreboard objectives add aia.data.item.purpur_slab dummy
@@ -1029,6 +1141,9 @@ scoreboard objectives add aia.data.item.red_candle dummy
 scoreboard objectives add aia.data.item.red_carpet dummy
 scoreboard objectives add aia.data.item.red_concrete dummy
 scoreboard objectives add aia.data.item.red_concrete_powder dummy
+scoreboard objectives add aia.data.item.red_concrete_slab dummy
+scoreboard objectives add aia.data.item.red_concrete_stairs dummy
+scoreboard objectives add aia.data.item.red_cushion dummy
 scoreboard objectives add aia.data.item.red_dye dummy
 scoreboard objectives add aia.data.item.red_glazed_terracotta dummy
 scoreboard objectives add aia.data.item.red_harness dummy
@@ -1038,17 +1153,21 @@ scoreboard objectives add aia.data.item.red_nether_brick_slab dummy
 scoreboard objectives add aia.data.item.red_nether_brick_stairs dummy
 scoreboard objectives add aia.data.item.red_nether_brick_wall dummy
 scoreboard objectives add aia.data.item.red_nether_bricks dummy
+scoreboard objectives add aia.data.item.red_poplar_leaves dummy
 scoreboard objectives add aia.data.item.red_sand dummy
 scoreboard objectives add aia.data.item.red_sandstone dummy
 scoreboard objectives add aia.data.item.red_sandstone_slab dummy
 scoreboard objectives add aia.data.item.red_sandstone_stairs dummy
 scoreboard objectives add aia.data.item.red_sandstone_wall dummy
+scoreboard objectives add aia.data.item.red_shrub dummy
 scoreboard objectives add aia.data.item.red_shulker_box dummy
 scoreboard objectives add aia.data.item.red_stained_glass dummy
 scoreboard objectives add aia.data.item.red_stained_glass_pane dummy
 scoreboard objectives add aia.data.item.red_terracotta dummy
 scoreboard objectives add aia.data.item.red_tulip dummy
 scoreboard objectives add aia.data.item.red_wool dummy
+scoreboard objectives add aia.data.item.red_wool_slab dummy
+scoreboard objectives add aia.data.item.red_wool_stairs dummy
 scoreboard objectives add aia.data.item.redstone dummy
 scoreboard objectives add aia.data.item.redstone_block dummy
 scoreboard objectives add aia.data.item.redstone_lamp dummy
@@ -1075,6 +1194,7 @@ scoreboard objectives add aia.data.item.sandstone dummy
 scoreboard objectives add aia.data.item.sandstone_slab dummy
 scoreboard objectives add aia.data.item.sandstone_stairs dummy
 scoreboard objectives add aia.data.item.sandstone_wall dummy
+scoreboard objectives add aia.data.item.savanna_village_map dummy
 scoreboard objectives add aia.data.item.scaffolding dummy
 scoreboard objectives add aia.data.item.scrape_pottery_sherd dummy
 scoreboard objectives add aia.data.item.sculk dummy
@@ -1089,6 +1209,7 @@ scoreboard objectives add aia.data.item.sentry_armor_trim_smithing_template dumm
 scoreboard objectives add aia.data.item.shaper_armor_trim_smithing_template dummy
 scoreboard objectives add aia.data.item.sheaf_pottery_sherd dummy
 scoreboard objectives add aia.data.item.shears dummy
+scoreboard objectives add aia.data.item.shelf_mushroom dummy
 scoreboard objectives add aia.data.item.shelter_pottery_sherd dummy
 scoreboard objectives add aia.data.item.shield dummy
 scoreboard objectives add aia.data.item.short_dry_grass dummy
@@ -1124,6 +1245,7 @@ scoreboard objectives add aia.data.item.snout_armor_trim_smithing_template dummy
 scoreboard objectives add aia.data.item.snow dummy
 scoreboard objectives add aia.data.item.snow_block dummy
 scoreboard objectives add aia.data.item.snowball dummy
+scoreboard objectives add aia.data.item.snowy_village_map dummy
 scoreboard objectives add aia.data.item.soul_campfire dummy
 scoreboard objectives add aia.data.item.soul_lantern dummy
 scoreboard objectives add aia.data.item.soul_sand dummy
@@ -1166,11 +1288,12 @@ scoreboard objectives add aia.data.item.stone_hoe dummy
 scoreboard objectives add aia.data.item.stone_pickaxe dummy
 scoreboard objectives add aia.data.item.stone_pressure_plate dummy
 scoreboard objectives add aia.data.item.stone_shovel dummy
-scoreboard objectives add aia.data.item.stone_spear dummy
 scoreboard objectives add aia.data.item.stone_slab dummy
+scoreboard objectives add aia.data.item.stone_spear dummy
 scoreboard objectives add aia.data.item.stone_stairs dummy
 scoreboard objectives add aia.data.item.stone_sword dummy
 scoreboard objectives add aia.data.item.stonecutter dummy
+scoreboard objectives add aia.data.item.straw_bed dummy
 scoreboard objectives add aia.data.item.string dummy
 scoreboard objectives add aia.data.item.stripped_acacia_log dummy
 scoreboard objectives add aia.data.item.stripped_acacia_wood dummy
@@ -1191,17 +1314,31 @@ scoreboard objectives add aia.data.item.stripped_oak_log dummy
 scoreboard objectives add aia.data.item.stripped_oak_wood dummy
 scoreboard objectives add aia.data.item.stripped_pale_oak_log dummy
 scoreboard objectives add aia.data.item.stripped_pale_oak_wood dummy
+scoreboard objectives add aia.data.item.stripped_poplar_log dummy
+scoreboard objectives add aia.data.item.stripped_poplar_wood dummy
 scoreboard objectives add aia.data.item.stripped_spruce_log dummy
 scoreboard objectives add aia.data.item.stripped_spruce_wood dummy
 scoreboard objectives add aia.data.item.stripped_warped_hyphae dummy
 scoreboard objectives add aia.data.item.stripped_warped_stem dummy
 scoreboard objectives add aia.data.item.sugar dummy
 scoreboard objectives add aia.data.item.sugar_cane dummy
+scoreboard objectives add aia.data.item.sulfur dummy
+scoreboard objectives add aia.data.item.sulfur_brick_slab dummy
+scoreboard objectives add aia.data.item.sulfur_brick_stairs dummy
+scoreboard objectives add aia.data.item.sulfur_brick_wall dummy
+scoreboard objectives add aia.data.item.sulfur_bricks dummy
+scoreboard objectives add aia.data.item.sulfur_cube_bucket dummy
+scoreboard objectives add aia.data.item.sulfur_slab dummy
+scoreboard objectives add aia.data.item.sulfur_spike dummy
+scoreboard objectives add aia.data.item.sulfur_stairs dummy
+scoreboard objectives add aia.data.item.sulfur_wall dummy
 scoreboard objectives add aia.data.item.sunflower dummy
 scoreboard objectives add aia.data.item.suspicious_gravel dummy
 scoreboard objectives add aia.data.item.suspicious_sand dummy
+scoreboard objectives add aia.data.item.swamp_hut_map dummy
 scoreboard objectives add aia.data.item.sweet_berries dummy
 scoreboard objectives add aia.data.item.tadpole_bucket dummy
+scoreboard objectives add aia.data.item.taiga_village_map dummy
 scoreboard objectives add aia.data.item.tall_dry_grass dummy
 scoreboard objectives add aia.data.item.tall_grass dummy
 scoreboard objectives add aia.data.item.target dummy
@@ -1215,6 +1352,7 @@ scoreboard objectives add aia.data.item.torchflower dummy
 scoreboard objectives add aia.data.item.torchflower_seeds dummy
 scoreboard objectives add aia.data.item.totem_of_undying dummy
 scoreboard objectives add aia.data.item.trapped_chest dummy
+scoreboard objectives add aia.data.item.buried_trial_chambers_map dummy
 scoreboard objectives add aia.data.item.trial_key dummy
 scoreboard objectives add aia.data.item.trident dummy
 scoreboard objectives add aia.data.item.tripwire_hook dummy
@@ -1239,6 +1377,7 @@ scoreboard objectives add aia.data.item.verdant_froglight dummy
 scoreboard objectives add aia.data.item.vex_armor_trim_smithing_template dummy
 scoreboard objectives add aia.data.item.vine dummy
 scoreboard objectives add aia.data.item.ward_armor_trim_smithing_template dummy
+scoreboard objectives add aia.data.item.warm_ocean_ruins_map dummy
 scoreboard objectives add aia.data.item.warped_button dummy
 scoreboard objectives add aia.data.item.warped_door dummy
 scoreboard objectives add aia.data.item.warped_fence dummy
@@ -1346,6 +1485,9 @@ scoreboard objectives add aia.data.item.white_candle dummy
 scoreboard objectives add aia.data.item.white_carpet dummy
 scoreboard objectives add aia.data.item.white_concrete dummy
 scoreboard objectives add aia.data.item.white_concrete_powder dummy
+scoreboard objectives add aia.data.item.white_concrete_slab dummy
+scoreboard objectives add aia.data.item.white_concrete_stairs dummy
+scoreboard objectives add aia.data.item.white_cushion dummy
 scoreboard objectives add aia.data.item.white_dye dummy
 scoreboard objectives add aia.data.item.white_glazed_terracotta dummy
 scoreboard objectives add aia.data.item.white_harness dummy
@@ -1355,6 +1497,8 @@ scoreboard objectives add aia.data.item.white_stained_glass_pane dummy
 scoreboard objectives add aia.data.item.white_terracotta dummy
 scoreboard objectives add aia.data.item.white_tulip dummy
 scoreboard objectives add aia.data.item.white_wool dummy
+scoreboard objectives add aia.data.item.white_wool_slab dummy
+scoreboard objectives add aia.data.item.white_wool_stairs dummy
 scoreboard objectives add aia.data.item.wild_armor_trim_smithing_template dummy
 scoreboard objectives add aia.data.item.wildflowers dummy
 scoreboard objectives add aia.data.item.wind_charge dummy
@@ -1367,6 +1511,7 @@ scoreboard objectives add aia.data.item.wooden_pickaxe dummy
 scoreboard objectives add aia.data.item.wooden_shovel dummy
 scoreboard objectives add aia.data.item.wooden_spear dummy
 scoreboard objectives add aia.data.item.wooden_sword dummy
+scoreboard objectives add aia.data.item.woodland_mansion_map dummy
 scoreboard objectives add aia.data.item.writable_book dummy
 scoreboard objectives add aia.data.item.written_book dummy
 scoreboard objectives add aia.data.item.yellow_banner dummy
@@ -1376,45 +1521,21 @@ scoreboard objectives add aia.data.item.yellow_candle dummy
 scoreboard objectives add aia.data.item.yellow_carpet dummy
 scoreboard objectives add aia.data.item.yellow_concrete dummy
 scoreboard objectives add aia.data.item.yellow_concrete_powder dummy
+scoreboard objectives add aia.data.item.yellow_concrete_slab dummy
+scoreboard objectives add aia.data.item.yellow_concrete_stairs dummy
+scoreboard objectives add aia.data.item.yellow_cushion dummy
 scoreboard objectives add aia.data.item.yellow_dye dummy
 scoreboard objectives add aia.data.item.yellow_glazed_terracotta dummy
 scoreboard objectives add aia.data.item.yellow_harness dummy
+scoreboard objectives add aia.data.item.yellow_poplar_leaves dummy
 scoreboard objectives add aia.data.item.yellow_shulker_box dummy
 scoreboard objectives add aia.data.item.yellow_stained_glass dummy
 scoreboard objectives add aia.data.item.yellow_stained_glass_pane dummy
 scoreboard objectives add aia.data.item.yellow_terracotta dummy
 scoreboard objectives add aia.data.item.yellow_wool dummy
+scoreboard objectives add aia.data.item.yellow_wool_slab dummy
+scoreboard objectives add aia.data.item.yellow_wool_stairs dummy
 scoreboard objectives add aia.data.item.zombie_head dummy
-scoreboard objectives add aia.data.item.chiseled_cinnabar dummy
-scoreboard objectives add aia.data.item.chiseled_sulfur dummy
-scoreboard objectives add aia.data.item.cinnabar dummy
-scoreboard objectives add aia.data.item.cinnabar_brick_slab dummy
-scoreboard objectives add aia.data.item.cinnabar_brick_stairs dummy
-scoreboard objectives add aia.data.item.cinnabar_brick_wall dummy
-scoreboard objectives add aia.data.item.cinnabar_bricks dummy
-scoreboard objectives add aia.data.item.cinnabar_slab dummy
-scoreboard objectives add aia.data.item.cinnabar_stairs dummy
-scoreboard objectives add aia.data.item.cinnabar_wall dummy
-scoreboard objectives add aia.data.item.music_disc_bounce dummy
-scoreboard objectives add aia.data.item.polished_cinnabar dummy
-scoreboard objectives add aia.data.item.polished_cinnabar_slab dummy
-scoreboard objectives add aia.data.item.polished_cinnabar_stairs dummy
-scoreboard objectives add aia.data.item.polished_cinnabar_wall dummy
-scoreboard objectives add aia.data.item.polished_sulfur dummy
-scoreboard objectives add aia.data.item.polished_sulfur_slab dummy
-scoreboard objectives add aia.data.item.polished_sulfur_stairs dummy
-scoreboard objectives add aia.data.item.polished_sulfur_wall dummy
-scoreboard objectives add aia.data.item.potent_sulfur dummy
-scoreboard objectives add aia.data.item.sulfur dummy
-scoreboard objectives add aia.data.item.sulfur_brick_slab dummy
-scoreboard objectives add aia.data.item.sulfur_brick_stairs dummy
-scoreboard objectives add aia.data.item.sulfur_brick_wall dummy
-scoreboard objectives add aia.data.item.sulfur_bricks dummy
-scoreboard objectives add aia.data.item.sulfur_cube_bucket dummy
-scoreboard objectives add aia.data.item.sulfur_slab dummy
-scoreboard objectives add aia.data.item.sulfur_spike dummy
-scoreboard objectives add aia.data.item.sulfur_stairs dummy
-scoreboard objectives add aia.data.item.sulfur_wall dummy
 
 scoreboard objectives add aia.data.item.lingering_potion_empty_akward dummy
 scoreboard objectives add aia.data.item.lingering_potion_empty_mundane dummy
@@ -1754,8 +1875,10 @@ scoreboard objectives add aia.data.item.yearn_goat_horn dummy
 
 scoreboard objectives add aia.data.collection.building.count dummy
 scoreboard objectives add aia.data.collection.caves.count dummy
-scoreboard objectives add aia.data.collection.collectionable.count dummy
+scoreboard objectives add aia.data.collection.miscellaneous.count dummy
 scoreboard objectives add aia.data.collection.colored_blocks.count dummy
+scoreboard objectives add aia.data.collection.colored_blocks_1.count dummy
+scoreboard objectives add aia.data.collection.colored_blocks_2.count dummy
 scoreboard objectives add aia.data.collection.decoration.count dummy
 scoreboard objectives add aia.data.collection.enchantments.count dummy
 scoreboard objectives add aia.data.collection.foods.count dummy
@@ -1768,8 +1891,8 @@ scoreboard objectives add aia.data.collection.woods.count dummy
 
 scoreboard objectives add aia.data.collection.building.finished dummy
 scoreboard objectives add aia.data.collection.caves.finished dummy
-scoreboard objectives add aia.data.collection.collectionable.finished dummy
-scoreboard objectives add aia.data.collection.colored_blocks.finished dummy
+scoreboard objectives add aia.data.collection.miscellaneous.finished dummy
+scoreboard objectives add aia.data.collection.colored_blocks_1.finished dummy
 scoreboard objectives add aia.data.collection.decoration.finished dummy
 scoreboard objectives add aia.data.collection.enchantments.finished dummy
 scoreboard objectives add aia.data.collection.foods.finished dummy
@@ -1783,14 +1906,19 @@ scoreboard objectives add aia.data.collection.woods.finished dummy
 # Texte
 scoreboard players set #max aia.data.collection.building.count 149
 scoreboard players set #max aia.data.collection.caves.count 189
-scoreboard players set #max aia.data.collection.collectionable.count 132
-scoreboard players set #max aia.data.collection.colored_blocks.count 247
-scoreboard players set #max aia.data.collection.decoration.count 73
+scoreboard players set #max aia.data.collection.colored_blocks.count 327
+scoreboard players set #max aia.data.collection.colored_blocks_1.count 199
+scoreboard players set #max aia.data.collection.colored_blocks_2.count 128
+scoreboard players set #max aia.data.collection.decoration.count 76
 scoreboard players set #max aia.data.collection.enchantments.count 125
 scoreboard players set #max aia.data.collection.foods.count 80
+scoreboard players set #max aia.data.collection.miscellaneous.count 148
 scoreboard players set #max aia.data.collection.nether.count 98
 scoreboard players set #max aia.data.collection.ocean.count 53
 scoreboard players set #max aia.data.collection.potion.count 188
 scoreboard players set #max aia.data.collection.redstone.count 58
 scoreboard players set #max aia.data.collection.tools.count 87
-scoreboard players set #max aia.data.collection.woods.count 244
+scoreboard players set #max aia.data.collection.woods.count 266
+
+scoreboard players set #multi_tab aia.data.collection.colored_blocks_1.count 1
+scoreboard players set #multi_tab aia.data.collection.colored_blocks_2.count 1

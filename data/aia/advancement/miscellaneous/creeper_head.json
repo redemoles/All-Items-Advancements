@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "creeper_head"
+		},
+		"title": {
+			"text": "Creeper Head",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"creeper_head"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:miscellaneous/skeleton_skull",
+	"rewards": {
+		"function": "aia:advancement/item/creeper_head"
+	}
+}

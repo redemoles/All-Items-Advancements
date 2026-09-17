@@ -16,15 +16,19 @@
 		"announce_to_chat": false,
 		"hidden": false
 	},
-	"parent": "aia:_root_12",
+	"parent": "aia:_root_12_enchantments",
 	"criteria": {
 		"bane_of_arthropods_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/bane_of_arthropods_1": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/bane_of_arthropods_1": true
+							}
 						}
 					}
 				}
@@ -33,10 +37,14 @@
 		"bane_of_arthropods_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/bane_of_arthropods_2": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/bane_of_arthropods_2": true
+							}
 						}
 					}
 				}
@@ -45,10 +53,14 @@
 		"bane_of_arthropods_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/bane_of_arthropods_3": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/bane_of_arthropods_3": true
+							}
 						}
 					}
 				}
@@ -57,23 +69,30 @@
 		"bane_of_arthropods_4": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/bane_of_arthropods_4": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/bane_of_arthropods_4": true
+							}
 						}
 					}
 				}
 			}
 		},
-		
 		"bane_of_arthropods_5": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/bane_of_arthropods_5": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/bane_of_arthropods_5": true
+							}
 						}
 					}
 				}
@@ -82,10 +101,14 @@
 		"sharpness_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/sharpness_1": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/sharpness_1": true
+							}
 						}
 					}
 				}
@@ -94,10 +117,14 @@
 		"sharpness_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/sharpness_2": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/sharpness_2": true
+							}
 						}
 					}
 				}
@@ -106,10 +133,14 @@
 		"sharpness_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/sharpness_3": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/sharpness_3": true
+							}
 						}
 					}
 				}
@@ -118,10 +149,14 @@
 		"sharpness_4": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/sharpness_4": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/sharpness_4": true
+							}
 						}
 					}
 				}
@@ -130,10 +165,14 @@
 		"sharpness_5": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/sharpness_5": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/sharpness_5": true
+							}
 						}
 					}
 				}
@@ -142,10 +181,14 @@
 		"smite_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/smite_1": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/smite_1": true
+							}
 						}
 					}
 				}
@@ -154,10 +197,14 @@
 		"smite_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/smite_2": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/smite_2": true
+							}
 						}
 					}
 				}
@@ -166,10 +213,14 @@
 		"smite_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/smite_3": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/smite_3": true
+							}
 						}
 					}
 				}
@@ -178,10 +229,14 @@
 		"smite_4": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/smite_4": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/smite_4": true
+							}
 						}
 					}
 				}
@@ -190,10 +245,14 @@
 		"smite_5": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/smite_5": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/smite_5": true
+							}
 						}
 					}
 				}
@@ -202,10 +261,14 @@
 		"knockback_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/knockback_1": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/knockback_1": true
+							}
 						}
 					}
 				}
@@ -214,10 +277,14 @@
 		"knockback_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/knockback_2": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/knockback_2": true
+							}
 						}
 					}
 				}
@@ -226,10 +293,14 @@
 		"fire_aspect_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/fire_aspect_1": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/fire_aspect_1": true
+							}
 						}
 					}
 				}
@@ -238,10 +309,14 @@
 		"fire_aspect_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/fire_aspect_2": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/fire_aspect_2": true
+							}
 						}
 					}
 				}
@@ -250,10 +325,14 @@
 		"looting_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/looting_1": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/looting_1": true
+							}
 						}
 					}
 				}
@@ -262,10 +341,14 @@
 		"looting_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/looting_2": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/looting_2": true
+							}
 						}
 					}
 				}
@@ -274,10 +357,14 @@
 		"looting_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/looting_3": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/looting_3": true
+							}
 						}
 					}
 				}
@@ -286,10 +373,14 @@
 		"lunge_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/lunge_1": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/lunge_1": true
+							}
 						}
 					}
 				}
@@ -298,10 +389,14 @@
 		"lunge_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/lunge_2": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/lunge_2": true
+							}
 						}
 					}
 				}
@@ -310,10 +405,14 @@
 		"lunge_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/lunge_3": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/lunge_3": true
+							}
 						}
 					}
 				}
@@ -322,10 +421,14 @@
 		"sweeping_edge_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/sweeping_edge_1": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/sweeping_edge_1": true
+							}
 						}
 					}
 				}
@@ -334,10 +437,14 @@
 		"sweeping_edge_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/sweeping_edge_2": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/sweeping_edge_2": true
+							}
 						}
 					}
 				}
@@ -346,10 +453,14 @@
 		"sweeping_edge_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/sweeping_edge_3": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/sweeping_edge_3": true
+							}
 						}
 					}
 				}

@@ -4,5 +4,5 @@
 			"trigger": "minecraft:impossible"
 		}
 	},
-	"parent": "aia:_root_06"
+	"parent": "aia:_root_06_decoration"
 }

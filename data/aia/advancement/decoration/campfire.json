@@ -30,7 +30,7 @@
 			}
 		}
 	},
-	"parent": "aia:decoration/_fake_challenge_misc",
+	"parent": "aia:decoration/straw_bed",
 	"rewards": {
 		"function": "aia:advancement/item/campfire"
 	}

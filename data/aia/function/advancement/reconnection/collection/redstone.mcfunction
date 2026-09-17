@@ -1,7 +1,7 @@
 
-#> aia:in_game/players_settings/reconnect/advancement/collection/redstone
+#> aia:advancement/reconnection/collection/redstone
 #
-# @within			aia:in_game/players_settings/reconnect/advancement/
+# @within			aia:advancement/reconnection/advancement/
 #
 #
 # @description		Liste des items à actualiser

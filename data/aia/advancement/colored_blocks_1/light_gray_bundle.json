@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "light_gray_bundle"
+		},
+		"title": {
+			"text": "Light Gray Bundle",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"light_gray_bundle"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:colored_blocks_1/white_bundle",
+	"rewards": {
+		"function": "aia:advancement/item/light_gray_bundle"
+	}
+}

@@ -20,10 +20,14 @@
 		"lingering_potion_empty_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/lingering_potion_empty_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/lingering_potion_empty_akward": true
+							}
 						}
 					}
 				}
@@ -32,10 +36,14 @@
 		"lingering_potion_jump_boost_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/lingering_potion_jump_boost_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/lingering_potion_jump_boost_akward": true
+							}
 						}
 					}
 				}
@@ -44,10 +52,14 @@
 		"lingering_potion_poison_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/lingering_potion_poison_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/lingering_potion_poison_akward": true
+							}
 						}
 					}
 				}
@@ -56,10 +68,14 @@
 		"lingering_potion_regeneration_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/lingering_potion_regeneration_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/lingering_potion_regeneration_akward": true
+							}
 						}
 					}
 				}
@@ -68,10 +84,14 @@
 		"lingering_potion_slowness_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/lingering_potion_slowness_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/lingering_potion_slowness_akward": true
+							}
 						}
 					}
 				}
@@ -80,10 +100,14 @@
 		"lingering_potion_strength_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/lingering_potion_strength_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/lingering_potion_strength_akward": true
+							}
 						}
 					}
 				}
@@ -92,10 +116,14 @@
 		"lingering_potion_swiftness_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/lingering_potion_swiftness_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/lingering_potion_swiftness_akward": true
+							}
 						}
 					}
 				}
@@ -104,10 +132,14 @@
 		"lingering_potion_turtle_master_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/lingering_potion_turtle_master_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/lingering_potion_turtle_master_akward": true
+							}
 						}
 					}
 				}
@@ -116,10 +148,14 @@
 		"lingering_potion_fire_resistance_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/lingering_potion_fire_resistance_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/lingering_potion_fire_resistance_akward": true
+							}
 						}
 					}
 				}
@@ -128,10 +164,14 @@
 		"lingering_potion_invisibility_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/lingering_potion_invisibility_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/lingering_potion_invisibility_akward": true
+							}
 						}
 					}
 				}
@@ -140,10 +180,14 @@
 		"lingering_potion_night_vision_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/lingering_potion_night_vision_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/lingering_potion_night_vision_akward": true
+							}
 						}
 					}
 				}
@@ -152,10 +196,14 @@
 		"lingering_potion_slow_falling_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/lingering_potion_slow_falling_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/lingering_potion_slow_falling_akward": true
+							}
 						}
 					}
 				}
@@ -164,10 +212,14 @@
 		"lingering_potion_water_breathing_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/lingering_potion_water_breathing_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/lingering_potion_water_breathing_akward": true
+							}
 						}
 					}
 				}
@@ -176,10 +228,14 @@
 		"lingering_potion_weakness_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/lingering_potion_weakness_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/lingering_potion_weakness_akward": true
+							}
 						}
 					}
 				}
@@ -188,10 +244,14 @@
 		"lingering_potion_instant_damage_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/lingering_potion_instant_damage_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/lingering_potion_instant_damage_akward": true
+							}
 						}
 					}
 				}
@@ -200,10 +260,14 @@
 		"lingering_potion_instant_health_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/lingering_potion_instant_health_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/lingering_potion_instant_health_akward": true
+							}
 						}
 					}
 				}
@@ -212,10 +276,14 @@
 		"lingering_potion_infestation_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/lingering_potion_infestation_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/lingering_potion_infestation_akward": true
+							}
 						}
 					}
 				}
@@ -224,10 +292,14 @@
 		"lingering_potion_oozing_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/lingering_potion_oozing_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/lingering_potion_oozing_akward": true
+							}
 						}
 					}
 				}
@@ -236,10 +308,14 @@
 		"lingering_potion_weaving_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/lingering_potion_weaving_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/lingering_potion_weaving_akward": true
+							}
 						}
 					}
 				}
@@ -248,10 +324,14 @@
 		"lingering_potion_wind_charging_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/lingering_potion_wind_charging_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/lingering_potion_wind_charging_akward": true
+							}
 						}
 					}
 				}
@@ -260,10 +340,14 @@
 		"splash_potion_empty_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/splash_potion_empty_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/splash_potion_empty_akward": true
+							}
 						}
 					}
 				}
@@ -272,10 +356,14 @@
 		"splash_potion_jump_boost_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/splash_potion_jump_boost_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/splash_potion_jump_boost_akward": true
+							}
 						}
 					}
 				}
@@ -284,10 +372,14 @@
 		"splash_potion_poison_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/splash_potion_poison_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/splash_potion_poison_akward": true
+							}
 						}
 					}
 				}
@@ -296,10 +388,14 @@
 		"splash_potion_regeneration_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/splash_potion_regeneration_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/splash_potion_regeneration_akward": true
+							}
 						}
 					}
 				}
@@ -308,10 +404,14 @@
 		"splash_potion_slowness_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/splash_potion_slowness_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/splash_potion_slowness_akward": true
+							}
 						}
 					}
 				}
@@ -320,10 +420,14 @@
 		"splash_potion_strength_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/splash_potion_strength_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/splash_potion_strength_akward": true
+							}
 						}
 					}
 				}
@@ -332,10 +436,14 @@
 		"splash_potion_swiftness_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/splash_potion_swiftness_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/splash_potion_swiftness_akward": true
+							}
 						}
 					}
 				}
@@ -344,10 +452,14 @@
 		"splash_potion_turtle_master_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/splash_potion_turtle_master_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/splash_potion_turtle_master_akward": true
+							}
 						}
 					}
 				}
@@ -356,10 +468,14 @@
 		"splash_potion_fire_resistance_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/splash_potion_fire_resistance_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/splash_potion_fire_resistance_akward": true
+							}
 						}
 					}
 				}
@@ -368,10 +484,14 @@
 		"splash_potion_invisibility_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/splash_potion_invisibility_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/splash_potion_invisibility_akward": true
+							}
 						}
 					}
 				}
@@ -380,10 +500,14 @@
 		"splash_potion_night_vision_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/splash_potion_night_vision_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/splash_potion_night_vision_akward": true
+							}
 						}
 					}
 				}
@@ -392,10 +516,14 @@
 		"splash_potion_slow_falling_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/splash_potion_slow_falling_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/splash_potion_slow_falling_akward": true
+							}
 						}
 					}
 				}
@@ -404,10 +532,14 @@
 		"splash_potion_water_breathing_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/splash_potion_water_breathing_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/splash_potion_water_breathing_akward": true
+							}
 						}
 					}
 				}
@@ -416,10 +548,14 @@
 		"splash_potion_weakness_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/splash_potion_weakness_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/splash_potion_weakness_akward": true
+							}
 						}
 					}
 				}
@@ -428,10 +564,14 @@
 		"splash_potion_instant_damage_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/splash_potion_instant_damage_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/splash_potion_instant_damage_akward": true
+							}
 						}
 					}
 				}
@@ -440,10 +580,14 @@
 		"splash_potion_instant_health_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/splash_potion_instant_health_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/splash_potion_instant_health_akward": true
+							}
 						}
 					}
 				}
@@ -452,10 +596,14 @@
 		"splash_potion_infestation_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/splash_potion_infestation_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/splash_potion_infestation_akward": true
+							}
 						}
 					}
 				}
@@ -464,10 +612,14 @@
 		"splash_potion_oozing_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/splash_potion_oozing_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/splash_potion_oozing_akward": true
+							}
 						}
 					}
 				}
@@ -476,10 +628,14 @@
 		"splash_potion_weaving_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/splash_potion_weaving_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/splash_potion_weaving_akward": true
+							}
 						}
 					}
 				}
@@ -488,10 +644,14 @@
 		"splash_potion_wind_charging_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/splash_potion_wind_charging_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/splash_potion_wind_charging_akward": true
+							}
 						}
 					}
 				}
@@ -500,10 +660,14 @@
 		"potion_empty_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/potion_empty_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/potion_empty_akward": true
+							}
 						}
 					}
 				}
@@ -512,10 +676,14 @@
 		"potion_jump_boost_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/potion_jump_boost_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/potion_jump_boost_akward": true
+							}
 						}
 					}
 				}
@@ -524,10 +692,14 @@
 		"potion_poison_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/potion_poison_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/potion_poison_akward": true
+							}
 						}
 					}
 				}
@@ -536,10 +708,14 @@
 		"potion_regeneration_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/potion_regeneration_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/potion_regeneration_akward": true
+							}
 						}
 					}
 				}
@@ -548,10 +724,14 @@
 		"potion_slowness_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/potion_slowness_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/potion_slowness_akward": true
+							}
 						}
 					}
 				}
@@ -560,10 +740,14 @@
 		"potion_strength_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/potion_strength_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/potion_strength_akward": true
+							}
 						}
 					}
 				}
@@ -572,10 +756,14 @@
 		"potion_swiftness_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/potion_swiftness_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/potion_swiftness_akward": true
+							}
 						}
 					}
 				}
@@ -584,10 +772,14 @@
 		"potion_turtle_master_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/potion_turtle_master_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/potion_turtle_master_akward": true
+							}
 						}
 					}
 				}
@@ -596,10 +788,14 @@
 		"potion_fire_resistance_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/potion_fire_resistance_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/potion_fire_resistance_akward": true
+							}
 						}
 					}
 				}
@@ -608,10 +804,14 @@
 		"potion_invisibility_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/potion_invisibility_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/potion_invisibility_akward": true
+							}
 						}
 					}
 				}
@@ -620,10 +820,14 @@
 		"potion_night_vision_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/potion_night_vision_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/potion_night_vision_akward": true
+							}
 						}
 					}
 				}
@@ -632,10 +836,14 @@
 		"potion_slow_falling_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/potion_slow_falling_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/potion_slow_falling_akward": true
+							}
 						}
 					}
 				}
@@ -644,10 +852,14 @@
 		"potion_water_breathing_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/potion_water_breathing_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/potion_water_breathing_akward": true
+							}
 						}
 					}
 				}
@@ -656,10 +868,14 @@
 		"potion_weakness_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/potion_weakness_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/potion_weakness_akward": true
+							}
 						}
 					}
 				}
@@ -668,10 +884,14 @@
 		"potion_instant_damage_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/potion_instant_damage_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/potion_instant_damage_akward": true
+							}
 						}
 					}
 				}
@@ -680,10 +900,14 @@
 		"potion_instant_health_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/potion_instant_health_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/potion_instant_health_akward": true
+							}
 						}
 					}
 				}
@@ -692,10 +916,14 @@
 		"potion_infestation_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/potion_infestation_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/potion_infestation_akward": true
+							}
 						}
 					}
 				}
@@ -704,10 +932,14 @@
 		"potion_oozing_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/potion_oozing_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/potion_oozing_akward": true
+							}
 						}
 					}
 				}
@@ -716,10 +948,14 @@
 		"potion_weaving_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/potion_weaving_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/potion_weaving_akward": true
+							}
 						}
 					}
 				}
@@ -728,10 +964,14 @@
 		"potion_wind_charging_akward": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/potion_wind_charging_akward": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/potion_wind_charging_akward": true
+							}
 						}
 					}
 				}

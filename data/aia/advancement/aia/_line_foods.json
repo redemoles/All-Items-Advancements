@@ -4,5 +4,5 @@
 			"trigger": "minecraft:location"
 		}
 	},
-	"parent": "aia:aia/foods"
+	"parent": "aia:aia/04_foods"
 }

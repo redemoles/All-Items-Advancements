@@ -16,15 +16,19 @@
 		"announce_to_chat": false,
 		"hidden": false
 	},
-	"parent": "aia:_root_12",
+	"parent": "aia:_root_12_enchantments",
 	"criteria": {
 		"density_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/density_1": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/density_1": true
+							}
 						}
 					}
 				}
@@ -33,10 +37,14 @@
 		"density_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/density_2": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/density_2": true
+							}
 						}
 					}
 				}
@@ -45,10 +53,14 @@
 		"density_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/density_3": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/density_3": true
+							}
 						}
 					}
 				}
@@ -57,10 +69,14 @@
 		"density_4": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/density_4": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/density_4": true
+							}
 						}
 					}
 				}
@@ -69,10 +85,14 @@
 		"density_5": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/density_5": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/density_5": true
+							}
 						}
 					}
 				}
@@ -81,10 +101,14 @@
 		"breach_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/breach_1": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/breach_1": true
+							}
 						}
 					}
 				}
@@ -93,10 +117,14 @@
 		"breach_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/breach_2": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/breach_2": true
+							}
 						}
 					}
 				}
@@ -105,10 +133,14 @@
 		"breach_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/breach_3": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/breach_3": true
+							}
 						}
 					}
 				}
@@ -117,10 +149,14 @@
 		"breach_4": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/breach_4": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/breach_4": true
+							}
 						}
 					}
 				}
@@ -129,10 +165,14 @@
 		"wind_burst_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/wind_burst_1": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/wind_burst_1": true
+							}
 						}
 					}
 				}
@@ -141,10 +181,14 @@
 		"wind_burst_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/wind_burst_2": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/wind_burst_2": true
+							}
 						}
 					}
 				}
@@ -153,10 +197,14 @@
 		"wind_burst_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/wind_burst_3": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/wind_burst_3": true
+							}
 						}
 					}
 				}

@@ -4,5 +4,5 @@
 			"trigger": "minecraft:location"
 		}
 	},
-	"parent": "aia:aia/nether"
+	"parent": "aia:aia/11_nether"
 }

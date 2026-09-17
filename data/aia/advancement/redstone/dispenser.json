@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:_root_05",
+	"parent": "aia:_root_05_redstone",
 	"rewards": {
 		"function": "aia:advancement/item/dispenser"
 	}

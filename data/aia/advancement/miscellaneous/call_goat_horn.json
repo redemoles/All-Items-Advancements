@@ -1,0 +1,43 @@
+{
+	"display": {
+		"icon": {
+			"id": "goat_horn"
+		},
+		"title": {
+			"text": "Call Goat Horn",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"goat_horn"
+						],
+						"components": {
+							"instrument": "call_goat_horn"
+						},
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:miscellaneous/admire_goat_horn",
+	"rewards": {
+		"function": "aia:advancement/item/call_goat_horn"
+	}
+}

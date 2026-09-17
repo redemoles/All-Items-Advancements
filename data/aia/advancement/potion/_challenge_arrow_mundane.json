@@ -20,10 +20,14 @@
 		"tipped_arrow_empty_mundane": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_empty_mundane": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_empty_mundane": true
+							}
 						}
 					}
 				}
@@ -32,10 +36,14 @@
 		"tipped_arrow_jump_boost_mundane": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_jump_boost_mundane": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_jump_boost_mundane": true
+							}
 						}
 					}
 				}
@@ -44,10 +52,14 @@
 		"tipped_arrow_poison_mundane": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_poison_mundane": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_poison_mundane": true
+							}
 						}
 					}
 				}
@@ -56,10 +68,14 @@
 		"tipped_arrow_regeneration_mundane": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_regeneration_mundane": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_regeneration_mundane": true
+							}
 						}
 					}
 				}
@@ -68,10 +84,14 @@
 		"tipped_arrow_slowness_mundane": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_slowness_mundane": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_slowness_mundane": true
+							}
 						}
 					}
 				}
@@ -80,10 +100,14 @@
 		"tipped_arrow_strength_mundane": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_strength_mundane": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_strength_mundane": true
+							}
 						}
 					}
 				}
@@ -92,10 +116,14 @@
 		"tipped_arrow_swiftness_mundane": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_swiftness_mundane": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_swiftness_mundane": true
+							}
 						}
 					}
 				}
@@ -104,10 +132,14 @@
 		"tipped_arrow_turtle_master_mundane": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_turtle_master_mundane": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_turtle_master_mundane": true
+							}
 						}
 					}
 				}
@@ -116,10 +148,14 @@
 		"tipped_arrow_fire_resistance_mundane": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_fire_resistance_mundane": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_fire_resistance_mundane": true
+							}
 						}
 					}
 				}
@@ -128,10 +164,14 @@
 		"tipped_arrow_invisibility_mundane": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_invisibility_mundane": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_invisibility_mundane": true
+							}
 						}
 					}
 				}
@@ -140,10 +180,14 @@
 		"tipped_arrow_night_vision_mundane": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_night_vision_mundane": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_night_vision_mundane": true
+							}
 						}
 					}
 				}
@@ -152,10 +196,14 @@
 		"tipped_arrow_slow_falling_mundane": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_slow_falling_mundane": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_slow_falling_mundane": true
+							}
 						}
 					}
 				}
@@ -164,10 +212,14 @@
 		"tipped_arrow_water_breathing_mundane": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_water_breathing_mundane": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_water_breathing_mundane": true
+							}
 						}
 					}
 				}
@@ -176,10 +228,14 @@
 		"tipped_arrow_weakness_mundane": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_weakness_mundane": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_weakness_mundane": true
+							}
 						}
 					}
 				}

@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:woods/_fake_challenge_overworld_other",
+	"parent": "aia:woods/_fake_challenge_hills_forest",
 	"rewards": {
 		"function": "aia:advancement/item/cherry_sapling"
 	}

@@ -16,15 +16,19 @@
 		"announce_to_chat": false,
 		"hidden": false
 	},
-	"parent": "aia:_root_12",
+	"parent": "aia:_root_12_enchantments",
 	"criteria": {
 		"impaling_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/impaling_1": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/impaling_1": true
+							}
 						}
 					}
 				}
@@ -33,10 +37,14 @@
 		"impaling_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/impaling_2": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/impaling_2": true
+							}
 						}
 					}
 				}
@@ -45,10 +53,14 @@
 		"impaling_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/impaling_3": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/impaling_3": true
+							}
 						}
 					}
 				}
@@ -57,10 +69,14 @@
 		"impaling_4": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/impaling_4": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/impaling_4": true
+							}
 						}
 					}
 				}
@@ -69,10 +85,14 @@
 		"impaling_5": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/impaling_5": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/impaling_5": true
+							}
 						}
 					}
 				}
@@ -81,10 +101,14 @@
 		"loyalty_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/loyalty_1": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/loyalty_1": true
+							}
 						}
 					}
 				}
@@ -93,10 +117,14 @@
 		"loyalty_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/loyalty_2": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/loyalty_2": true
+							}
 						}
 					}
 				}
@@ -105,10 +133,14 @@
 		"loyalty_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/loyalty_3": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/loyalty_3": true
+							}
 						}
 					}
 				}
@@ -117,10 +149,14 @@
 		"riptide_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/riptide_1": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/riptide_1": true
+							}
 						}
 					}
 				}
@@ -129,10 +165,14 @@
 		"riptide_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/riptide_2": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/riptide_2": true
+							}
 						}
 					}
 				}
@@ -141,10 +181,14 @@
 		"riptide_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/riptide_3": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/riptide_3": true
+							}
 						}
 					}
 				}
@@ -153,10 +197,14 @@
 		"channeling": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/channeling": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/channeling": true
+							}
 						}
 					}
 				}

@@ -4,5 +4,5 @@
 			"trigger": "minecraft:impossible"
 		}
 	},
-	"parent": "aia:woods/_fake_challenge_overworld"
+	"parent": "aia:woods/_fake_challenge_not_warm"
 }

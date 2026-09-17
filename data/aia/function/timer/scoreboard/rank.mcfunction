@@ -1,7 +1,7 @@
 
 #> aia:timer/scoreboard/rank
 #
-# @within			aia:advancement/new_adv_score
+# @within			aia:advancement/new_adv/score
 #
 #
 # @description		Rang d'équipe 

@@ -1,5 +1,5 @@
 
-#> aia:admin/restore_player_advancement
+#> aia:admin/restore_player_advancements
 #
 # @within			
 #

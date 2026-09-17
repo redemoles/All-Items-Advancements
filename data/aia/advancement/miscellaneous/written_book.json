@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "written_book"
+		},
+		"title": {
+			"text": "Written Book",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"written_book"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:miscellaneous/writable_book",
+	"rewards": {
+		"function": "aia:advancement/item/written_book"
+	}
+}

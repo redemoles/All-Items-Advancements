@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "lime_wool"
+		},
+		"title": {
+			"text": "Lime Wool",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"lime_wool"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:colored_blocks_2/light_blue_wool",
+	"rewards": {
+		"function": "aia:advancement/item/lime_wool"
+	}
+}

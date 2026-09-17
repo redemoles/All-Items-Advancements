@@ -20,10 +20,14 @@
 		"deepslate_coal_ore": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/deepslate_coal_ore": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/deepslate_coal_ore": true
+							}
 						}
 					}
 				}
@@ -32,10 +36,14 @@
 		"coal_ore": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/coal_ore": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/coal_ore": true
+							}
 						}
 					}
 				}
@@ -44,10 +52,14 @@
 		"coal": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/coal": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/coal": true
+							}
 						}
 					}
 				}
@@ -56,10 +68,14 @@
 		"coal_block": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/coal_block": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/coal_block": true
+							}
 						}
 					}
 				}
@@ -68,10 +84,14 @@
 		"deepslate_copper_ore": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/deepslate_copper_ore": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/deepslate_copper_ore": true
+							}
 						}
 					}
 				}
@@ -80,10 +100,14 @@
 		"copper_ore": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/copper_ore": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/copper_ore": true
+							}
 						}
 					}
 				}
@@ -92,10 +116,14 @@
 		"copper_ingot": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/copper_ingot": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/copper_ingot": true
+							}
 						}
 					}
 				}
@@ -104,10 +132,14 @@
 		"raw_copper": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/raw_copper": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/raw_copper": true
+							}
 						}
 					}
 				}
@@ -116,10 +148,14 @@
 		"raw_copper_block": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/raw_copper_block": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/raw_copper_block": true
+							}
 						}
 					}
 				}
@@ -128,10 +164,14 @@
 		"copper_nugget": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/copper_nugget": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/copper_nugget": true
+							}
 						}
 					}
 				}
@@ -140,10 +180,14 @@
 		"deepslate_iron_ore": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/deepslate_iron_ore": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/deepslate_iron_ore": true
+							}
 						}
 					}
 				}
@@ -152,10 +196,14 @@
 		"iron_ore": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/iron_ore": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/iron_ore": true
+							}
 						}
 					}
 				}
@@ -164,10 +212,14 @@
 		"iron_ingot": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/iron_ingot": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/iron_ingot": true
+							}
 						}
 					}
 				}
@@ -176,10 +228,14 @@
 		"iron_block": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/iron_block": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/iron_block": true
+							}
 						}
 					}
 				}
@@ -188,10 +244,14 @@
 		"raw_iron": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/raw_iron": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/raw_iron": true
+							}
 						}
 					}
 				}
@@ -200,10 +260,14 @@
 		"raw_iron_block": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/raw_iron_block": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/raw_iron_block": true
+							}
 						}
 					}
 				}
@@ -212,10 +276,14 @@
 		"iron_nugget": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/iron_nugget": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/iron_nugget": true
+							}
 						}
 					}
 				}
@@ -224,10 +292,14 @@
 		"deepslate_gold_ore": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/deepslate_gold_ore": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/deepslate_gold_ore": true
+							}
 						}
 					}
 				}
@@ -236,10 +308,14 @@
 		"gold_ore": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/gold_ore": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/gold_ore": true
+							}
 						}
 					}
 				}
@@ -248,10 +324,14 @@
 		"gold_ingot": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/gold_ingot": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/gold_ingot": true
+							}
 						}
 					}
 				}
@@ -260,10 +340,14 @@
 		"gold_block": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/gold_block": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/gold_block": true
+							}
 						}
 					}
 				}
@@ -272,10 +356,14 @@
 		"raw_gold": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/raw_gold": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/raw_gold": true
+							}
 						}
 					}
 				}
@@ -284,10 +372,14 @@
 		"raw_gold_block": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/raw_gold_block": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/raw_gold_block": true
+							}
 						}
 					}
 				}
@@ -296,10 +388,14 @@
 		"gold_nugget": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/gold_nugget": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/gold_nugget": true
+							}
 						}
 					}
 				}
@@ -308,10 +404,14 @@
 		"deepslate_lapis_ore": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/deepslate_lapis_ore": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/deepslate_lapis_ore": true
+							}
 						}
 					}
 				}
@@ -320,10 +420,14 @@
 		"lapis_ore": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/lapis_ore": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/lapis_ore": true
+							}
 						}
 					}
 				}
@@ -332,10 +436,14 @@
 		"lapis_lazuli": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/lapis_lazuli": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/lapis_lazuli": true
+							}
 						}
 					}
 				}
@@ -344,10 +452,14 @@
 		"lapis_block": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/lapis_block": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/lapis_block": true
+							}
 						}
 					}
 				}
@@ -356,10 +468,14 @@
 		"deepslate_redstone_ore": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/deepslate_redstone_ore": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/deepslate_redstone_ore": true
+							}
 						}
 					}
 				}
@@ -368,10 +484,14 @@
 		"redstone_ore": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/redstone_ore": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/redstone_ore": true
+							}
 						}
 					}
 				}
@@ -380,10 +500,14 @@
 		"redstone": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/redstone": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/redstone": true
+							}
 						}
 					}
 				}
@@ -392,10 +516,14 @@
 		"redstone_block": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/redstone_block": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/redstone_block": true
+							}
 						}
 					}
 				}
@@ -404,10 +532,14 @@
 		"deepslate_diamond_ore": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/deepslate_diamond_ore": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/deepslate_diamond_ore": true
+							}
 						}
 					}
 				}
@@ -416,10 +548,14 @@
 		"diamond_ore": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/diamond_ore": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/diamond_ore": true
+							}
 						}
 					}
 				}
@@ -428,10 +564,14 @@
 		"diamond": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/diamond": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/diamond": true
+							}
 						}
 					}
 				}
@@ -440,10 +580,14 @@
 		"diamond_block": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/diamond_block": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/diamond_block": true
+							}
 						}
 					}
 				}
@@ -452,10 +596,14 @@
 		"deepslate_emerald_ore": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/deepslate_emerald_ore": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/deepslate_emerald_ore": true
+							}
 						}
 					}
 				}
@@ -464,10 +612,14 @@
 		"emerald_ore": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/emerald_ore": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/emerald_ore": true
+							}
 						}
 					}
 				}
@@ -476,10 +628,14 @@
 		"emerald": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/emerald": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/emerald": true
+							}
 						}
 					}
 				}
@@ -488,15 +644,19 @@
 		"emerald_block": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:caves/emerald_block": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:caves/emerald_block": true
+							}
 						}
 					}
 				}
 			}
 		}
 	},
-	"parent": "aia:_root_10"
+	"parent": "aia:_root_10_caves"
 }

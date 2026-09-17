@@ -16,15 +16,19 @@
 		"announce_to_chat": false,
 		"hidden": false
 	},
-	"parent": "aia:_root_12",
+	"parent": "aia:_root_12_enchantments",
 	"criteria": {
 		"quick_charge_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/quick_charge_1": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/quick_charge_1": true
+							}
 						}
 					}
 				}
@@ -33,10 +37,14 @@
 		"quick_charge_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/quick_charge_2": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/quick_charge_2": true
+							}
 						}
 					}
 				}
@@ -45,10 +53,14 @@
 		"quick_charge_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/quick_charge_3": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/quick_charge_3": true
+							}
 						}
 					}
 				}
@@ -57,10 +69,14 @@
 		"piercing_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/piercing_1": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/piercing_1": true
+							}
 						}
 					}
 				}
@@ -69,10 +85,14 @@
 		"piercing_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/piercing_2": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/piercing_2": true
+							}
 						}
 					}
 				}
@@ -81,10 +101,14 @@
 		"piercing_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/piercing_3": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/piercing_3": true
+							}
 						}
 					}
 				}
@@ -93,10 +117,14 @@
 		"piercing_4": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/piercing_4": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/piercing_4": true
+							}
 						}
 					}
 				}
@@ -105,10 +133,14 @@
 		"multishot": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:enchantments/multishot": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:enchantments/multishot": true
+							}
 						}
 					}
 				}

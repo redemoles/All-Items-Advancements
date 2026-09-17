@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "magenta_harness"
+		},
+		"title": {
+			"text": "Magenta Harness",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"magenta_harness"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:colored_blocks_2/purple_harness",
+	"rewards": {
+		"function": "aia:advancement/item/magenta_harness"
+	}
+}

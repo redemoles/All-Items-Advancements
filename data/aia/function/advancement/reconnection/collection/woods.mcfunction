@@ -219,6 +219,29 @@ execute if entity @p[tag=aia.temp,advancements={aia:woods/stripped_pale_oak_log=
 execute if entity @p[tag=aia.temp,advancements={aia:woods/stripped_pale_oak_wood=false}] if score @s aia.data.item.stripped_pale_oak_wood matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/stripped_pale_oak_wood
 execute if entity @p[tag=aia.temp,advancements={aia:woods/creaking_heart=false}] if score @s aia.data.item.creaking_heart matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/creaking_heart
 
+execute if entity @p[tag=aia.temp,advancements={aia:woods/poplar_boat=false}] if score @s aia.data.item.poplar_boat matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/poplar_boat
+execute if entity @p[tag=aia.temp,advancements={aia:woods/poplar_button=false}] if score @s aia.data.item.poplar_button matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/poplar_button
+execute if entity @p[tag=aia.temp,advancements={aia:woods/poplar_chest_boat=false}] if score @s aia.data.item.poplar_chest_boat matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/poplar_chest_boat
+execute if entity @p[tag=aia.temp,advancements={aia:woods/poplar_door=false}] if score @s aia.data.item.poplar_door matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/poplar_door
+execute if entity @p[tag=aia.temp,advancements={aia:woods/poplar_fence=false}] if score @s aia.data.item.poplar_fence matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/poplar_fence
+execute if entity @p[tag=aia.temp,advancements={aia:woods/poplar_fence_gate=false}] if score @s aia.data.item.poplar_fence_gate matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/poplar_fence_gate
+execute if entity @p[tag=aia.temp,advancements={aia:woods/poplar_hanging_sign=false}] if score @s aia.data.item.poplar_hanging_sign matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/poplar_hanging_sign
+execute if entity @p[tag=aia.temp,advancements={aia:woods/poplar_log=false}] if score @s aia.data.item.poplar_log matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/poplar_log
+execute if entity @p[tag=aia.temp,advancements={aia:woods/poplar_planks=false}] if score @s aia.data.item.poplar_planks matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/poplar_planks
+execute if entity @p[tag=aia.temp,advancements={aia:woods/poplar_pressure_plate=false}] if score @s aia.data.item.poplar_pressure_plate matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/poplar_pressure_plate
+execute if entity @p[tag=aia.temp,advancements={aia:woods/poplar_sapling=false}] if score @s aia.data.item.poplar_sapling matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/poplar_sapling
+execute if entity @p[tag=aia.temp,advancements={aia:woods/poplar_shelf=false}] if score @s aia.data.item.poplar_shelf matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/poplar_shelf
+execute if entity @p[tag=aia.temp,advancements={aia:woods/poplar_sign=false}] if score @s aia.data.item.poplar_sign matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/poplar_sign
+execute if entity @p[tag=aia.temp,advancements={aia:woods/poplar_slab=false}] if score @s aia.data.item.poplar_slab matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/poplar_slab
+execute if entity @p[tag=aia.temp,advancements={aia:woods/poplar_stairs=false}] if score @s aia.data.item.poplar_stairs matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/poplar_stairs
+execute if entity @p[tag=aia.temp,advancements={aia:woods/poplar_trapdoor=false}] if score @s aia.data.item.poplar_trapdoor matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/poplar_trapdoor
+execute if entity @p[tag=aia.temp,advancements={aia:woods/poplar_wood=false}] if score @s aia.data.item.poplar_wood matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/poplar_wood
+execute if entity @p[tag=aia.temp,advancements={aia:woods/stripped_poplar_log=false}] if score @s aia.data.item.stripped_poplar_log matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/stripped_poplar_log
+execute if entity @p[tag=aia.temp,advancements={aia:woods/stripped_poplar_wood=false}] if score @s aia.data.item.stripped_poplar_wood matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/stripped_poplar_wood
+execute if entity @p[tag=aia.temp,advancements={aia:woods/orange_poplar_leaves=false}] if score @s aia.data.item.orange_poplar_leaves matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/orange_poplar_leaves
+execute if entity @p[tag=aia.temp,advancements={aia:woods/red_poplar_leaves=false}] if score @s aia.data.item.red_poplar_leaves matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/red_poplar_leaves
+execute if entity @p[tag=aia.temp,advancements={aia:woods/yellow_poplar_leaves=false}] if score @s aia.data.item.yellow_poplar_leaves matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/yellow_poplar_leaves
+
 execute if entity @p[tag=aia.temp,advancements={aia:woods/spruce_boat=false}] if score @s aia.data.item.spruce_boat matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/spruce_boat
 execute if entity @p[tag=aia.temp,advancements={aia:woods/spruce_button=false}] if score @s aia.data.item.spruce_button matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/spruce_button
 execute if entity @p[tag=aia.temp,advancements={aia:woods/spruce_chest_boat=false}] if score @s aia.data.item.spruce_chest_boat matches 1 run advancement grant @p[tag=aia.temp] only aia:woods/spruce_chest_boat

@@ -20,10 +20,14 @@
 		"tipped_arrow_empty_thick": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_empty_thick": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_empty_thick": true
+							}
 						}
 					}
 				}
@@ -32,10 +36,14 @@
 		"tipped_arrow_jump_boost_thick": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_jump_boost_thick": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_jump_boost_thick": true
+							}
 						}
 					}
 				}
@@ -44,10 +52,14 @@
 		"tipped_arrow_poison_thick": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_poison_thick": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_poison_thick": true
+							}
 						}
 					}
 				}
@@ -56,10 +68,14 @@
 		"tipped_arrow_regeneration_thick": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_regeneration_thick": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_regeneration_thick": true
+							}
 						}
 					}
 				}
@@ -68,10 +84,14 @@
 		"tipped_arrow_slowness_thick": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_slowness_thick": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_slowness_thick": true
+							}
 						}
 					}
 				}
@@ -80,10 +100,14 @@
 		"tipped_arrow_strength_thick": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_strength_thick": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_strength_thick": true
+							}
 						}
 					}
 				}
@@ -92,10 +116,14 @@
 		"tipped_arrow_swiftness_thick": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_swiftness_thick": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_swiftness_thick": true
+							}
 						}
 					}
 				}
@@ -104,10 +132,14 @@
 		"tipped_arrow_turtle_master_thick": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_turtle_master_thick": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_turtle_master_thick": true
+							}
 						}
 					}
 				}
@@ -116,10 +148,14 @@
 		"tipped_arrow_instant_damage_thick": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_instant_damage_thick": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_instant_damage_thick": true
+							}
 						}
 					}
 				}
@@ -128,10 +164,14 @@
 		"tipped_arrow_instant_health_thick": {
 			"trigger": "minecraft:location",
 			"conditions": {
-				"player":  {
-					"type_specific/player": {
-						"advancements": {
-							"aia:potion/tipped_arrow_instant_health_thick": true
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:potion/tipped_arrow_instant_health_thick": true
+							}
 						}
 					}
 				}

@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:woods/_fake_challenge_overworld_other",
+	"parent": "aia:woods/_fake_challenge_basic",
 	"rewards": {
 		"function": "aia:advancement/item/birch_sapling"
 	}

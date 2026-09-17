@@ -1,6 +1,7 @@
 
 ## Python program that generates multiple random advancements and put them in the "generated_advancements" folder
 import os
+import shutil
 from urllib.request import urlopen
 
 # Stop program if not executed from the root folder
@@ -57,29 +58,30 @@ execute unless score #event_progress aia.data.temp matches 1 run advancement rev
 """
 
 # Download a list of items
-link = "https://raw.githubusercontent.com/PixiGeko/Minecraft-generated-data/master/26/releases-candidate/26.2/custom-generated/registries/item.txt"
+link = "https://raw.githubusercontent.com/PixiGeko/Minecraft-generated-data/master/26/snapshots/26.3-snapshot-9/custom-generated/registries/item.txt"
 with urlopen(link) as response:
 	blocks = [line.decode("utf-8").strip() for line in response if line.strip()]
+link = "https://raw.githubusercontent.com/PixiGeko/Minecraft-generated-data/master/26/releases-candidate/26.2/custom-generated/registries/item.txt"
+with urlopen(link) as response:
+	old_blocks = [line.decode("utf-8").strip() for line in response if line.strip()]
 
 # Keep only the items we want to generate
 block_should_not_contains = ["command_block", "test", "spawn", "infested"]
 unobtainable_blocks = [block for block in blocks if any(x in block for x in block_should_not_contains)]
 blocks = [
 	block for block in blocks
+	if block not in old_blocks
 	if block not in unobtainable_blocks
-	if any(x in block for x in ["sulfur", "cinnabar", "bounce"])
-	or block in [
-		]
-]
-blocks = [block for block in blocks
-		  if block not in unobtainable_blocks		# If the block is not in the unobtainable list
 ]
 
 # Remove duplicates while keeping the original order
 blocks = list(dict.fromkeys(blocks))
 
 # Create the required folders if they don't exist
-for folder in ("advancement", "function"):
+if os.path.exists("generated"):
+	shutil.rmtree("generated")
+
+for folder in ("generated/advancement", "generated/function"):
 	os.makedirs(folder, exist_ok=True)
 
 scoreboard_add_lines = []
@@ -103,15 +105,15 @@ for block_id in blocks:
 
 	# Save the files
 	file_name = block_id.replace("minecraft:", "")
-	with open(f"advancement/{file_name}.json", "w", encoding="utf-8") as file:
+	with open(f"generated/advancement/{file_name}.json", "w", encoding="utf-8") as file:
 		file.write(advancement)
-	with open(f"function/{file_name}.mcfunction", "w", encoding="utf-8") as file:
+	with open(f"generated/function/{file_name}.mcfunction", "w", encoding="utf-8") as file:
 		file.write(function)
 
-with open("scoreboard_add.mcfunction", "w", encoding="utf-8") as file:
+with open("generated/scoreboard_add.mcfunction", "w", encoding="utf-8") as file:
 	file.write("\n".join(scoreboard_add_lines) + "\n")
 
-with open("advancement_check.mcfunction", "w", encoding="utf-8") as file:
+with open("generated/advancement_check.mcfunction", "w", encoding="utf-8") as file:
 	file.write("\n".join(advancement_check_lines) + "\n")
 
 

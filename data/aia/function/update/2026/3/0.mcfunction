@@ -42,4 +42,4 @@ scoreboard objectives add aia.data.item.sulfur_wall dummy
 
 scoreboard players set #max aia.data.collection.building.count 149
 scoreboard players set #max aia.data.collection.caves.count 189
-scoreboard players set #max aia.data.collection.collectionable.count 132
+scoreboard players set #max aia.data.collection.miscellaneous.count 132
