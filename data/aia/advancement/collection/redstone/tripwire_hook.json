@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "tripwire_hook"
+		},
+		"title": {
+			"text": "Tripwire Hook",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"tripwire_hook"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/redstone/lever",
+	"rewards": {
+		"function": "aia:advancement/item/tripwire_hook"
+	}
+}

@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "pink_stained_glass"
+		},
+		"title": {
+			"text": "Pink Stained Glass",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"pink_stained_glass"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/colored_blocks_1/magenta_stained_glass",
+	"rewards": {
+		"function": "aia:advancement/item/pink_stained_glass"
+	}
+}

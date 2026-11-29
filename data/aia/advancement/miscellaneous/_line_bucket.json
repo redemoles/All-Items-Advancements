@@ -1,8 +1,0 @@
-{
-	"criteria": {
-		"gamemode": {
-			"trigger": "minecraft:location"
-		}
-	},
-	"parent": "aia:miscellaneous/sulfur_cube_bucket"
-}

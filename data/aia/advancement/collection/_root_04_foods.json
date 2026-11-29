@@ -1,0 +1,1303 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:apple"
+		},
+		"title": {
+			"text": "Food",
+			"color": "#3FE7FF",
+			"bold": true
+		},
+		"description": {
+			"text": "",
+			"color": "green"
+		},
+		"background": "minecraft:block/beehive_front",
+		"frame": "challenge",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"bee_nest": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/bee_nest": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"beehive": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/beehive": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"honey_bottle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/honey_bottle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"honey_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/honey_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"honeycomb": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/honeycomb": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"honeycomb_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/honeycomb_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"glow_berries": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/glow_berries": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sweet_berries": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/sweet_berries": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"porkchop": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/porkchop": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"beef": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/beef": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mutton": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/mutton": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"chicken": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/chicken": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"rabbit": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/rabbit": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"rotten_flesh": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/rotten_flesh": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cooked_porkchop": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/cooked_porkchop": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cooked_beef": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/cooked_beef": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cooked_mutton": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/cooked_mutton": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cooked_chicken": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/cooked_chicken": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cooked_rabbit": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/cooked_rabbit": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"rabbit_stew": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/rabbit_stew": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"melon_seeds": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/melon_seeds": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"melon_slice": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/melon_slice": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"glistering_melon_slice": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/glistering_melon_slice": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"melon": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/melon": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pumpkin_seeds": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/pumpkin_seeds": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pumpkin": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/pumpkin": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"carved_pumpkin": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/carved_pumpkin": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"jack_o_lantern": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/jack_o_lantern": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pumpkin_pie": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/pumpkin_pie": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"brown_mushroom_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/brown_mushroom_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"red_mushroom_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/red_mushroom_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mushroom_stem": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/mushroom_stem": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"brown_mushroom": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/brown_mushroom": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"red_mushroom": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/red_mushroom": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"bowl": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/bowl": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mushroom_stew": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/mushroom_stew": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"spider_eye": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/spider_eye": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"fermented_spider_eye": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/fermented_spider_eye": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"kelp": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/kelp": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"dried_kelp": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/dried_kelp": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"dried_kelp_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/dried_kelp_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cod": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/cod": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cooked_cod": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/cooked_cod": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"salmon": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/salmon": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cooked_salmon": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/cooked_salmon": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pufferfish": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/pufferfish": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"tropical_fish": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/tropical_fish": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"beetroot": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/beetroot": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"beetroot_seeds": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/beetroot_seeds": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"beetroot_soup": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/beetroot_soup": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"potato": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/potato": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"baked_potato": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/baked_potato": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"poisonous_potato": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/poisonous_potato": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"carrot": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/carrot": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"golden_carrot": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/golden_carrot": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"apple": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/apple": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"golden_apple": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/golden_apple": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"enchanted_golden_apple": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/enchanted_golden_apple": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"suspicious_stew_blindness": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/suspicious_stew_blindness": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"suspicious_stew_fire_resistance": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/suspicious_stew_fire_resistance": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"suspicious_stew_jump_boost": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/suspicious_stew_jump_boost": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"suspicious_stew_nausea": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/suspicious_stew_nausea": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"suspicious_stew_night_vision": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/suspicious_stew_night_vision": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"suspicious_stew_poison": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/suspicious_stew_poison": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"suspicious_stew_regeneration": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/suspicious_stew_regeneration": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"suspicious_stew_saturation": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/suspicious_stew_saturation": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"suspicious_stew_weakness": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/suspicious_stew_weakness": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"suspicious_stew_wither": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/suspicious_stew_wither": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"wheat_seeds": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/wheat_seeds": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"wheat": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/wheat": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"hay_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/hay_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"bread": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/bread": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cocoa_beans": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/cocoa_beans": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cookie": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/cookie": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sugar_cane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/sugar_cane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sugar": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/sugar": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"egg": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/egg": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"blue_egg": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/blue_egg": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"brown_egg": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/brown_egg": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cake": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/foods/cake": true
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "ochre_froglight"
+		},
+		"title": {
+			"text": "Ochre Froglight",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"ochre_froglight"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/decoration/torchflower",
+	"rewards": {
+		"function": "aia:advancement/item/ochre_froglight"
+	}
+}

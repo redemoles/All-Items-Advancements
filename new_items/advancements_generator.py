@@ -45,7 +45,7 @@ template_advancement = """{
 			}
 		}
 	},
-	"parent": "aia:xxx/xxx",
+	"parent": "aia:collection/xxx/xxx",
 	"rewards": {
 		"function": "aia:advancement/item/___ITEM_FUNCTION___"
 	}
@@ -54,7 +54,7 @@ template_advancement = """{
 template_function = """
 execute if score #event_progress aia.data.temp matches 1 run data modify storage aia:temp item set value {description:"", item_name:"___ITEM_NAME___", item_id:"___ITEM_ID___", collection_name:"XXX", collection_id:"xxx"}
 execute if score #event_progress aia.data.temp matches 1 run function #aia:advancement with storage aia:temp item
-execute unless score #event_progress aia.data.temp matches 1 run advancement revoke @s only aia:xxx/___ITEM_ID___
+execute unless score #event_progress aia.data.temp matches 1 run advancement revoke @s only aia:collection/xxx/___ITEM_ID___
 """
 
 # Download a list of items
@@ -100,7 +100,7 @@ for block_id in blocks:
 
 	scoreboard_add_lines.append(f"scoreboard objectives add aia.data.item.{block_function} dummy")
 	advancement_check_lines.append(
-		f"execute if entity @p[tag=aia.temp,advancements={{aia:xxx/{block_function}=false}}] if score @s aia.data.item.{block_function} matches 1 run advancement grant @p[tag=aia.temp] only aia:xxx/{block_function}"
+		f"execute if entity @p[tag=aia.temp,advancements={{aia:xxx/{block_function}=false}}] if score @s aia.data.item.{block_function} matches 1 run advancement grant @p[tag=aia.temp] only aia:collection/xxx/{block_function}"
 	)
 
 	# Save the files

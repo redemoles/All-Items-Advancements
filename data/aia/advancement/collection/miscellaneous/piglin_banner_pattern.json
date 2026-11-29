@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "piglin_banner_pattern"
+		},
+		"title": {
+			"text": "Piglin Banner Pattern",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"piglin_banner_pattern"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/miscellaneous/skull_banner_pattern",
+	"rewards": {
+		"function": "aia:advancement/item/piglin_banner_pattern"
+	}
+}

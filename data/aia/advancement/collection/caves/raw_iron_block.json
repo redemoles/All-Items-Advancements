@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "raw_iron_block"
+		},
+		"title": {
+			"text": "Raw Iron Block",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"raw_iron_block"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/caves/raw_iron",
+	"rewards": {
+		"function": "aia:advancement/item/raw_iron_block"
+	}
+}

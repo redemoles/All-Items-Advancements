@@ -15,5 +15,6 @@ execute if score #last_update aia.data.update matches 26011..26012 run function 
 execute if score #last_update aia.data.update matches 26013 run function aia:update/2026/2/0
 execute if score #last_update aia.data.update matches 26020 run function aia:update/2026/3/0
 execute if score #last_update aia.data.update matches 26030 run function aia:update/2026/4/0
+execute if score #last_update aia.data.update matches 26040 run function aia:update/2026/4/1
 
-tellraw @a [{"text":"\n[","color":"#6F6F6F"},{"text":"All Items ","color":"#F9F9F9"},{"text":"Advancements ","color":"#3FB7FF"},{"text":"26.4.0","color":"#FFE73F"},{"text":"]"},{"text":" Datapack updated!","color":"#FFFFFF"}]
+tellraw @a [{"text":"\n[","color":"#6F6F6F"},{"text":"All Items ","color":"#F9F9F9"},{"text":"Advancements ","color":"#3FB7FF"},{"text":"26.4.1","color":"#FFE73F"},{"text":"]"},{"text":" Datapack updated!","color":"#FFFFFF"}]

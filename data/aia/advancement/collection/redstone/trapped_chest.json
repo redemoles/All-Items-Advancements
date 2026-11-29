@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "trapped_chest"
+		},
+		"title": {
+			"text": "Trapped Chest",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"trapped_chest"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/redstone/chest",
+	"rewards": {
+		"function": "aia:advancement/item/trapped_chest"
+	}
+}

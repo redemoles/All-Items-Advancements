@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "lily_pad"
+		},
+		"title": {
+			"text": "Lily Pad",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"lily_pad"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/decoration/shelf_mushroom",
+	"rewards": {
+		"function": "aia:advancement/item/lily_pad"
+	}
+}

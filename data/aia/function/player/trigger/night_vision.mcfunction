@@ -1,7 +1,7 @@
 
 #> aia:player/trigger/night_vision
 #
-# @within			aia:player/main
+# @within			aia:player/tick
 #
 #
 # @description		Activation/désactivation de la vision nocturne

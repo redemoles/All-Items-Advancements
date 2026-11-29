@@ -1,0 +1,886 @@
+{
+	"display": {
+		"icon": {
+			"id": "writable_book"
+		},
+		"title": {
+			"text": "Miscellaneous",
+			"color": "#3FE7FF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "challenge",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"bucket": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/bucket": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"milk_bucket": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/milk_bucket": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"powder_snow_bucket": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/powder_snow_bucket": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lava_bucket": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/lava_bucket": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"water_bucket": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/water_bucket": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cod_bucket": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/cod_bucket": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"salmon_bucket": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/salmon_bucket": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pufferfish_bucket": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/pufferfish_bucket": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"tropical_fish_bucket": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/tropical_fish_bucket": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"tadpole_bucket": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/tadpole_bucket": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"axolotl_bucket": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/axolotl_bucket": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sulfur_cube_bucket": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/sulfur_cube_bucket": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"admire_goat_horn": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/admire_goat_horn": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"call_goat_horn": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/call_goat_horn": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"dream_goat_horn": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/dream_goat_horn": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"feel_goat_horn": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/feel_goat_horn": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"ponder_goat_horn": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/ponder_goat_horn": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"seek_goat_horn": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/seek_goat_horn": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sing_goat_horn": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/sing_goat_horn": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"yearn_goat_horn": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/yearn_goat_horn": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"wither_skeleton_skull": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/wither_skeleton_skull": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"skeleton_skull": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/skeleton_skull": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"creeper_head": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/creeper_head": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"piglin_head": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/piglin_head": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"zombie_head": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/zombie_head": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"string": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/string": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"slime_ball": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/slime_ball": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"slime_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/slime_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lead": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/lead": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"phantom_membrane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/phantom_membrane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"breeze_rod": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/breeze_rod": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"wind_charge": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/wind_charge": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"trial_key": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/trial_key": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"ominous_trial_key": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/ominous_trial_key": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"heavy_core": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/heavy_core": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"echo_shard": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/echo_shard": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"experience_bottle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/experience_bottle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"name_tag": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/name_tag": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"paper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/paper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"ink_sac": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/ink_sac": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"glow_ink_sac": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/glow_ink_sac": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"book": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/book": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"writable_book": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/writable_book": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"written_book": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/written_book": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"enchanted_book": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/enchanted_book": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gunpowder": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/gunpowder": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"firework_star": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/firework_star": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"fire_charge": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/fire_charge": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"firework_rocket": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/firework_rocket": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"feather": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/feather": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"leather": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/leather": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"rabbit_hide": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/rabbit_hide": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"rabbit_foot": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/rabbit_foot": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"armadillo_scute": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/armadillo_scute": true
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"parent": "aia:collection/_root_14_miscellaneous"
+}

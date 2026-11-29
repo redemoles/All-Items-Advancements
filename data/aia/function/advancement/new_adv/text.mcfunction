@@ -12,4 +12,4 @@ $tellraw @a[predicate=aia:id_team] [{"text":""},{"selector":"@s","bold":true},{"
 scoreboard players set @s aia.sound.item 1
 
 ## Don de l'advancements aux alliés
-$advancement grant @a[predicate=aia:id_team] only aia:$(collection_id)/$(item_id)
+$advancement grant @a[predicate=aia:id_team] only aia:collection/$(collection_id)/$(item_id)

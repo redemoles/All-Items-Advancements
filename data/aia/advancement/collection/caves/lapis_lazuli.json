@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "lapis_lazuli"
+		},
+		"title": {
+			"text": "Lapis Lazuli",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"lapis_lazuli"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/caves/lapis_ore",
+	"rewards": {
+		"function": "aia:advancement/item/lapis_lazuli"
+	}
+}

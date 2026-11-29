@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "filled_map"
+		},
+		"title": {
+			"text": "Filled Map",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"filled_map"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/miscellaneous/_challenge_maps",
+	"rewards": {
+		"function": "aia:advancement/item/filled_map"
+	}
+}

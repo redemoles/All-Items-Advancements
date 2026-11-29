@@ -1,8 +1,0 @@
-{
-	"criteria": {
-		"gamemode": {
-			"trigger": "minecraft:location"
-		}
-	},
-	"parent": "aia:caves/waxed_lightning_rod"
-}

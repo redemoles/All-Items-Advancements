@@ -1,0 +1,486 @@
+{
+	"display": {
+		"icon": {
+			"id": "amethyst_block"
+		},
+		"title": {
+			"text": "Biomes and Geode",
+			"color": "#3FE7FF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "challenge",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"sculk": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/sculk": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sculk_catalyst": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/sculk_catalyst": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sculk_shrieker": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/sculk_shrieker": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sculk_sensor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/sculk_sensor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"calibrated_sculk_sensor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/calibrated_sculk_sensor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sculk_vein": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/sculk_vein": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"glow_lichen": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/glow_lichen": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"dripstone_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/dripstone_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pointed_dripstone": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/pointed_dripstone": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"potent_sulfur": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/potent_sulfur": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sulfur_spike": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/sulfur_spike": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"moss_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/moss_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"moss_carpet": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/moss_carpet": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"azalea": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/azalea": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"flowering_azalea": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/flowering_azalea": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"azalea_leaves": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/azalea_leaves": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"flowering_azalea_leaves": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/flowering_azalea_leaves": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"rooted_dirt": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/rooted_dirt": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"hanging_roots": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/hanging_roots": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"spore_blossom": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/spore_blossom": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"big_dripleaf": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/big_dripleaf": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"small_dripleaf": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/small_dripleaf": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"calcite": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/calcite": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"amethyst_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/amethyst_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"amethyst_cluster": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/amethyst_cluster": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"large_amethyst_bud": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/large_amethyst_bud": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"medium_amethyst_bud": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/medium_amethyst_bud": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"small_amethyst_bud": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/small_amethyst_bud": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"amethyst_shard": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/caves/amethyst_shard": true
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"parent": "aia:collection/caves/_fake_void_1"
+}

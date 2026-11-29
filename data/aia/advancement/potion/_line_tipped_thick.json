@@ -1,8 +1,0 @@
-{
-	"criteria": {
-		"gamemode": {
-			"trigger": "minecraft:location"
-		}
-	},
-	"parent": "aia:potion/tipped_arrow_instant_damage_thick"
-}

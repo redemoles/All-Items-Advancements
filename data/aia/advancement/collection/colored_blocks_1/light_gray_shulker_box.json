@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "light_gray_shulker_box"
+		},
+		"title": {
+			"text": "Light Gray Shulker Box",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"light_gray_shulker_box"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/colored_blocks_1/white_shulker_box",
+	"rewards": {
+		"function": "aia:advancement/item/light_gray_shulker_box"
+	}
+}

@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "pink_terracotta"
+		},
+		"title": {
+			"text": "Pink Terracotta",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"pink_terracotta"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/colored_blocks_1/magenta_terracotta",
+	"rewards": {
+		"function": "aia:advancement/item/pink_terracotta"
+	}
+}

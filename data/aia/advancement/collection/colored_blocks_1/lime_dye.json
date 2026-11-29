@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "lime_dye"
+		},
+		"title": {
+			"text": "Lime Dye",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"lime_dye"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/colored_blocks_1/light_blue_dye",
+	"rewards": {
+		"function": "aia:advancement/item/lime_dye"
+	}
+}

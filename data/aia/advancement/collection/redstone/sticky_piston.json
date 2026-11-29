@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "sticky_piston"
+		},
+		"title": {
+			"text": "Sticky Piston",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"sticky_piston"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/redstone/piston",
+	"rewards": {
+		"function": "aia:advancement/item/sticky_piston"
+	}
+}

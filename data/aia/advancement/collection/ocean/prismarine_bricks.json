@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "prismarine_bricks"
+		},
+		"title": {
+			"text": "Prismarine Bricks",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"prismarine_bricks"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/ocean/prismarine_wall",
+	"rewards": {
+		"function": "aia:advancement/item/prismarine_bricks"
+	}
+}

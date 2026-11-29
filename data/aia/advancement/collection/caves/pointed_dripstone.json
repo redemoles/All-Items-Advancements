@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "pointed_dripstone"
+		},
+		"title": {
+			"text": "Pointed Dripstone",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"pointed_dripstone"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/caves/dripstone_block",
+	"rewards": {
+		"function": "aia:advancement/item/pointed_dripstone"
+	}
+}

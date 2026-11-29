@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "pufferfish"
+		},
+		"title": {
+			"text": "Pufferfish",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"pufferfish"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/foods/cooked_salmon",
+	"rewards": {
+		"function": "aia:advancement/item/pufferfish"
+	}
+}

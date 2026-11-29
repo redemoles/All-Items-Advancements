@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "birch_button"
+		},
+		"title": {
+			"text": "Birch Button",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"birch_button"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/woods/birch_pressure_plate",
+	"rewards": {
+		"function": "aia:advancement/item/birch_button"
+	}
+}

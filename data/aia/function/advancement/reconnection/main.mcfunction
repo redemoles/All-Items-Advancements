@@ -1,7 +1,7 @@
 
 #> aia:advancement/reconnection/main
 #
-# @within			aia:player/main
+# @within			aia:player/tick
 #
 #
 # @description		Reconnexion d'un joueur en jeu

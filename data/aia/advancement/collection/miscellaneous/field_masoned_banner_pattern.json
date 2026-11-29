@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "field_masoned_banner_pattern"
+		},
+		"title": {
+			"text": "Field Masoned Banner Pattern",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"field_masoned_banner_pattern"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/miscellaneous/creeper_banner_pattern",
+	"rewards": {
+		"function": "aia:advancement/item/field_masoned_banner_pattern"
+	}
+}

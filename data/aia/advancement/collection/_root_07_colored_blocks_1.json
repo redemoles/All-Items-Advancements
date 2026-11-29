@@ -1,0 +1,3207 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:white_dye"
+		},
+		"title": {
+			"text": "Colored blocks",
+			"color": "#3FE7FF",
+			"bold": true
+		},
+		"description": {
+			"text": "",
+			"color": "green"
+		},
+		"background": "minecraft:block/terracotta",
+		"frame": "challenge",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"blue_bundle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/blue_bundle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cyan_bundle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/cyan_bundle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_blue_bundle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_blue_bundle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lime_bundle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/lime_bundle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"green_bundle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/green_bundle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"brown_bundle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/brown_bundle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"yellow_bundle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/yellow_bundle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"orange_bundle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/orange_bundle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"red_bundle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/red_bundle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"purple_bundle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/purple_bundle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"magenta_bundle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/magenta_bundle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pink_bundle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/pink_bundle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"white_bundle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/white_bundle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_gray_bundle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_gray_bundle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gray_bundle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/gray_bundle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"black_bundle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/black_bundle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"bundle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/bundle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"blue_candle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/blue_candle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cyan_candle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/cyan_candle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_blue_candle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_blue_candle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lime_candle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/lime_candle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"green_candle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/green_candle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"brown_candle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/brown_candle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"yellow_candle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/yellow_candle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"orange_candle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/orange_candle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"red_candle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/red_candle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"purple_candle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/purple_candle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"magenta_candle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/magenta_candle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pink_candle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/pink_candle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"white_candle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/white_candle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_gray_candle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_gray_candle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gray_candle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/gray_candle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"black_candle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/black_candle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"candle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/candle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"blue_concrete_powder": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/blue_concrete_powder": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cyan_concrete_powder": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/cyan_concrete_powder": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_blue_concrete_powder": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_blue_concrete_powder": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lime_concrete_powder": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/lime_concrete_powder": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"green_concrete_powder": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/green_concrete_powder": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"brown_concrete_powder": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/brown_concrete_powder": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"yellow_concrete_powder": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/yellow_concrete_powder": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"orange_concrete_powder": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/orange_concrete_powder": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"red_concrete_powder": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/red_concrete_powder": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"purple_concrete_powder": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/purple_concrete_powder": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"magenta_concrete_powder": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/magenta_concrete_powder": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pink_concrete_powder": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/pink_concrete_powder": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"white_concrete_powder": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/white_concrete_powder": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_gray_concrete_powder": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_gray_concrete_powder": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gray_concrete_powder": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/gray_concrete_powder": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"black_concrete_powder": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/black_concrete_powder": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"blue_concrete": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/blue_concrete": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cyan_concrete": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/cyan_concrete": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_blue_concrete": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_blue_concrete": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lime_concrete": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/lime_concrete": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"green_concrete": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/green_concrete": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"brown_concrete": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/brown_concrete": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"yellow_concrete": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/yellow_concrete": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"orange_concrete": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/orange_concrete": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"red_concrete": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/red_concrete": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"purple_concrete": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/purple_concrete": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"magenta_concrete": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/magenta_concrete": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pink_concrete": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/pink_concrete": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"white_concrete": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/white_concrete": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_gray_concrete": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_gray_concrete": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gray_concrete": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/gray_concrete": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"black_concrete": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/black_concrete": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"blue_concrete_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/blue_concrete_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cyan_concrete_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/cyan_concrete_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_blue_concrete_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_blue_concrete_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lime_concrete_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/lime_concrete_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"green_concrete_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/green_concrete_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"brown_concrete_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/brown_concrete_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"yellow_concrete_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/yellow_concrete_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"orange_concrete_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/orange_concrete_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"red_concrete_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/red_concrete_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"purple_concrete_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/purple_concrete_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"magenta_concrete_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/magenta_concrete_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pink_concrete_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/pink_concrete_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"white_concrete_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/white_concrete_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_gray_concrete_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_gray_concrete_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gray_concrete_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/gray_concrete_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"black_concrete_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/black_concrete_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"blue_concrete_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/blue_concrete_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cyan_concrete_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/cyan_concrete_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_blue_concrete_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_blue_concrete_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lime_concrete_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/lime_concrete_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"green_concrete_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/green_concrete_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"brown_concrete_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/brown_concrete_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"yellow_concrete_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/yellow_concrete_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"orange_concrete_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/orange_concrete_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"red_concrete_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/red_concrete_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"purple_concrete_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/purple_concrete_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"magenta_concrete_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/magenta_concrete_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pink_concrete_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/pink_concrete_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"white_concrete_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/white_concrete_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_gray_concrete_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_gray_concrete_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gray_concrete_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/gray_concrete_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"black_concrete_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/black_concrete_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"blue_dye": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/blue_dye": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cyan_dye": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/cyan_dye": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_blue_dye": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_blue_dye": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lime_dye": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/lime_dye": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"green_dye": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/green_dye": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"brown_dye": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/brown_dye": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"yellow_dye": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/yellow_dye": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"orange_dye": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/orange_dye": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"red_dye": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/red_dye": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"purple_dye": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/purple_dye": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"magenta_dye": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/magenta_dye": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pink_dye": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/pink_dye": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"white_dye": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/white_dye": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_gray_dye": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_gray_dye": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gray_dye": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/gray_dye": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"black_dye": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/black_dye": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"blue_glazed_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/blue_glazed_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cyan_glazed_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/cyan_glazed_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_blue_glazed_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_blue_glazed_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lime_glazed_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/lime_glazed_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"green_glazed_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/green_glazed_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"brown_glazed_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/brown_glazed_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"yellow_glazed_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/yellow_glazed_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"orange_glazed_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/orange_glazed_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"red_glazed_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/red_glazed_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"purple_glazed_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/purple_glazed_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"magenta_glazed_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/magenta_glazed_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pink_glazed_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/pink_glazed_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"white_glazed_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/white_glazed_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_gray_glazed_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_gray_glazed_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gray_glazed_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/gray_glazed_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"black_glazed_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/black_glazed_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"blue_shulker_box": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/blue_shulker_box": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cyan_shulker_box": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/cyan_shulker_box": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_blue_shulker_box": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_blue_shulker_box": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lime_shulker_box": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/lime_shulker_box": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"green_shulker_box": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/green_shulker_box": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"brown_shulker_box": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/brown_shulker_box": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"yellow_shulker_box": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/yellow_shulker_box": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"orange_shulker_box": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/orange_shulker_box": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"red_shulker_box": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/red_shulker_box": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"purple_shulker_box": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/purple_shulker_box": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"magenta_shulker_box": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/magenta_shulker_box": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pink_shulker_box": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/pink_shulker_box": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"white_shulker_box": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/white_shulker_box": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_gray_shulker_box": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_gray_shulker_box": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gray_shulker_box": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/gray_shulker_box": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"black_shulker_box": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/black_shulker_box": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"shulker_box": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/shulker_box": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"blue_stained_glass_pane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/blue_stained_glass_pane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cyan_stained_glass_pane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/cyan_stained_glass_pane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_blue_stained_glass_pane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_blue_stained_glass_pane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lime_stained_glass_pane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/lime_stained_glass_pane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"green_stained_glass_pane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/green_stained_glass_pane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"brown_stained_glass_pane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/brown_stained_glass_pane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"yellow_stained_glass_pane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/yellow_stained_glass_pane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"orange_stained_glass_pane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/orange_stained_glass_pane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"red_stained_glass_pane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/red_stained_glass_pane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"purple_stained_glass_pane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/purple_stained_glass_pane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"magenta_stained_glass_pane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/magenta_stained_glass_pane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pink_stained_glass_pane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/pink_stained_glass_pane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"white_stained_glass_pane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/white_stained_glass_pane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_gray_stained_glass_pane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_gray_stained_glass_pane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gray_stained_glass_pane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/gray_stained_glass_pane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"black_stained_glass_pane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/black_stained_glass_pane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"glass_pane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/glass_pane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"blue_stained_glass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/blue_stained_glass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cyan_stained_glass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/cyan_stained_glass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_blue_stained_glass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_blue_stained_glass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lime_stained_glass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/lime_stained_glass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"green_stained_glass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/green_stained_glass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"brown_stained_glass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/brown_stained_glass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"yellow_stained_glass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/yellow_stained_glass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"orange_stained_glass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/orange_stained_glass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"red_stained_glass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/red_stained_glass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"purple_stained_glass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/purple_stained_glass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"magenta_stained_glass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/magenta_stained_glass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pink_stained_glass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/pink_stained_glass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"white_stained_glass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/white_stained_glass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_gray_stained_glass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_gray_stained_glass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gray_stained_glass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/gray_stained_glass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"black_stained_glass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/black_stained_glass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"glass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/glass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"tinted_glass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/tinted_glass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"blue_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/blue_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cyan_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/cyan_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_blue_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_blue_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lime_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/lime_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"green_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/green_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"brown_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/brown_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"yellow_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/yellow_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"orange_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/orange_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"red_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/red_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"purple_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/purple_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"magenta_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/magenta_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pink_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/pink_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"white_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/white_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_gray_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/light_gray_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gray_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/gray_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"black_terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/black_terracotta": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"terracotta": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/colored_blocks_1/terracotta": true
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

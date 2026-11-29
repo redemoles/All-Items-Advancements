@@ -1,0 +1,247 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:knowledge_book"
+		},
+		"title": {
+			"text": "All Items Advancements",
+			"color": "#FFE73F",
+			"bold": true
+		},
+		"description": {
+			"text": "",
+			"color": "green"
+		},
+		"background": "minecraft:block/yellow_terracotta",
+		"frame": "challenge",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"_root_02_woods": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/_root_02_woods": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"_root_03_tools": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/_root_03_tools": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"_root_04_foods": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/_root_04_foods": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"_root_05_redstone": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/_root_05_redstone": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"_root_06_decoration": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/_root_06_decoration": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"_root_07_colored_blocks_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/_root_07_colored_blocks_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"_root_07_colored_blocks_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/_root_07_colored_blocks_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"_root_08_ocean": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/_root_08_ocean": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"_root_09_building": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/_root_09_building": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"_root_10_caves": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/_root_10_caves": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"_root_11_nether": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/_root_11_nether": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"_root_12_enchantments": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/_root_12_enchantments": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"_root_13_potion": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/_root_13_potion": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"_root_14_miscellaneous": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/_root_14_miscellaneous": true
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,7 +1,7 @@
 
 #> aia:player/join_team
 #
-# @within			aia:player/main
+# @within			aia:player/tick
 #
 #
 # @description		Intégration dans une équipe

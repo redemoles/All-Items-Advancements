@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "green_shulker_box"
+		},
+		"title": {
+			"text": "Green Shulker Box",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"green_shulker_box"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/colored_blocks_1/lime_shulker_box",
+	"rewards": {
+		"function": "aia:advancement/item/green_shulker_box"
+	}
+}

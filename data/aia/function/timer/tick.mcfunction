@@ -8,7 +8,7 @@
 #
 
 ## Joueurs
-execute as @a run function aia:player/main
+execute as @a run function aia:player/tick
 
 execute unless score #event_progress aia.data.temp matches 1.. run return fail
 

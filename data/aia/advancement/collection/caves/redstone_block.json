@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "redstone_block"
+		},
+		"title": {
+			"text": "Redstone Block",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"redstone_block"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/caves/redstone",
+	"rewards": {
+		"function": "aia:advancement/item/redstone_block"
+	}
+}

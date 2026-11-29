@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "stripped_dark_oak_wood"
+		},
+		"title": {
+			"text": "Stripped Dark Oak Wood",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"stripped_dark_oak_wood"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/woods/dark_oak_wood",
+	"rewards": {
+		"function": "aia:advancement/item/stripped_dark_oak_wood"
+	}
+}

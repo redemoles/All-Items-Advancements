@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "beehive"
+		},
+		"title": {
+			"text": "Beehive",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"beehive"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/foods/bee_nest",
+	"rewards": {
+		"function": "aia:advancement/item/beehive"
+	}
+}

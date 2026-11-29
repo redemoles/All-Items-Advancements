@@ -1,0 +1,406 @@
+{
+	"display": {
+		"icon": {
+			"id": "decorated_pot"
+		},
+		"title": {
+			"text": "Pottery",
+			"color": "#3FE7FF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "challenge",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"decorated_pot": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/decorated_pot": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"angler_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/angler_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"archer_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/archer_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"arms_up_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/arms_up_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"blade_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/blade_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"brewer_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/brewer_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"burn_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/burn_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"danger_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/danger_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"explorer_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/explorer_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"flow_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/flow_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"friend_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/friend_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"guster_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/guster_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"heart_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/heart_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"heartbreak_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/heartbreak_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"howl_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/howl_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"miner_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/miner_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mourner_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/mourner_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"plenty_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/plenty_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"prize_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/prize_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"scrape_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/scrape_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sheaf_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/sheaf_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"shelter_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/shelter_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"skull_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/skull_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"snort_pottery_sherd": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/snort_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"parent": "aia:collection/miscellaneous/_fake_challenge_no_misc"
+}

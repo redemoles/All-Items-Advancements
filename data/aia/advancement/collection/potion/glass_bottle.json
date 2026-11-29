@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "glass_bottle"
+		},
+		"title": {
+			"text": "Glass Bottle",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"glass_bottle"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/potion/ominous_bottle_5",
+	"rewards": {
+		"function": "aia:advancement/item/glass_bottle"
+	}
+}

@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "blue_banner"
+		},
+		"title": {
+			"text": "Blue Banner",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"blue_banner"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/colored_blocks_2/_fake_challenge_other",
+	"rewards": {
+		"function": "aia:advancement/item/blue_banner"
+	}
+}

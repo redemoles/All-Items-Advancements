@@ -43,6 +43,9 @@ scoreboard objectives add aia.score.rank.inv dummy
 scoreboard objectives add aia.data.numbers dummy
 scoreboard players set #1m aia.data.numbers 1000000
 
+# Timer de hotbar désactivé lorsqu'un lit est utilisé
+scoreboard objectives add aia.player.bed_hotbar dummy
+
 ## Scoreboards d'affichage
 # Objectifs
 scoreboard objectives add aia.stats.team.score dummy [{"text":"Team Score"}]

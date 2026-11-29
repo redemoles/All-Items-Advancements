@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "warped_stem"
+		},
+		"title": {
+			"text": "Warped Stem",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"warped_stem"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/woods/warped_fungus",
+	"rewards": {
+		"function": "aia:advancement/item/warped_stem"
+	}
+}

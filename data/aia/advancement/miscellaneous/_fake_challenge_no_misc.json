@@ -1,8 +1,0 @@
-{
-	"criteria": {
-		"gamemode": {
-			"trigger": "minecraft:impossible"
-		}
-	},
-	"parent": "aia:_root_14_miscellaneous"
-}

@@ -1,7 +1,7 @@
 
 #> aia:player/pre_game
 #
-# @within			aia:player/main
+# @within			aia:player/tick
 #
 #
 # @description		Joueur sans équipe

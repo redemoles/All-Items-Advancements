@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "hay_block"
+		},
+		"title": {
+			"text": "Hay Block",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"hay_block"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/foods/wheat",
+	"rewards": {
+		"function": "aia:advancement/item/hay_block"
+	}
+}

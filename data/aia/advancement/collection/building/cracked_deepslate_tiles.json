@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "cracked_deepslate_tiles"
+		},
+		"title": {
+			"text": "Cracked Deepslate Tiles",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"cracked_deepslate_tiles"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/building/chiseled_deepslate",
+	"rewards": {
+		"function": "aia:advancement/item/cracked_deepslate_tiles"
+	}
+}

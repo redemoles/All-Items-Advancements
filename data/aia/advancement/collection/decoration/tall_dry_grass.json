@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "tall_dry_grass"
+		},
+		"title": {
+			"text": "Tall Dry Grass",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"tall_dry_grass"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/decoration/cactus_flower",
+	"rewards": {
+		"function": "aia:advancement/item/tall_dry_grass"
+	}
+}

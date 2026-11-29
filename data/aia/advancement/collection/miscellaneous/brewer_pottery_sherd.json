@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "brewer_pottery_sherd"
+		},
+		"title": {
+			"text": "Brewer Pottery Sherd",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"brewer_pottery_sherd"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/miscellaneous/arms_up_pottery_sherd",
+	"rewards": {
+		"function": "aia:advancement/item/brewer_pottery_sherd"
+	}
+}
