@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "glowstone_dust"
+			"id": "minecraft:glowstone_dust"
 		},
 		"title": {
 			"text": "Strong Potions",
@@ -27,6 +27,38 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/potion/lingering_potion_empty_thick": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lingering_potion_instant_damage_thick": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/lingering_potion_instant_damage_thick": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lingering_potion_instant_health_thick": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/lingering_potion_instant_health_thick": true
 							}
 						}
 					}
@@ -145,198 +177,6 @@
 				}
 			}
 		},
-		"lingering_potion_instant_damage_thick": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/lingering_potion_instant_damage_thick": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"lingering_potion_instant_health_thick": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/lingering_potion_instant_health_thick": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_empty_thick": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_empty_thick": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_jump_boost_thick": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_jump_boost_thick": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_poison_thick": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_poison_thick": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_regeneration_thick": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_regeneration_thick": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_slowness_thick": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_slowness_thick": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_strength_thick": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_strength_thick": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_swiftness_thick": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_swiftness_thick": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_turtle_master_thick": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_turtle_master_thick": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_instant_damage_thick": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_instant_damage_thick": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_instant_health_thick": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_instant_health_thick": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"potion_empty_thick": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -347,6 +187,38 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/potion/potion_empty_thick": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"potion_instant_damage_thick": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/potion_instant_damage_thick": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"potion_instant_health_thick": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/potion_instant_health_thick": true
 							}
 						}
 					}
@@ -465,7 +337,7 @@
 				}
 			}
 		},
-		"potion_instant_damage_thick": {
+		"splash_potion_empty_thick": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -474,14 +346,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/potion/potion_instant_damage_thick": true
+								"aia:collection/potion/splash_potion_empty_thick": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"potion_instant_health_thick": {
+		"splash_potion_instant_damage_thick": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -490,7 +362,135 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/potion/potion_instant_health_thick": true
+								"aia:collection/potion/splash_potion_instant_damage_thick": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_instant_health_thick": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_instant_health_thick": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_jump_boost_thick": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_jump_boost_thick": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_poison_thick": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_poison_thick": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_regeneration_thick": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_regeneration_thick": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_slowness_thick": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_slowness_thick": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_strength_thick": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_strength_thick": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_swiftness_thick": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_swiftness_thick": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_turtle_master_thick": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_turtle_master_thick": true
 							}
 						}
 					}

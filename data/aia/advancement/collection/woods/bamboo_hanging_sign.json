@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "bamboo_hanging_sign"
+			"id": "minecraft:bamboo_hanging_sign"
 		},
 		"title": {
 			"text": "Bamboo Hanging Sign",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"bamboo_hanging_sign"
+							"minecraft:bamboo_hanging_sign"
 						],
 						"count": {
 							"min": 1

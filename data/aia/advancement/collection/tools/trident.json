@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "trident"
+			"id": "minecraft:trident"
 		},
 		"title": {
 			"text": "Trident",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"trident"
-						]
+							"minecraft:trident"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

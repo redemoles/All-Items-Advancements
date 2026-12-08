@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "light_gray_stained_glass"
+			"id": "minecraft:light_gray_stained_glass"
 		},
 		"title": {
 			"text": "Light Gray Stained Glass",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"light_gray_stained_glass"
+							"minecraft:light_gray_stained_glass"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "mace"
+			"id": "minecraft:mace"
 		},
 		"title": {
 			"text": "Mace",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"mace"
-						]
+							"minecraft:mace"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

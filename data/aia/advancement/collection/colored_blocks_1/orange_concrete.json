@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "orange_concrete"
+			"id": "minecraft:orange_concrete"
 		},
 		"title": {
 			"text": "Orange Concrete",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"orange_concrete"
+							"minecraft:orange_concrete"
 						],
 						"count": {
 							"min": 1

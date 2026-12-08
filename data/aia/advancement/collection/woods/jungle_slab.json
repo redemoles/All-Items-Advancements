@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "jungle_slab"
+			"id": "minecraft:jungle_slab"
 		},
 		"title": {
 			"text": "Jungle Slab",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"jungle_slab"
+							"minecraft:jungle_slab"
 						],
 						"count": {
 							"min": 1

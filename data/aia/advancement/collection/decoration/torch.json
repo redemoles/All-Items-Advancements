@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "torch"
+			"id": "minecraft:torch"
 		},
 		"title": {
 			"text": "Torch",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"torch"
+							"minecraft:torch"
 						],
 						"count": {
 							"min": 1

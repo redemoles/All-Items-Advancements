@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cooked_salmon"
+			"id": "minecraft:cooked_salmon"
 		},
 		"title": {
 			"text": "Cooked Salmon",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cooked_salmon"
+							"minecraft:cooked_salmon"
 						],
 						"count": {
 							"min": 1

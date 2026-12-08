@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "jungle_shelf"
+			"id": "minecraft:jungle_shelf"
 		},
 		"title": {
 			"text": "Jungle Shelf",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"jungle_shelf"
+							"minecraft:jungle_shelf"
 						],
 						"count": {
 							"min": 1

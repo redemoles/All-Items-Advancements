@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "stonecutter"
+			"id": "minecraft:stonecutter"
 		},
 		"title": {
 			"text": "Stonecutter",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"stonecutter"
+							"minecraft:stonecutter"
 						],
 						"count": {
 							"min": 1

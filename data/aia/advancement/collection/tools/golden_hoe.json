@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "golden_hoe"
+			"id": "minecraft:golden_hoe"
 		},
 		"title": {
 			"text": "Golden Hoe",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"golden_hoe"
-						]
+							"minecraft:golden_hoe"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

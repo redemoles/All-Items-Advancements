@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "white_banner"
+			"id": "minecraft:white_banner"
 		},
 		"title": {
 			"text": "White Banner",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"white_banner"
+							"minecraft:white_banner"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "dried_kelp"
+			"id": "minecraft:dried_kelp"
 		},
 		"title": {
 			"text": "Dried Kelp",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"dried_kelp"
+							"minecraft:dried_kelp"
 						],
 						"count": {
 							"min": 1

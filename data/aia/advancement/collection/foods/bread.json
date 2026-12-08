@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "bread"
+			"id": "minecraft:bread"
 		},
 		"title": {
 			"text": "Bread",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"bread"
+							"minecraft:bread"
 						],
 						"count": {
 							"min": 1

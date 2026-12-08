@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "music_disc_13"
+			"id": "minecraft:music_disc_13"
 		},
 		"title": {
 			"text": "Music Disc 13",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"music_disc_13"
+							"minecraft:music_disc_13"
 						],
 						"count": {
 							"min": 1

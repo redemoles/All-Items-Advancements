@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "polished_tuff_slab"
+			"id": "minecraft:polished_tuff_slab"
 		},
 		"title": {
 			"text": "Polished Tuff Slab",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"polished_tuff_slab"
+							"minecraft:polished_tuff_slab"
 						],
 						"count": {
 							"min": 1

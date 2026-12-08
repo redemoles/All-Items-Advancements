@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "lime_dye"
+			"id": "minecraft:lime_dye"
 		},
 		"title": {
 			"text": "Lime Dye",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"lime_dye"
+							"minecraft:lime_dye"
 						],
 						"count": {
 							"min": 1

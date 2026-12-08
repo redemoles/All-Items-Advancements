@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:coal"
+		},
+		"title": {
+			"text": "Coal",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:coal"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/underground/coal_ore",
+	"rewards": {
+		"function": "aia:advancement/item/coal"
+	}
+}

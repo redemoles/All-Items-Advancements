@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "polished_deepslate_stairs"
+			"id": "minecraft:polished_deepslate_stairs"
 		},
 		"title": {
 			"text": "Polished Deepslate Stairs",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"polished_deepslate_stairs"
+							"minecraft:polished_deepslate_stairs"
 						],
 						"count": {
 							"min": 1

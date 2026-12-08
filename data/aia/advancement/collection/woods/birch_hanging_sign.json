@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "birch_hanging_sign"
+			"id": "minecraft:birch_hanging_sign"
 		},
 		"title": {
 			"text": "Birch Hanging Sign",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"birch_hanging_sign"
+							"minecraft:birch_hanging_sign"
 						],
 						"count": {
 							"min": 1

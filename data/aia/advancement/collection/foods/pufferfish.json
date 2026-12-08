@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pufferfish"
+			"id": "minecraft:pufferfish"
 		},
 		"title": {
 			"text": "Pufferfish",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pufferfish"
+							"minecraft:pufferfish"
 						],
 						"count": {
 							"min": 1

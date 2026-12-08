@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cobblestone_wall"
+			"id": "minecraft:cobblestone_wall"
 		},
 		"title": {
 			"text": "Cobblestone Wall",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cobblestone_wall"
+							"minecraft:cobblestone_wall"
 						],
 						"count": {
 							"min": 1

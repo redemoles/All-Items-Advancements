@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "andesite_wall"
+			"id": "minecraft:andesite_wall"
 		},
 		"title": {
 			"text": "Andesite Wall",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"andesite_wall"
+							"minecraft:andesite_wall"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "dead_brain_coral"
+			"id": "minecraft:dead_brain_coral"
 		},
 		"title": {
 			"text": "Dead Brain Coral",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"dead_brain_coral"
+							"minecraft:dead_brain_coral"
 						],
 						"count": {
 							"min": 1

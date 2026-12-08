@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "spruce_hanging_sign"
+			"id": "minecraft:spruce_hanging_sign"
 		},
 		"title": {
 			"text": "Spruce Hanging Sign",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"spruce_hanging_sign"
+							"minecraft:spruce_hanging_sign"
 						],
 						"count": {
 							"min": 1

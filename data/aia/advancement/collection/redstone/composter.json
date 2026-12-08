@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "composter"
+			"id": "minecraft:composter"
 		},
 		"title": {
 			"text": "Composter",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"composter"
+							"minecraft:composter"
 						],
 						"count": {
 							"min": 1

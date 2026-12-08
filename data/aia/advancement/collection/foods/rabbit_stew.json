@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "rabbit_stew"
+			"id": "minecraft:rabbit_stew"
 		},
 		"title": {
 			"text": "Rabbit Stew",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"rabbit_stew"
+							"minecraft:rabbit_stew"
 						],
 						"count": {
 							"min": 1

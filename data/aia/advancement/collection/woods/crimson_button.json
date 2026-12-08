@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "crimson_button"
+			"id": "minecraft:crimson_button"
 		},
 		"title": {
 			"text": "Crimson Button",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"crimson_button"
+							"minecraft:crimson_button"
 						],
 						"count": {
 							"min": 1

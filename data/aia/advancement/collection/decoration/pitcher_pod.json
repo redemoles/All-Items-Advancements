@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pitcher_pod"
+			"id": "minecraft:pitcher_pod"
 		},
 		"title": {
 			"text": "Pitcher Pod",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pitcher_pod"
+							"minecraft:pitcher_pod"
 						],
 						"count": {
 							"min": 1

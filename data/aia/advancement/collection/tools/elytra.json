@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "elytra"
+			"id": "minecraft:elytra"
 		},
 		"title": {
 			"text": "Elytra",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"elytra"
-						]
+							"minecraft:elytra"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

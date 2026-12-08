@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "friend_pottery_sherd"
+			"id": "minecraft:friend_pottery_sherd"
 		},
 		"title": {
 			"text": "Friend Pottery Sherd",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"friend_pottery_sherd"
+							"minecraft:friend_pottery_sherd"
 						],
 						"count": {
 							"min": 1

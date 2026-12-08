@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "black_banner"
+			"id": "minecraft:black_banner"
 		},
 		"title": {
 			"text": "Black Banner",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"black_banner"
+							"minecraft:black_banner"
 						],
 						"count": {
 							"min": 1

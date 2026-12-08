@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "tuff"
+			"id": "minecraft:tuff"
 		},
 		"title": {
 			"text": "Tuff",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"tuff"
+							"minecraft:tuff"
 						],
 						"count": {
 							"min": 1

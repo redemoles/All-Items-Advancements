@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "rose_bush"
+			"id": "minecraft:rose_bush"
 		},
 		"title": {
 			"text": "Rose Bush",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"rose_bush"
+							"minecraft:rose_bush"
 						],
 						"count": {
 							"min": 1

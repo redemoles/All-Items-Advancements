@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "tadpole_bucket"
+			"id": "minecraft:tadpole_bucket"
 		},
 		"title": {
 			"text": "Tadpole Bucket",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"tadpole_bucket"
+							"minecraft:tadpole_bucket"
 						],
 						"count": {
 							"min": 1

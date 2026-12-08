@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "flow_armor_trim_smithing_template"
+			"id": "minecraft:flow_armor_trim_smithing_template"
 		},
 		"title": {
 			"text": "Flow Armor Trim Smithing Template",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"flow_armor_trim_smithing_template"
+							"minecraft:flow_armor_trim_smithing_template"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "spruce_shelf"
+			"id": "minecraft:spruce_shelf"
 		},
 		"title": {
 			"text": "Spruce Shelf",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"spruce_shelf"
+							"minecraft:spruce_shelf"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cherry_stairs"
+			"id": "minecraft:cherry_stairs"
 		},
 		"title": {
 			"text": "Cherry Stairs",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cherry_stairs"
+							"minecraft:cherry_stairs"
 						],
 						"count": {
 							"min": 1

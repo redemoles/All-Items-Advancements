@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "slime_block"
+			"id": "minecraft:slime_block"
 		},
 		"title": {
 			"text": "Slime Block",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"slime_block"
+							"minecraft:slime_block"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "bamboo_mosaic"
+			"id": "minecraft:bamboo_mosaic"
 		},
 		"title": {
 			"text": "Bamboo Mosaic",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"bamboo_mosaic"
+							"minecraft:bamboo_mosaic"
 						],
 						"count": {
 							"min": 1

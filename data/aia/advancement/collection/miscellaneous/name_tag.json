@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "name_tag"
+			"id": "minecraft:name_tag"
 		},
 		"title": {
 			"text": "Name Tag",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"name_tag"
+							"minecraft:name_tag"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "poisonous_potato"
+			"id": "minecraft:poisonous_potato"
 		},
 		"title": {
 			"text": "Poisonous Potato",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"poisonous_potato"
+							"minecraft:poisonous_potato"
 						],
 						"count": {
 							"min": 1

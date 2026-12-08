@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "spire_armor_trim_smithing_template"
+			"id": "minecraft:spire_armor_trim_smithing_template"
 		},
 		"title": {
 			"text": "Spire Armor Trim Smithing Template",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"spire_armor_trim_smithing_template"
+							"minecraft:spire_armor_trim_smithing_template"
 						],
 						"count": {
 							"min": 1

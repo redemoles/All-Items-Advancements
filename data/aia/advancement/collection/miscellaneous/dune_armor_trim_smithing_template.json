@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "dune_armor_trim_smithing_template"
+			"id": "minecraft:dune_armor_trim_smithing_template"
 		},
 		"title": {
 			"text": "Dune Armor Trim Smithing Template",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"dune_armor_trim_smithing_template"
+							"minecraft:dune_armor_trim_smithing_template"
 						],
 						"count": {
 							"min": 1

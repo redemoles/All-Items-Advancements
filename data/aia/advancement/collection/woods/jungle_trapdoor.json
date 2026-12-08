@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "jungle_trapdoor"
+			"id": "minecraft:jungle_trapdoor"
 		},
 		"title": {
 			"text": "Jungle Trapdoor",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"jungle_trapdoor"
+							"minecraft:jungle_trapdoor"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pink_bundle"
+			"id": "minecraft:pink_bundle"
 		},
 		"title": {
 			"text": "Pink Bundle",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pink_bundle"
+							"minecraft:pink_bundle"
 						],
 						"count": {
 							"min": 1

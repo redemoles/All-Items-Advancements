@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "bamboo_stairs"
+			"id": "minecraft:bamboo_stairs"
 		},
 		"title": {
 			"text": "Bamboo Stairs",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"bamboo_stairs"
+							"minecraft:bamboo_stairs"
 						],
 						"count": {
 							"min": 1

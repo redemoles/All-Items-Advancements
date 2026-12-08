@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "flow_banner_pattern"
+			"id": "minecraft:flow_banner_pattern"
 		},
 		"title": {
 			"text": "Flow Banner Pattern",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"flow_banner_pattern"
+							"minecraft:flow_banner_pattern"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "stripped_dark_oak_log"
+			"id": "minecraft:stripped_dark_oak_log"
 		},
 		"title": {
 			"text": "Stripped Dark Oak Log",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"stripped_dark_oak_log"
+							"minecraft:stripped_dark_oak_log"
 						],
 						"count": {
 							"min": 1

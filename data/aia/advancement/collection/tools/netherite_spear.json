@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "netherite_spear"
+			"id": "minecraft:netherite_spear"
 		},
 		"title": {
 			"text": "Netherite Spear",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"netherite_spear"
-						]
+							"minecraft:netherite_spear"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

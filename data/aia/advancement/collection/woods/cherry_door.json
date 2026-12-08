@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cherry_door"
+			"id": "minecraft:cherry_door"
 		},
 		"title": {
 			"text": "Cherry Door",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cherry_door"
+							"minecraft:cherry_door"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "prismarine_wall"
+			"id": "minecraft:prismarine_wall"
 		},
 		"title": {
 			"text": "Prismarine Wall",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"prismarine_wall"
+							"minecraft:prismarine_wall"
 						],
 						"count": {
 							"min": 1

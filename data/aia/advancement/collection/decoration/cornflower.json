@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cornflower"
+			"id": "minecraft:cornflower"
 		},
 		"title": {
 			"text": "Cornflower",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cornflower"
+							"minecraft:cornflower"
 						],
 						"count": {
 							"min": 1

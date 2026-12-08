@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "copper_horse_armor"
+			"id": "minecraft:copper_horse_armor"
 		},
 		"title": {
 			"text": "Copper Horse Armor",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"copper_horse_armor"
-						]
+							"minecraft:copper_horse_armor"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

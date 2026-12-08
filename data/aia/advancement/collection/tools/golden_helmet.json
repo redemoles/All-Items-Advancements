@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "golden_helmet"
+			"id": "minecraft:golden_helmet"
 		},
 		"title": {
 			"text": "Golden Helmet",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"golden_helmet"
-						]
+							"minecraft:golden_helmet"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

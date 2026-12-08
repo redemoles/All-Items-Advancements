@@ -22,7 +22,7 @@
 		"function": "aia:advancement/collection/woods"
 	},
 	"criteria": {
-		"acacia_sapling": {
+		"acacia_boat": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -31,14 +31,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/acacia_sapling": true
+								"aia:collection/woods/acacia_boat": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"acacia_log": {
+		"acacia_button": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -47,14 +47,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/acacia_log": true
+								"aia:collection/woods/acacia_button": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"acacia_wood": {
+		"acacia_chest_boat": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -63,14 +63,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/acacia_wood": true
+								"aia:collection/woods/acacia_chest_boat": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"stripped_acacia_log": {
+		"acacia_door": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -79,71 +79,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_acacia_log": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"stripped_acacia_wood": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/stripped_acacia_wood": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"acacia_planks": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/acacia_planks": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"acacia_stairs": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/acacia_stairs": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"acacia_slab": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/acacia_slab": true
+								"aia:collection/woods/acacia_door": true
 							}
 						}
 					}
@@ -182,86 +118,6 @@
 				}
 			}
 		},
-		"acacia_door": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/acacia_door": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"acacia_trapdoor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/acacia_trapdoor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"acacia_pressure_plate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/acacia_pressure_plate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"acacia_button": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/acacia_button": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"acacia_sign": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/acacia_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"acacia_hanging_sign": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -272,54 +128,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/woods/acacia_hanging_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"acacia_shelf": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/acacia_shelf": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"acacia_boat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/acacia_boat": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"acacia_chest_boat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/acacia_chest_boat": true
 							}
 						}
 					}
@@ -342,6 +150,166 @@
 				}
 			}
 		},
+		"acacia_log": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/acacia_log": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"acacia_planks": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/acacia_planks": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"acacia_pressure_plate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/acacia_pressure_plate": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"acacia_sapling": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/acacia_sapling": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"acacia_shelf": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/acacia_shelf": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"acacia_sign": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/acacia_sign": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"acacia_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/acacia_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"acacia_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/acacia_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"acacia_trapdoor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/acacia_trapdoor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"acacia_wood": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/acacia_wood": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"bamboo": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -358,7 +326,7 @@
 				}
 			}
 		},
-		"bamboo_log": {
+		"bamboo_block": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -374,7 +342,7 @@
 				}
 			}
 		},
-		"bamboo_wood": {
+		"bamboo_button": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -383,14 +351,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_bamboo_block": true
+								"aia:collection/woods/bamboo_button": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"bamboo_planks": {
+		"bamboo_chest_raft": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -399,14 +367,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/bamboo_planks": true
+								"aia:collection/woods/bamboo_chest_raft": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"bamboo_stairs": {
+		"bamboo_door": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -415,23 +383,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/bamboo_stairs": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"bamboo_slab": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/bamboo_slab": true
+								"aia:collection/woods/bamboo_door": true
 							}
 						}
 					}
@@ -470,86 +422,6 @@
 				}
 			}
 		},
-		"bamboo_door": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/bamboo_door": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"bamboo_trapdoor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/bamboo_trapdoor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"bamboo_pressure_plate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/bamboo_pressure_plate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"bamboo_button": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/bamboo_button": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"bamboo_sign": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/bamboo_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"bamboo_hanging_sign": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -560,54 +432,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/woods/bamboo_hanging_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"bamboo_shelf": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/bamboo_shelf": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"bamboo_boat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/bamboo_raft": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"bamboo_chest_boat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/bamboo_chest_raft": true
 							}
 						}
 					}
@@ -630,22 +454,6 @@
 				}
 			}
 		},
-		"bamboo_mosaic_stairs": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/bamboo_mosaic_stairs": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"bamboo_mosaic_slab": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -662,7 +470,7 @@
 				}
 			}
 		},
-		"birch_sapling": {
+		"bamboo_mosaic_stairs": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -671,14 +479,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/birch_sapling": true
+								"aia:collection/woods/bamboo_mosaic_stairs": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"birch_log": {
+		"bamboo_planks": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -687,14 +495,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/birch_log": true
+								"aia:collection/woods/bamboo_planks": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"birch_wood": {
+		"bamboo_pressure_plate": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -703,14 +511,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/birch_wood": true
+								"aia:collection/woods/bamboo_pressure_plate": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"stripped_birch_log": {
+		"bamboo_raft": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -719,14 +527,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_birch_log": true
+								"aia:collection/woods/bamboo_raft": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"stripped_birch_wood": {
+		"bamboo_shelf": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -735,14 +543,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_birch_wood": true
+								"aia:collection/woods/bamboo_shelf": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"birch_planks": {
+		"bamboo_sign": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -751,14 +559,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/birch_planks": true
+								"aia:collection/woods/bamboo_sign": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"birch_stairs": {
+		"bamboo_slab": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -767,14 +575,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/birch_stairs": true
+								"aia:collection/woods/bamboo_slab": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"birch_slab": {
+		"bamboo_stairs": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -783,7 +591,87 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/birch_slab": true
+								"aia:collection/woods/bamboo_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"bamboo_trapdoor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/bamboo_trapdoor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"birch_boat": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/birch_boat": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"birch_button": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/birch_button": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"birch_chest_boat": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/birch_chest_boat": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"birch_door": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/birch_door": true
 							}
 						}
 					}
@@ -822,86 +710,6 @@
 				}
 			}
 		},
-		"birch_door": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/birch_door": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"birch_trapdoor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/birch_trapdoor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"birch_pressure_plate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/birch_pressure_plate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"birch_button": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/birch_button": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"birch_sign": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/birch_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"birch_hanging_sign": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -912,54 +720,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/woods/birch_hanging_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"birch_shelf": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/birch_shelf": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"birch_boat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/birch_boat": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"birch_chest_boat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/birch_chest_boat": true
 							}
 						}
 					}
@@ -982,7 +742,7 @@
 				}
 			}
 		},
-		"wildflowers": {
+		"birch_log": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -991,14 +751,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/wildflowers": true
+								"aia:collection/woods/birch_log": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"cherry_sapling": {
+		"birch_planks": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1007,14 +767,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/cherry_sapling": true
+								"aia:collection/woods/birch_planks": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"cherry_log": {
+		"birch_pressure_plate": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1023,14 +783,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/cherry_log": true
+								"aia:collection/woods/birch_pressure_plate": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"cherry_wood": {
+		"birch_sapling": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1039,14 +799,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/cherry_wood": true
+								"aia:collection/woods/birch_sapling": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"stripped_cherry_log": {
+		"birch_shelf": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1055,14 +815,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_cherry_log": true
+								"aia:collection/woods/birch_shelf": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"stripped_cherry_wood": {
+		"birch_sign": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1071,14 +831,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_cherry_wood": true
+								"aia:collection/woods/birch_sign": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"cherry_planks": {
+		"birch_slab": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1087,14 +847,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/cherry_planks": true
+								"aia:collection/woods/birch_slab": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"cherry_stairs": {
+		"birch_stairs": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1103,14 +863,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/cherry_stairs": true
+								"aia:collection/woods/birch_stairs": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"cherry_slab": {
+		"birch_trapdoor": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1119,7 +879,103 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/cherry_slab": true
+								"aia:collection/woods/birch_trapdoor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"birch_wood": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/birch_wood": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"charcoal": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/charcoal": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cherry_boat": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/cherry_boat": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cherry_button": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/cherry_button": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cherry_chest_boat": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/cherry_chest_boat": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cherry_door": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/cherry_door": true
 							}
 						}
 					}
@@ -1158,86 +1014,6 @@
 				}
 			}
 		},
-		"cherry_door": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/cherry_door": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"cherry_trapdoor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/cherry_trapdoor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"cherry_pressure_plate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/cherry_pressure_plate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"cherry_button": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/cherry_button": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"cherry_sign": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/cherry_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"cherry_hanging_sign": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -1248,54 +1024,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/woods/cherry_hanging_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"cherry_shelf": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/cherry_shelf": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"cherry_boat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/cherry_boat": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"cherry_chest_boat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/cherry_chest_boat": true
 							}
 						}
 					}
@@ -1318,7 +1046,7 @@
 				}
 			}
 		},
-		"pink_petals": {
+		"cherry_log": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1327,14 +1055,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/pink_petals": true
+								"aia:collection/woods/cherry_log": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"crimson_fungus": {
+		"cherry_planks": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1343,14 +1071,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/crimson_fungus": true
+								"aia:collection/woods/cherry_planks": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"crimson_stem": {
+		"cherry_pressure_plate": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1359,14 +1087,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/crimson_stem": true
+								"aia:collection/woods/cherry_pressure_plate": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"crimson_hyphae": {
+		"cherry_sapling": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1375,14 +1103,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/crimson_hyphae": true
+								"aia:collection/woods/cherry_sapling": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"stripped_crimson_stem": {
+		"cherry_shelf": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1391,14 +1119,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_crimson_stem": true
+								"aia:collection/woods/cherry_shelf": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"stripped_crimson_hyphae": {
+		"cherry_sign": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1407,14 +1135,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_crimson_hyphae": true
+								"aia:collection/woods/cherry_sign": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"crimson_planks": {
+		"cherry_slab": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1423,14 +1151,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/crimson_planks": true
+								"aia:collection/woods/cherry_slab": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"crimson_stairs": {
+		"cherry_stairs": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1439,14 +1167,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/crimson_stairs": true
+								"aia:collection/woods/cherry_stairs": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"crimson_slab": {
+		"cherry_trapdoor": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1455,7 +1183,71 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/crimson_slab": true
+								"aia:collection/woods/cherry_trapdoor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cherry_wood": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/cherry_wood": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"creaking_heart": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/creaking_heart": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"crimson_button": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/crimson_button": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"crimson_door": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/crimson_door": true
 							}
 						}
 					}
@@ -1494,7 +1286,7 @@
 				}
 			}
 		},
-		"crimson_door": {
+		"crimson_fungus": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1503,71 +1295,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/crimson_door": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"crimson_trapdoor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/crimson_trapdoor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"crimson_pressure_plate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/crimson_pressure_plate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"crimson_button": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/crimson_button": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"crimson_sign": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/crimson_sign": true
+								"aia:collection/woods/crimson_fungus": true
 							}
 						}
 					}
@@ -1590,6 +1318,54 @@
 				}
 			}
 		},
+		"crimson_hyphae": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/crimson_hyphae": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"crimson_planks": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/crimson_planks": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"crimson_pressure_plate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/crimson_pressure_plate": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"crimson_shelf": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -1606,7 +1382,7 @@
 				}
 			}
 		},
-		"nether_wart_block": {
+		"crimson_sign": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1615,14 +1391,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/nether_wart_block": true
+								"aia:collection/woods/crimson_sign": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"dark_oak_sapling": {
+		"crimson_slab": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1631,14 +1407,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/dark_oak_sapling": true
+								"aia:collection/woods/crimson_slab": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"dark_oak_log": {
+		"crimson_stairs": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1647,14 +1423,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/dark_oak_log": true
+								"aia:collection/woods/crimson_stairs": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"dark_oak_wood": {
+		"crimson_stem": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1663,14 +1439,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/dark_oak_wood": true
+								"aia:collection/woods/crimson_stem": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"stripped_dark_oak_log": {
+		"crimson_trapdoor": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1679,14 +1455,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_dark_oak_log": true
+								"aia:collection/woods/crimson_trapdoor": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"stripped_dark_oak_wood": {
+		"dark_oak_boat": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1695,14 +1471,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_dark_oak_wood": true
+								"aia:collection/woods/dark_oak_boat": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"dark_oak_planks": {
+		"dark_oak_button": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1711,14 +1487,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/dark_oak_planks": true
+								"aia:collection/woods/dark_oak_button": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"dark_oak_stairs": {
+		"dark_oak_chest_boat": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1727,14 +1503,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/dark_oak_stairs": true
+								"aia:collection/woods/dark_oak_chest_boat": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"dark_oak_slab": {
+		"dark_oak_door": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1743,7 +1519,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/dark_oak_slab": true
+								"aia:collection/woods/dark_oak_door": true
 							}
 						}
 					}
@@ -1782,86 +1558,6 @@
 				}
 			}
 		},
-		"dark_oak_door": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/dark_oak_door": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"dark_oak_trapdoor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/dark_oak_trapdoor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"dark_oak_pressure_plate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/dark_oak_pressure_plate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"dark_oak_button": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/dark_oak_button": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"dark_oak_sign": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/dark_oak_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"dark_oak_hanging_sign": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -1872,54 +1568,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/woods/dark_oak_hanging_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"dark_oak_shelf": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/dark_oak_shelf": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"dark_oak_boat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/dark_oak_boat": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"dark_oak_chest_boat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/dark_oak_chest_boat": true
 							}
 						}
 					}
@@ -1942,7 +1590,7 @@
 				}
 			}
 		},
-		"stick": {
+		"dark_oak_log": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1951,14 +1599,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stick": true
+								"aia:collection/woods/dark_oak_log": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"jungle_sapling": {
+		"dark_oak_planks": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1967,14 +1615,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/jungle_sapling": true
+								"aia:collection/woods/dark_oak_planks": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"jungle_log": {
+		"dark_oak_pressure_plate": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1983,14 +1631,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/jungle_log": true
+								"aia:collection/woods/dark_oak_pressure_plate": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"jungle_wood": {
+		"dark_oak_sapling": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1999,14 +1647,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/jungle_wood": true
+								"aia:collection/woods/dark_oak_sapling": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"stripped_jungle_log": {
+		"dark_oak_shelf": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2015,14 +1663,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_jungle_log": true
+								"aia:collection/woods/dark_oak_shelf": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"stripped_jungle_wood": {
+		"dark_oak_sign": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2031,14 +1679,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_jungle_wood": true
+								"aia:collection/woods/dark_oak_sign": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"jungle_planks": {
+		"dark_oak_slab": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2047,14 +1695,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/jungle_planks": true
+								"aia:collection/woods/dark_oak_slab": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"jungle_stairs": {
+		"dark_oak_stairs": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2063,14 +1711,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/jungle_stairs": true
+								"aia:collection/woods/dark_oak_stairs": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"jungle_slab": {
+		"dark_oak_trapdoor": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2079,7 +1727,87 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/jungle_slab": true
+								"aia:collection/woods/dark_oak_trapdoor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"dark_oak_wood": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/dark_oak_wood": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"jungle_boat": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/jungle_boat": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"jungle_button": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/jungle_button": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"jungle_chest_boat": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/jungle_chest_boat": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"jungle_door": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/jungle_door": true
 							}
 						}
 					}
@@ -2118,86 +1846,6 @@
 				}
 			}
 		},
-		"jungle_door": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/jungle_door": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"jungle_trapdoor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/jungle_trapdoor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"jungle_pressure_plate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/jungle_pressure_plate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"jungle_button": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/jungle_button": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"jungle_sign": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/jungle_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"jungle_hanging_sign": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -2208,54 +1856,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/woods/jungle_hanging_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"jungle_shelf": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/jungle_shelf": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"jungle_boat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/jungle_boat": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"jungle_chest_boat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/jungle_chest_boat": true
 							}
 						}
 					}
@@ -2278,7 +1878,7 @@
 				}
 			}
 		},
-		"mangrove_propagule": {
+		"jungle_log": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2287,14 +1887,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/mangrove_propagule": true
+								"aia:collection/woods/jungle_log": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"mangrove_log": {
+		"jungle_planks": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2303,14 +1903,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/mangrove_log": true
+								"aia:collection/woods/jungle_planks": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"mangrove_wood": {
+		"jungle_pressure_plate": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2319,14 +1919,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/mangrove_wood": true
+								"aia:collection/woods/jungle_pressure_plate": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"stripped_mangrove_log": {
+		"jungle_sapling": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2335,14 +1935,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_mangrove_log": true
+								"aia:collection/woods/jungle_sapling": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"stripped_mangrove_wood": {
+		"jungle_shelf": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2351,14 +1951,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_mangrove_wood": true
+								"aia:collection/woods/jungle_shelf": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"mangrove_planks": {
+		"jungle_sign": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2367,14 +1967,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/mangrove_planks": true
+								"aia:collection/woods/jungle_sign": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"mangrove_stairs": {
+		"jungle_slab": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2383,14 +1983,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/mangrove_stairs": true
+								"aia:collection/woods/jungle_slab": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"mangrove_slab": {
+		"jungle_stairs": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2399,7 +1999,119 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/mangrove_slab": true
+								"aia:collection/woods/jungle_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"jungle_trapdoor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/jungle_trapdoor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"jungle_wood": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/jungle_wood": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"leaf_litter": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/leaf_litter": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mangrove_boat": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/mangrove_boat": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mangrove_button": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/mangrove_button": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mangrove_chest_boat": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/mangrove_chest_boat": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mangrove_door": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/mangrove_door": true
 							}
 						}
 					}
@@ -2438,86 +2150,6 @@
 				}
 			}
 		},
-		"mangrove_door": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/mangrove_door": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"mangrove_trapdoor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/mangrove_trapdoor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"mangrove_pressure_plate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/mangrove_pressure_plate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"mangrove_button": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/mangrove_button": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"mangrove_sign": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/mangrove_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"mangrove_hanging_sign": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -2528,54 +2160,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/woods/mangrove_hanging_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"mangrove_shelf": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/mangrove_shelf": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"mangrove_boat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/mangrove_boat": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"mangrove_chest_boat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/mangrove_chest_boat": true
 							}
 						}
 					}
@@ -2598,6 +2182,70 @@
 				}
 			}
 		},
+		"mangrove_log": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/mangrove_log": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mangrove_planks": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/mangrove_planks": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mangrove_pressure_plate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/mangrove_pressure_plate": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mangrove_propagule": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/mangrove_propagule": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"mangrove_roots": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -2608,6 +2256,102 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/woods/mangrove_roots": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mangrove_shelf": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/mangrove_shelf": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mangrove_sign": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/mangrove_sign": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mangrove_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/mangrove_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mangrove_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/mangrove_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mangrove_trapdoor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/mangrove_trapdoor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mangrove_wood": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/mangrove_wood": true
 							}
 						}
 					}
@@ -2630,7 +2374,7 @@
 				}
 			}
 		},
-		"oak_sapling": {
+		"nether_wart_block": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2639,14 +2383,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/oak_sapling": true
+								"aia:collection/woods/nether_wart_block": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"oak_log": {
+		"oak_boat": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2655,14 +2399,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/oak_log": true
+								"aia:collection/woods/oak_boat": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"oak_wood": {
+		"oak_button": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2671,14 +2415,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/oak_wood": true
+								"aia:collection/woods/oak_button": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"stripped_oak_log": {
+		"oak_chest_boat": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2687,14 +2431,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_oak_log": true
+								"aia:collection/woods/oak_chest_boat": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"stripped_oak_wood": {
+		"oak_door": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2703,55 +2447,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_oak_wood": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"oak_planks": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/oak_planks": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"oak_stairs": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/oak_stairs": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"oak_slab": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/oak_slab": true
+								"aia:collection/woods/oak_door": true
 							}
 						}
 					}
@@ -2790,86 +2486,6 @@
 				}
 			}
 		},
-		"oak_door": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/oak_door": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"oak_trapdoor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/oak_trapdoor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"oak_pressure_plate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/oak_pressure_plate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"oak_button": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/oak_button": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"oak_sign": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/oak_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"oak_hanging_sign": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -2880,54 +2496,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/woods/oak_hanging_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"oak_shelf": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/oak_shelf": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"oak_boat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/oak_boat": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"oak_chest_boat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/oak_chest_boat": true
 							}
 						}
 					}
@@ -2950,7 +2518,7 @@
 				}
 			}
 		},
-		"leaf_litter": {
+		"oak_log": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2959,14 +2527,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/leaf_litter": true
+								"aia:collection/woods/oak_log": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"pale_oak_sapling": {
+		"oak_planks": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2975,14 +2543,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/pale_oak_sapling": true
+								"aia:collection/woods/oak_planks": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"pale_oak_log": {
+		"oak_pressure_plate": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2991,14 +2559,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/pale_oak_log": true
+								"aia:collection/woods/oak_pressure_plate": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"pale_oak_wood": {
+		"oak_sapling": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3007,14 +2575,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/pale_oak_wood": true
+								"aia:collection/woods/oak_sapling": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"stripped_pale_oak_log": {
+		"oak_shelf": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3023,14 +2591,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_pale_oak_log": true
+								"aia:collection/woods/oak_shelf": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"stripped_pale_oak_wood": {
+		"oak_sign": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3039,14 +2607,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_pale_oak_wood": true
+								"aia:collection/woods/oak_sign": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"pale_oak_planks": {
+		"oak_slab": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3055,14 +2623,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/pale_oak_planks": true
+								"aia:collection/woods/oak_slab": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"pale_oak_stairs": {
+		"oak_stairs": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3071,14 +2639,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/pale_oak_stairs": true
+								"aia:collection/woods/oak_stairs": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"pale_oak_slab": {
+		"oak_trapdoor": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3087,7 +2655,103 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/pale_oak_slab": true
+								"aia:collection/woods/oak_trapdoor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"oak_wood": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/oak_wood": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"orange_poplar_leaves": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/orange_poplar_leaves": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pale_oak_boat": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/pale_oak_boat": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pale_oak_button": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/pale_oak_button": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pale_oak_chest_boat": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/pale_oak_chest_boat": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pale_oak_door": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/pale_oak_door": true
 							}
 						}
 					}
@@ -3126,86 +2790,6 @@
 				}
 			}
 		},
-		"pale_oak_door": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/pale_oak_door": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"pale_oak_trapdoor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/pale_oak_trapdoor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"pale_oak_pressure_plate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/pale_oak_pressure_plate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"pale_oak_button": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/pale_oak_button": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"pale_oak_sign": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/pale_oak_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"pale_oak_hanging_sign": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -3216,54 +2800,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/woods/pale_oak_hanging_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"pale_oak_shelf": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/pale_oak_shelf": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"pale_oak_boat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/pale_oak_boat": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"pale_oak_chest_boat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/pale_oak_chest_boat": true
 							}
 						}
 					}
@@ -3286,7 +2822,7 @@
 				}
 			}
 		},
-		"creaking_heart": {
+		"pale_oak_log": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3295,14 +2831,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/creaking_heart": true
+								"aia:collection/woods/pale_oak_log": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"poplar_sapling": {
+		"pale_oak_planks": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3311,14 +2847,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/poplar_sapling": true
+								"aia:collection/woods/pale_oak_planks": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"poplar_log": {
+		"pale_oak_pressure_plate": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3327,14 +2863,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/poplar_log": true
+								"aia:collection/woods/pale_oak_pressure_plate": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"poplar_wood": {
+		"pale_oak_sapling": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3343,14 +2879,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/poplar_wood": true
+								"aia:collection/woods/pale_oak_sapling": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"stripped_poplar_log": {
+		"pale_oak_shelf": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3359,14 +2895,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_poplar_log": true
+								"aia:collection/woods/pale_oak_shelf": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"stripped_poplar_wood": {
+		"pale_oak_sign": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3375,14 +2911,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_poplar_wood": true
+								"aia:collection/woods/pale_oak_sign": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"poplar_planks": {
+		"pale_oak_slab": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3391,14 +2927,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/poplar_planks": true
+								"aia:collection/woods/pale_oak_slab": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"poplar_stairs": {
+		"pale_oak_stairs": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3407,14 +2943,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/poplar_stairs": true
+								"aia:collection/woods/pale_oak_stairs": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"poplar_slab": {
+		"pale_oak_trapdoor": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3423,7 +2959,103 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/poplar_slab": true
+								"aia:collection/woods/pale_oak_trapdoor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pale_oak_wood": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/pale_oak_wood": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pink_petals": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/pink_petals": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"poplar_boat": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/poplar_boat": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"poplar_button": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/poplar_button": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"poplar_chest_boat": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/poplar_chest_boat": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"poplar_door": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/poplar_door": true
 							}
 						}
 					}
@@ -3462,7 +3094,7 @@
 				}
 			}
 		},
-		"poplar_door": {
+		"poplar_hanging_sign": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3471,14 +3103,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/poplar_door": true
+								"aia:collection/woods/poplar_hanging_sign": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"poplar_trapdoor": {
+		"poplar_log": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3487,7 +3119,23 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/poplar_trapdoor": true
+								"aia:collection/woods/poplar_log": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"poplar_planks": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/poplar_planks": true
 							}
 						}
 					}
@@ -3510,7 +3158,7 @@
 				}
 			}
 		},
-		"poplar_button": {
+		"poplar_sapling": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3519,39 +3167,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/poplar_button": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"poplar_sign": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/poplar_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"poplar_hanging_sign": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/poplar_hanging_sign": true
+								"aia:collection/woods/poplar_sapling": true
 							}
 						}
 					}
@@ -3574,7 +3190,7 @@
 				}
 			}
 		},
-		"poplar_boat": {
+		"poplar_sign": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3583,14 +3199,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/poplar_boat": true
+								"aia:collection/woods/poplar_sign": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"poplar_chest_boat": {
+		"poplar_slab": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3599,14 +3215,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/poplar_chest_boat": true
+								"aia:collection/woods/poplar_slab": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"orange_poplar_leaves": {
+		"poplar_stairs": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3615,7 +3231,39 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/orange_poplar_leaves": true
+								"aia:collection/woods/poplar_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"poplar_trapdoor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/poplar_trapdoor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"poplar_wood": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/poplar_wood": true
 							}
 						}
 					}
@@ -3638,7 +3286,7 @@
 				}
 			}
 		},
-		"yellow_poplar_leaves": {
+		"spruce_boat": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3647,14 +3295,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/yellow_poplar_leaves": true
+								"aia:collection/woods/spruce_boat": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"spruce_sapling": {
+		"spruce_button": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3663,14 +3311,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/spruce_sapling": true
+								"aia:collection/woods/spruce_button": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"spruce_log": {
+		"spruce_chest_boat": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3679,14 +3327,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/spruce_log": true
+								"aia:collection/woods/spruce_chest_boat": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"spruce_wood": {
+		"spruce_door": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3695,87 +3343,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/spruce_wood": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"stripped_spruce_log": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/stripped_spruce_log": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"stripped_spruce_wood": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/stripped_spruce_wood": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"spruce_planks": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/spruce_planks": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"spruce_stairs": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/spruce_stairs": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"spruce_slab": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/spruce_slab": true
+								"aia:collection/woods/spruce_door": true
 							}
 						}
 					}
@@ -3814,86 +3382,6 @@
 				}
 			}
 		},
-		"spruce_door": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/spruce_door": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"spruce_trapdoor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/spruce_trapdoor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"spruce_pressure_plate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/spruce_pressure_plate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"spruce_button": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/spruce_button": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"spruce_sign": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/spruce_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"spruce_hanging_sign": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -3904,54 +3392,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/woods/spruce_hanging_sign": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"spruce_shelf": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/spruce_shelf": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"spruce_boat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/spruce_boat": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"spruce_chest_boat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/spruce_chest_boat": true
 							}
 						}
 					}
@@ -3974,7 +3414,7 @@
 				}
 			}
 		},
-		"charcoal": {
+		"spruce_log": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3983,14 +3423,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/charcoal": true
+								"aia:collection/woods/spruce_log": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"warped_fungus": {
+		"spruce_planks": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -3999,14 +3439,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/warped_fungus": true
+								"aia:collection/woods/spruce_planks": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"warped_stem": {
+		"spruce_pressure_plate": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -4015,14 +3455,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/warped_stem": true
+								"aia:collection/woods/spruce_pressure_plate": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"warped_hyphae": {
+		"spruce_sapling": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -4031,14 +3471,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/warped_hyphae": true
+								"aia:collection/woods/spruce_sapling": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"stripped_warped_stem": {
+		"spruce_shelf": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -4047,7 +3487,471 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/stripped_warped_stem": true
+								"aia:collection/woods/spruce_shelf": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"spruce_sign": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/spruce_sign": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"spruce_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/spruce_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"spruce_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/spruce_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"spruce_trapdoor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/spruce_trapdoor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"spruce_wood": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/spruce_wood": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stick": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stick": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_acacia_log": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_acacia_log": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_acacia_wood": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_acacia_wood": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_bamboo_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_bamboo_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_birch_log": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_birch_log": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_birch_wood": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_birch_wood": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_cherry_log": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_cherry_log": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_cherry_wood": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_cherry_wood": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_crimson_hyphae": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_crimson_hyphae": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_crimson_stem": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_crimson_stem": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_dark_oak_log": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_dark_oak_log": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_dark_oak_wood": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_dark_oak_wood": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_jungle_log": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_jungle_log": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_jungle_wood": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_jungle_wood": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_mangrove_log": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_mangrove_log": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_mangrove_wood": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_mangrove_wood": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_oak_log": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_oak_log": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_oak_wood": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_oak_wood": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_pale_oak_log": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_pale_oak_log": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_pale_oak_wood": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_pale_oak_wood": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_poplar_log": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_poplar_log": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_poplar_wood": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_poplar_wood": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_spruce_log": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_spruce_log": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stripped_spruce_wood": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/stripped_spruce_wood": true
 							}
 						}
 					}
@@ -4070,7 +3974,7 @@
 				}
 			}
 		},
-		"warped_planks": {
+		"stripped_warped_stem": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -4079,14 +3983,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/warped_planks": true
+								"aia:collection/woods/stripped_warped_stem": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"warped_stairs": {
+		"warped_button": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -4095,14 +3999,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/warped_stairs": true
+								"aia:collection/woods/warped_button": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"warped_slab": {
+		"warped_door": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -4111,7 +4015,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/warped_slab": true
+								"aia:collection/woods/warped_door": true
 							}
 						}
 					}
@@ -4150,7 +4054,7 @@
 				}
 			}
 		},
-		"warped_door": {
+		"warped_fungus": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -4159,71 +4063,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/woods/warped_door": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"warped_trapdoor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/warped_trapdoor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"warped_pressure_plate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/warped_pressure_plate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"warped_button": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/warped_button": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"warped_sign": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/woods/warped_sign": true
+								"aia:collection/woods/warped_fungus": true
 							}
 						}
 					}
@@ -4246,6 +4086,54 @@
 				}
 			}
 		},
+		"warped_hyphae": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/warped_hyphae": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"warped_planks": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/warped_planks": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"warped_pressure_plate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/warped_pressure_plate": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"warped_shelf": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -4262,6 +4150,86 @@
 				}
 			}
 		},
+		"warped_sign": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/warped_sign": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"warped_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/warped_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"warped_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/warped_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"warped_stem": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/warped_stem": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"warped_trapdoor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/warped_trapdoor": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"warped_wart_block": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -4272,6 +4240,38 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/woods/warped_wart_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"wildflowers": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/wildflowers": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"yellow_poplar_leaves": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/woods/yellow_poplar_leaves": true
 							}
 						}
 					}

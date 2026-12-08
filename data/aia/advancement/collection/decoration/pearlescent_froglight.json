@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pearlescent_froglight"
+			"id": "minecraft:pearlescent_froglight"
 		},
 		"title": {
 			"text": "Pearlescent Froglight",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pearlescent_froglight"
+							"minecraft:pearlescent_froglight"
 						],
 						"count": {
 							"min": 1

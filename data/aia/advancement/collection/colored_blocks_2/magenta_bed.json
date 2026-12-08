@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "magenta_bed"
+			"id": "minecraft:magenta_bed"
 		},
 		"title": {
 			"text": "Magenta Bed",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"magenta_bed"
+							"minecraft:magenta_bed"
 						],
 						"count": {
 							"min": 1

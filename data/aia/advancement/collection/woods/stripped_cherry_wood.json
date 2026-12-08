@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "stripped_cherry_wood"
+			"id": "minecraft:stripped_cherry_wood"
 		},
 		"title": {
 			"text": "Stripped Cherry Wood",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"stripped_cherry_wood"
+							"minecraft:stripped_cherry_wood"
 						],
 						"count": {
 							"min": 1

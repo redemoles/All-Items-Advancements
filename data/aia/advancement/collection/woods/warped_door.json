@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "warped_door"
+			"id": "minecraft:warped_door"
 		},
 		"title": {
 			"text": "Warped Door",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"warped_door"
+							"minecraft:warped_door"
 						],
 						"count": {
 							"min": 1

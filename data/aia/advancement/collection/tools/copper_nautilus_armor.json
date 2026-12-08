@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "copper_nautilus_armor"
+			"id": "minecraft:copper_nautilus_armor"
 		},
 		"title": {
 			"text": "Copper Nautilus Armor",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"copper_nautilus_armor"
-						]
+							"minecraft:copper_nautilus_armor"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

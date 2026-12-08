@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "jungle_leaves"
+			"id": "minecraft:jungle_leaves"
 		},
 		"title": {
 			"text": "Jungle Leaves",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"jungle_leaves"
+							"minecraft:jungle_leaves"
 						],
 						"count": {
 							"min": 1

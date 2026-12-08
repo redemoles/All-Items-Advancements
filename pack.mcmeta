@@ -1,8 +1,8 @@
 {
 	"pack": {
-    	"min_format": [121, 0],
-    	"max_format": [121, 0],
-		"description": [{"text":"All Items ","color":"#F9F9F9"},{"text":"Advancements ","color":"#3FB7FF"},{"text":"26.4.1","color":"#FFE73F"},{"text":" by ","color":"#9F9F9F"},{"text":"Redemoles","color":"#E73FFF"},{"text":" for ","color":"#9F9F9F"},{"text":"MC 26.3","color":"#3FE7FF"}]
+    	"min_format": [129, 0],
+    	"max_format": [129, 0],
+		"description": [{"text":"All Items ","color":"#F9F9F9"},{"text":"Advancements ","color":"#3FB7FF"},{"text":"26.4.2","color":"#FFE73F"},{"text":" by ","color":"#9F9F9F"},{"text":"Redemoles","color":"#E73FFF"},{"text":" for ","color":"#9F9F9F"},{"text":"MC 26.4","color":"#3FE7FF"}]
 	},
   "filter": {
     "block": [

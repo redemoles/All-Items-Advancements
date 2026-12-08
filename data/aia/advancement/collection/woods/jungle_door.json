@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "jungle_door"
+			"id": "minecraft:jungle_door"
 		},
 		"title": {
 			"text": "Jungle Door",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"jungle_door"
+							"minecraft:jungle_door"
 						],
 						"count": {
 							"min": 1

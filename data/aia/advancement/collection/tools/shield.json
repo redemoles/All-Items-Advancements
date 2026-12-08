@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "shield"
+			"id": "minecraft:shield"
 		},
 		"title": {
 			"text": "Shield",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"shield"
-						]
+							"minecraft:shield"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "item_frame"
+			"id": "minecraft:item_frame"
 		},
 		"title": {
 			"text": "Item Frame",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"item_frame"
+							"minecraft:item_frame"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "detector_rail"
+			"id": "minecraft:detector_rail"
 		},
 		"title": {
 			"text": "Detector Rail",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"detector_rail"
+							"minecraft:detector_rail"
 						],
 						"count": {
 							"min": 1

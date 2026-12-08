@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "blue_concrete"
+			"id": "minecraft:blue_concrete"
 		},
 		"title": {
 			"text": "Blue Concrete",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"blue_concrete"
+							"minecraft:blue_concrete"
 						],
 						"count": {
 							"min": 1
@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:collection/colored_blocks_1/_fake_challenge_concrete",
+	"parent": "aia:collection/colored_blocks_1/_fake_challenge_concrete_solid",
 	"rewards": {
 		"function": "aia:advancement/item/blue_concrete"
 	}

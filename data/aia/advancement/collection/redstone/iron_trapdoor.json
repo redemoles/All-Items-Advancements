@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "iron_trapdoor"
+			"id": "minecraft:iron_trapdoor"
 		},
 		"title": {
 			"text": "Iron Trapdoor",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"iron_trapdoor"
+							"minecraft:iron_trapdoor"
 						],
 						"count": {
 							"min": 1

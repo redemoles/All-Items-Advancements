@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "golden_shovel"
+			"id": "minecraft:golden_shovel"
 		},
 		"title": {
 			"text": "Golden Shovel",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"golden_shovel"
-						]
+							"minecraft:golden_shovel"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

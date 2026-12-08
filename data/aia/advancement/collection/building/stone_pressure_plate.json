@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "stone_pressure_plate"
+			"id": "minecraft:stone_pressure_plate"
 		},
 		"title": {
 			"text": "Stone Pressure Plate",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"stone_pressure_plate"
+							"minecraft:stone_pressure_plate"
 						],
 						"count": {
 							"min": 1

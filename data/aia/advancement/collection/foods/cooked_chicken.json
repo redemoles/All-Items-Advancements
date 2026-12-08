@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cooked_chicken"
+			"id": "minecraft:cooked_chicken"
 		},
 		"title": {
 			"text": "Cooked Chicken",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cooked_chicken"
+							"minecraft:cooked_chicken"
 						],
 						"count": {
 							"min": 1

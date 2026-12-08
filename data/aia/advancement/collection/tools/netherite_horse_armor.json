@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "netherite_horse_armor"
+			"id": "minecraft:netherite_horse_armor"
 		},
 		"title": {
 			"text": "Netherite Horse Armor",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"netherite_horse_armor"
-						]
+							"minecraft:netherite_horse_armor"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

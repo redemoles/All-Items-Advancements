@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "glowstone_dust"
+			"id": "minecraft:glowstone_dust"
 		},
 		"title": {
 			"text": "Strong Potions",
@@ -27,6 +27,38 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/potion/tipped_arrow_empty_thick": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"tipped_arrow_instant_damage_thick": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/tipped_arrow_instant_damage_thick": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"tipped_arrow_instant_health_thick": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/tipped_arrow_instant_health_thick": true
 							}
 						}
 					}
@@ -139,38 +171,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/potion/tipped_arrow_turtle_master_thick": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"tipped_arrow_instant_damage_thick": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/tipped_arrow_instant_damage_thick": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"tipped_arrow_instant_health_thick": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/tipped_arrow_instant_health_thick": true
 							}
 						}
 					}

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "copper_chestplate"
+			"id": "minecraft:copper_chestplate"
 		},
 		"title": {
 			"text": "Copper Chestplate",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"copper_chestplate"
-						]
+							"minecraft:copper_chestplate"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

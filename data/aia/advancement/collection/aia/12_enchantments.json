@@ -22,150 +22,6 @@
 		"function": "aia:advancement/collection/enchantments"
 	},
 	"criteria": {
-		"unbreaking_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/unbreaking_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"unbreaking_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/unbreaking_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"unbreaking_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/unbreaking_3": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"curse_of_binding": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/curse_of_binding": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"curse_of_vanishing": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/curse_of_vanishing": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"mending": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/mending": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"respiration_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/respiration_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"respiration_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/respiration_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"respiration_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/respiration_3": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"aqua_affinity": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -182,7 +38,7 @@
 				}
 			}
 		},
-		"swift_sneak_1": {
+		"bane_of_arthropods_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -191,14 +47,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/swift_sneak_1": true
+								"aia:collection/enchantments/bane_of_arthropods_1": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"swift_sneak_2": {
+		"bane_of_arthropods_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -207,14 +63,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/swift_sneak_2": true
+								"aia:collection/enchantments/bane_of_arthropods_2": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"swift_sneak_3": {
+		"bane_of_arthropods_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -223,14 +79,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/swift_sneak_3": true
+								"aia:collection/enchantments/bane_of_arthropods_3": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"thorns_1": {
+		"bane_of_arthropods_4": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -239,14 +95,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/thorns_1": true
+								"aia:collection/enchantments/bane_of_arthropods_4": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"thorns_2": {
+		"bane_of_arthropods_5": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -255,215 +111,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/thorns_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"thorns_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/thorns_3": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"feather_falling_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/feather_falling_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"feather_falling_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/feather_falling_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"feather_falling_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/feather_falling_3": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"feather_falling_4": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/feather_falling_4": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"depth_strider_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/depth_strider_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"depth_strider_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/depth_strider_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"depth_strider_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/depth_strider_3": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"frost_walker_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/frost_walker_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"frost_walker_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/frost_walker_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"soul_speed_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/soul_speed_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"soul_speed_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/soul_speed_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"soul_speed_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/soul_speed_3": true
+								"aia:collection/enchantments/bane_of_arthropods_5": true
 							}
 						}
 					}
@@ -534,6 +182,422 @@
 				}
 			}
 		},
+		"breach_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/breach_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"breach_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/breach_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"breach_3": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/breach_3": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"breach_4": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/breach_4": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"channeling": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/channeling": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"curse_of_binding": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/curse_of_binding": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"curse_of_vanishing": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/curse_of_vanishing": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"density_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/density_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"density_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/density_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"density_3": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/density_3": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"density_4": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/density_4": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"density_5": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/density_5": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"depth_strider_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/depth_strider_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"depth_strider_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/depth_strider_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"depth_strider_3": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/depth_strider_3": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"efficiency_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/efficiency_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"efficiency_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/efficiency_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"efficiency_3": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/efficiency_3": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"efficiency_4": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/efficiency_4": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"efficiency_5": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/efficiency_5": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"feather_falling_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/feather_falling_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"feather_falling_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/feather_falling_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"feather_falling_3": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/feather_falling_3": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"feather_falling_4": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/feather_falling_4": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"fire_aspect_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/fire_aspect_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"fire_aspect_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/fire_aspect_2": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"fire_protection_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -592,6 +656,646 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/enchantments/fire_protection_4": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"flame": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/flame": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"fortune_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/fortune_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"fortune_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/fortune_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"fortune_3": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/fortune_3": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"frost_walker_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/frost_walker_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"frost_walker_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/frost_walker_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"impaling_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/impaling_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"impaling_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/impaling_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"impaling_3": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/impaling_3": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"impaling_4": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/impaling_4": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"impaling_5": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/impaling_5": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"infinity": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/infinity": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"knockback_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/knockback_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"knockback_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/knockback_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"looting_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/looting_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"looting_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/looting_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"looting_3": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/looting_3": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"loyalty_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/loyalty_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"loyalty_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/loyalty_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"loyalty_3": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/loyalty_3": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"luck_of_the_sea_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/luck_of_the_sea_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"luck_of_the_sea_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/luck_of_the_sea_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"luck_of_the_sea_3": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/luck_of_the_sea_3": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lunge_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/lunge_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lunge_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/lunge_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lunge_3": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/lunge_3": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lure_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/lure_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lure_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/lure_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lure_3": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/lure_3": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mending": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/mending": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"multishot": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/multishot": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"piercing_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/piercing_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"piercing_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/piercing_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"piercing_3": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/piercing_3": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"piercing_4": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/piercing_4": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"power_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/power_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"power_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/power_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"power_3": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/power_3": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"power_4": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/power_4": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"power_5": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/power_5": true
 							}
 						}
 					}
@@ -726,86 +1430,6 @@
 				}
 			}
 		},
-		"power_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/power_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"power_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/power_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"power_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/power_3": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"power_4": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/power_4": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"power_5": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/power_5": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"punch_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -832,38 +1456,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/enchantments/punch_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"flame": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/flame": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"infinity": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/infinity": true
 							}
 						}
 					}
@@ -918,7 +1510,7 @@
 				}
 			}
 		},
-		"piercing_1": {
+		"respiration_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -927,14 +1519,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/piercing_1": true
+								"aia:collection/enchantments/respiration_1": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"piercing_2": {
+		"respiration_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -943,14 +1535,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/piercing_2": true
+								"aia:collection/enchantments/respiration_2": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"piercing_3": {
+		"respiration_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -959,14 +1551,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/piercing_3": true
+								"aia:collection/enchantments/respiration_3": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"piercing_4": {
+		"riptide_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -975,14 +1567,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/piercing_4": true
+								"aia:collection/enchantments/riptide_1": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"multishot": {
+		"riptide_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -991,14 +1583,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/multishot": true
+								"aia:collection/enchantments/riptide_2": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"luck_of_the_sea_1": {
+		"riptide_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1007,504 +1599,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/luck_of_the_sea_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"luck_of_the_sea_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/luck_of_the_sea_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"luck_of_the_sea_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/luck_of_the_sea_3": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"lure_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/lure_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"lure_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/lure_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"lure_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/lure_3": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"density_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/density_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"density_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/density_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"density_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/density_3": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"density_4": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/density_4": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"density_5": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/density_5": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"breach_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/breach_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"breach_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/breach_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"breach_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/breach_3": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"breach_4": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/breach_4": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"wind_burst_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/wind_burst_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"wind_burst_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/wind_burst_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"wind_burst_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/wind_burst_3": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"efficiency_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/efficiency_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"efficiency_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/efficiency_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"efficiency_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/efficiency_3": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"efficiency_4": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/efficiency_4": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"efficiency_5": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/efficiency_5": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"fortune_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/fortune_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"fortune_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/fortune_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"fortune_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/fortune_3": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"silk_touch": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/silk_touch": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"bane_of_arthropods_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/bane_of_arthropods_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"bane_of_arthropods_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/bane_of_arthropods_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"bane_of_arthropods_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/bane_of_arthropods_3": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"bane_of_arthropods_4": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/bane_of_arthropods_4": true
-							}
-						}
-					}
-				}
-			}
-		},
-		
-		"bane_of_arthropods_5": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/bane_of_arthropods_5": true
+								"aia:collection/enchantments/riptide_3": true
 							}
 						}
 					}
@@ -1591,6 +1686,22 @@
 				}
 			}
 		},
+		"silk_touch": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/silk_touch": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"smite_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -1671,7 +1782,7 @@
 				}
 			}
 		},
-		"knockback_1": {
+		"soul_speed_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1680,14 +1791,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/knockback_1": true
+								"aia:collection/enchantments/soul_speed_1": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"knockback_2": {
+		"soul_speed_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1696,14 +1807,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/knockback_2": true
+								"aia:collection/enchantments/soul_speed_2": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"fire_aspect_1": {
+		"soul_speed_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1712,119 +1823,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/fire_aspect_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"fire_aspect_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/fire_aspect_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"looting_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/looting_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"looting_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/looting_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"looting_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/looting_3": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"lunge_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/lunge_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"lunge_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/lunge_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"lunge_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/lunge_3": true
+								"aia:collection/enchantments/soul_speed_3": true
 							}
 						}
 					}
@@ -1879,7 +1878,7 @@
 				}
 			}
 		},
-		"impaling_1": {
+		"swift_sneak_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1888,14 +1887,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/impaling_1": true
+								"aia:collection/enchantments/swift_sneak_1": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"impaling_2": {
+		"swift_sneak_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1904,14 +1903,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/impaling_2": true
+								"aia:collection/enchantments/swift_sneak_2": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"impaling_3": {
+		"swift_sneak_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1920,14 +1919,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/impaling_3": true
+								"aia:collection/enchantments/swift_sneak_3": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"impaling_4": {
+		"thorns_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1936,14 +1935,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/impaling_4": true
+								"aia:collection/enchantments/thorns_1": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"impaling_5": {
+		"thorns_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1952,14 +1951,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/impaling_5": true
+								"aia:collection/enchantments/thorns_2": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"loyalty_1": {
+		"thorns_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1968,14 +1967,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/loyalty_1": true
+								"aia:collection/enchantments/thorns_3": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"loyalty_2": {
+		"unbreaking_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1984,14 +1983,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/loyalty_2": true
+								"aia:collection/enchantments/unbreaking_1": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"loyalty_3": {
+		"unbreaking_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2000,14 +1999,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/loyalty_3": true
+								"aia:collection/enchantments/unbreaking_2": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"riptide_1": {
+		"unbreaking_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2016,14 +2015,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/riptide_1": true
+								"aia:collection/enchantments/unbreaking_3": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"riptide_2": {
+		"wind_burst_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2032,14 +2031,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/riptide_2": true
+								"aia:collection/enchantments/wind_burst_1": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"riptide_3": {
+		"wind_burst_2": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2048,14 +2047,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/riptide_3": true
+								"aia:collection/enchantments/wind_burst_2": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"channeling": {
+		"wind_burst_3": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -2064,7 +2063,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/channeling": true
+								"aia:collection/enchantments/wind_burst_3": true
 							}
 						}
 					}

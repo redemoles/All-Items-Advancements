@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "tall_dry_grass"
+			"id": "minecraft:tall_dry_grass"
 		},
 		"title": {
 			"text": "Tall Dry Grass",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"tall_dry_grass"
+							"minecraft:tall_dry_grass"
 						],
 						"count": {
 							"min": 1

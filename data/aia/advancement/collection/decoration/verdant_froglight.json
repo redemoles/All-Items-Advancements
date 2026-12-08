@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "verdant_froglight"
+			"id": "minecraft:verdant_froglight"
 		},
 		"title": {
 			"text": "Verdant Froglight",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"verdant_froglight"
+							"minecraft:verdant_froglight"
 						],
 						"count": {
 							"min": 1

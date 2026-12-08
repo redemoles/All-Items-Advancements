@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "mushroom_stew"
+			"id": "minecraft:mushroom_stew"
 		},
 		"title": {
 			"text": "Mushroom Stew",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"mushroom_stew"
+							"minecraft:mushroom_stew"
 						],
 						"count": {
 							"min": 1

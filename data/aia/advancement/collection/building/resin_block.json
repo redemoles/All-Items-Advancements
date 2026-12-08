@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "resin_block"
+			"id": "minecraft:resin_block"
 		},
 		"title": {
 			"text": "Resin Block",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"resin_block"
+							"minecraft:resin_block"
 						],
 						"count": {
 							"min": 1

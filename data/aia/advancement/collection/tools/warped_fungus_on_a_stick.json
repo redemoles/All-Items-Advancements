@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "warped_fungus_on_a_stick"
+			"id": "minecraft:warped_fungus_on_a_stick"
 		},
 		"title": {
 			"text": "Warped Fungus On A Stick",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"warped_fungus_on_a_stick"
-						]
+							"minecraft:warped_fungus_on_a_stick"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pale_moss_carpet"
+			"id": "minecraft:pale_moss_carpet"
 		},
 		"title": {
 			"text": "Pale Moss Carpet",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pale_moss_carpet"
+							"minecraft:pale_moss_carpet"
 						],
 						"count": {
 							"min": 1

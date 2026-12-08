@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "resin_brick_wall"
+			"id": "minecraft:resin_brick_wall"
 		},
 		"title": {
 			"text": "Resin Brick Wall",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"resin_brick_wall"
+							"minecraft:resin_brick_wall"
 						],
 						"count": {
 							"min": 1

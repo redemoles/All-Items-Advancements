@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "bamboo_fence_gate"
+			"id": "minecraft:bamboo_fence_gate"
 		},
 		"title": {
 			"text": "Bamboo Fence Gate",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"bamboo_fence_gate"
+							"minecraft:bamboo_fence_gate"
 						],
 						"count": {
 							"min": 1

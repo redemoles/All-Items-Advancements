@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "birch_log"
+			"id": "minecraft:birch_log"
 		},
 		"title": {
 			"text": "Birch Log",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"birch_log"
+							"minecraft:birch_log"
 						],
 						"count": {
 							"min": 1

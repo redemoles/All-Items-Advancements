@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "melon"
+			"id": "minecraft:melon"
 		},
 		"title": {
 			"text": "Melon",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"melon"
+							"minecraft:melon"
 						],
 						"count": {
 							"min": 1

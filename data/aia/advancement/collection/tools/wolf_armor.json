@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "wolf_armor"
+			"id": "minecraft:wolf_armor"
 		},
 		"title": {
 			"text": "Wolf Armor",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"wolf_armor"
-						]
+							"minecraft:wolf_armor"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

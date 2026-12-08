@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "acacia_stairs"
+			"id": "minecraft:acacia_stairs"
 		},
 		"title": {
 			"text": "Acacia Stairs",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"acacia_stairs"
+							"minecraft:acacia_stairs"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "red_tulip"
+			"id": "minecraft:red_tulip"
 		},
 		"title": {
 			"text": "Red Tulip",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"red_tulip"
+							"minecraft:red_tulip"
 						],
 						"count": {
 							"min": 1

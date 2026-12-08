@@ -1,0 +1,470 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:amethyst_block"
+		},
+		"title": {
+			"text": "Biomes and Geode",
+			"color": "#3FE7FF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "challenge",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"amethyst_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/amethyst_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"amethyst_cluster": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/amethyst_cluster": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"amethyst_shard": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/amethyst_shard": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"azalea": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/azalea": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"azalea_leaves": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/azalea_leaves": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"big_dripleaf": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/big_dripleaf": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"calibrated_sculk_sensor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/calibrated_sculk_sensor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"dripstone_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/dripstone_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"flowering_azalea": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/flowering_azalea": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"flowering_azalea_leaves": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/flowering_azalea_leaves": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"glow_lichen": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/glow_lichen": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"hanging_roots": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/hanging_roots": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"large_amethyst_bud": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/large_amethyst_bud": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"medium_amethyst_bud": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/medium_amethyst_bud": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"moss_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/moss_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"moss_carpet": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/moss_carpet": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pointed_dripstone": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/pointed_dripstone": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"potent_sulfur": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/potent_sulfur": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"rooted_dirt": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/rooted_dirt": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sculk": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/sculk": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sculk_catalyst": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/sculk_catalyst": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sculk_sensor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/sculk_sensor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sculk_shrieker": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/sculk_shrieker": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sculk_vein": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/sculk_vein": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"small_amethyst_bud": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/small_amethyst_bud": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"small_dripleaf": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/small_dripleaf": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"spore_blossom": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/spore_blossom": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sulfur_spike": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/sulfur_spike": true
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"parent": "aia:collection/underground/_fake_void_1"
+}

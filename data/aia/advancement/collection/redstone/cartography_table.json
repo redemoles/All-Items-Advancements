@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cartography_table"
+			"id": "minecraft:cartography_table"
 		},
 		"title": {
 			"text": "Cartography Table",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cartography_table"
+							"minecraft:cartography_table"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "creaking_heart"
+			"id": "minecraft:creaking_heart"
 		},
 		"title": {
 			"text": "Creaking Heart",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"creaking_heart"
+							"minecraft:creaking_heart"
 						],
 						"count": {
 							"min": 1

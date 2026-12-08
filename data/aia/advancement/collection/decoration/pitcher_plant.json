@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pitcher_plant"
+			"id": "minecraft:pitcher_plant"
 		},
 		"title": {
 			"text": "Pitcher Plant",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pitcher_plant"
+							"minecraft:pitcher_plant"
 						],
 						"count": {
 							"min": 1

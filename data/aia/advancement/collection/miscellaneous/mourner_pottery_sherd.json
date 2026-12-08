@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "mourner_pottery_sherd"
+			"id": "minecraft:mourner_pottery_sherd"
 		},
 		"title": {
 			"text": "Mourner Pottery Sherd",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"mourner_pottery_sherd"
+							"minecraft:mourner_pottery_sherd"
 						],
 						"count": {
 							"min": 1

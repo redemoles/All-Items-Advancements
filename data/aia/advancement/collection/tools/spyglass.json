@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "spyglass"
+			"id": "minecraft:spyglass"
 		},
 		"title": {
 			"text": "Spyglass",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"spyglass"
-						]
+							"minecraft:spyglass"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

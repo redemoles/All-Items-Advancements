@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "clay"
+			"id": "minecraft:clay"
 		},
 		"title": {
 			"text": "Clay",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"clay"
+							"minecraft:clay"
 						],
 						"count": {
 							"min": 1

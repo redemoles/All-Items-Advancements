@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "mangrove_chest_boat"
+			"id": "minecraft:mangrove_chest_boat"
 		},
 		"title": {
 			"text": "Mangrove Chest Boat",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"mangrove_chest_boat"
+							"minecraft:mangrove_chest_boat"
 						],
 						"count": {
 							"min": 1

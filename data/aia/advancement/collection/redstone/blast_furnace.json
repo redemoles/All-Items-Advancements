@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "blast_furnace"
+			"id": "minecraft:blast_furnace"
 		},
 		"title": {
 			"text": "Blast Furnace",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"blast_furnace"
+							"minecraft:blast_furnace"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "painting"
+			"id": "minecraft:painting"
 		},
 		"title": {
 			"text": "Painting",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"painting"
+							"minecraft:painting"
 						],
 						"count": {
 							"min": 1

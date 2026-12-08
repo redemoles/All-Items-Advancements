@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "light_blue_candle"
+			"id": "minecraft:light_blue_candle"
 		},
 		"title": {
 			"text": "Light Blue Candle",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"light_blue_candle"
+							"minecraft:light_blue_candle"
 						],
 						"count": {
 							"min": 1

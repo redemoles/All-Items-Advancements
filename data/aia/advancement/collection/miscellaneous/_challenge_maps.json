@@ -17,38 +17,6 @@
 		"hidden": false
 	},
 	"criteria": {
-		"map": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/miscellaneous/map": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"filled_map": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/miscellaneous/filled_map": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"abandoned_camp_map": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -161,6 +129,22 @@
 				}
 			}
 		},
+		"filled_map": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/filled_map": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"jungle_pyramid_map": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -171,6 +155,22 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/miscellaneous/jungle_pyramid_map": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"map": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/map": true
 							}
 						}
 					}

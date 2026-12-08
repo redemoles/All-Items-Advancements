@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "tube_coral_fan"
+			"id": "minecraft:tube_coral_fan"
 		},
 		"title": {
 			"text": "Tube Coral Fan",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"tube_coral_fan"
+							"minecraft:tube_coral_fan"
 						],
 						"count": {
 							"min": 1

@@ -1,0 +1,662 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:diamond"
+		},
+		"title": {
+			"text": "Ores",
+			"color": "#3FE7FF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "challenge",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"coal": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/coal": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"coal_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/coal_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"coal_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/coal_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_ingot": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/copper_ingot": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_nugget": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/copper_nugget": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/copper_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"deepslate_coal_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/deepslate_coal_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"deepslate_copper_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/deepslate_copper_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"deepslate_diamond_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/deepslate_diamond_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"deepslate_emerald_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/deepslate_emerald_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"deepslate_gold_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/deepslate_gold_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"deepslate_iron_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/deepslate_iron_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"deepslate_lapis_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/deepslate_lapis_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"deepslate_redstone_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/deepslate_redstone_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"diamond": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/diamond": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"diamond_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/diamond_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"diamond_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/diamond_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"emerald": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/emerald": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"emerald_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/emerald_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"emerald_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/emerald_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gold_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/gold_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gold_ingot": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/gold_ingot": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gold_nugget": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/gold_nugget": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gold_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/gold_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"iron_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/iron_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"iron_ingot": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/iron_ingot": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"iron_nugget": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/iron_nugget": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"iron_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/iron_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lapis_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/lapis_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lapis_lazuli": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/lapis_lazuli": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lapis_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/lapis_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"raw_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/raw_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"raw_copper_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/raw_copper_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"raw_gold": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/raw_gold": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"raw_gold_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/raw_gold_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"raw_iron": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/raw_iron": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"raw_iron_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/raw_iron_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"redstone": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/redstone": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"redstone_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/redstone_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"redstone_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/redstone_ore": true
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"parent": "aia:collection/_root_10_underground"
+}

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "chipped_anvil"
+			"id": "minecraft:chipped_anvil"
 		},
 		"title": {
 			"text": "Chipped Anvil",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"chipped_anvil"
+							"minecraft:chipped_anvil"
 						],
 						"count": {
 							"min": 1

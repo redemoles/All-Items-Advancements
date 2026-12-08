@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "iron_nautilus_armor"
+			"id": "minecraft:iron_nautilus_armor"
 		},
 		"title": {
 			"text": "Iron Nautilus Armor",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"iron_nautilus_armor"
-						]
+							"minecraft:iron_nautilus_armor"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

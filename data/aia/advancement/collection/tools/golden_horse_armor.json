@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "golden_horse_armor"
+			"id": "minecraft:golden_horse_armor"
 		},
 		"title": {
 			"text": "Golden Horse Armor",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"golden_horse_armor"
-						]
+							"minecraft:golden_horse_armor"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

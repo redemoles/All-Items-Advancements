@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "music_disc_mellohi"
+			"id": "minecraft:music_disc_mellohi"
 		},
 		"title": {
 			"text": "Music Disc Mellohi",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"music_disc_mellohi"
+							"minecraft:music_disc_mellohi"
 						],
 						"count": {
 							"min": 1

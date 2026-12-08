@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "sponge"
+			"id": "minecraft:sponge"
 		},
 		"title": {
 			"text": "Sponge",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"sponge"
+							"minecraft:sponge"
 						],
 						"count": {
 							"min": 1

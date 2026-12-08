@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "birch_wood"
+			"id": "minecraft:birch_wood"
 		},
 		"title": {
 			"text": "Birch Wood",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"birch_wood"
+							"minecraft:birch_wood"
 						],
 						"count": {
 							"min": 1

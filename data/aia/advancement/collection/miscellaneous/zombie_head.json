@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "zombie_head"
+			"id": "minecraft:zombie_head"
 		},
 		"title": {
 			"text": "Zombie Head",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"zombie_head"
+							"minecraft:zombie_head"
 						],
 						"count": {
 							"min": 1

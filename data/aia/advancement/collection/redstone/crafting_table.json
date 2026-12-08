@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "crafting_table"
+			"id": "minecraft:crafting_table"
 		},
 		"title": {
 			"text": "Crafting Table",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"crafting_table"
+							"minecraft:crafting_table"
 						],
 						"count": {
 							"min": 1

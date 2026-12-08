@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "bookshelf"
+			"id": "minecraft:bookshelf"
 		},
 		"title": {
 			"text": "Bookshelf",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"bookshelf"
+							"minecraft:bookshelf"
 						],
 						"count": {
 							"min": 1

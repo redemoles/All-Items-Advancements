@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "golden_axe"
+			"id": "minecraft:golden_axe"
 		},
 		"title": {
 			"text": "Golden Axe",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"golden_axe"
-						]
+							"minecraft:golden_axe"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:collection/colored_blocks_1/_fake_challenge_concrete",
+	"parent": "aia:collection/colored_blocks_1/_fake_challenge_concrete_solid",
 	"rewards": {
 		"function": "aia:advancement/item/blue_concrete_stairs"
 	}

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cherry_sapling"
+			"id": "minecraft:cherry_sapling"
 		},
 		"title": {
 			"text": "Cherry Sapling",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cherry_sapling"
+							"minecraft:cherry_sapling"
 						],
 						"count": {
 							"min": 1
@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:collection/woods/_fake_challenge_hills_forest",
+	"parent": "aia:collection/woods/_fake_challenge_overworld_other",
 	"rewards": {
 		"function": "aia:advancement/item/cherry_sapling"
 	}

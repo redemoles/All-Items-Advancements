@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "stone_button"
+			"id": "minecraft:stone_button"
 		},
 		"title": {
 			"text": "Stone Button",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"stone_button"
+							"minecraft:stone_button"
 						],
 						"count": {
 							"min": 1

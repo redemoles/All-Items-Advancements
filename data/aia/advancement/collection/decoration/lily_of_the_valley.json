@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "lily_of_the_valley"
+			"id": "minecraft:lily_of_the_valley"
 		},
 		"title": {
 			"text": "Lily Of The Valley",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"lily_of_the_valley"
+							"minecraft:lily_of_the_valley"
 						],
 						"count": {
 							"min": 1

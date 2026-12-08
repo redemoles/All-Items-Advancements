@@ -1,10 +1,10 @@
 {
 	"display": {
 		"icon": {
-			"id": "decorated_pot"
+			"id": "minecraft:decorated_pot"
 		},
 		"title": {
-			"text": "Pottery",
+			"text": "Pottery Sherd",
 			"color": "#3FE7FF"
 		},
 		"description": {
@@ -17,22 +17,6 @@
 		"hidden": false
 	},
 	"criteria": {
-		"decorated_pot": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/miscellaneous/decorated_pot": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"angler_pottery_sherd": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -139,6 +123,22 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/miscellaneous/danger_pottery_sherd": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"decorated_pot": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/decorated_pot": true
 							}
 						}
 					}

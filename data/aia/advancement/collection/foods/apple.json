@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "apple"
+			"id": "minecraft:apple"
 		},
 		"title": {
 			"text": "Apple",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"apple"
+							"minecraft:apple"
 						],
 						"count": {
 							"min": 1

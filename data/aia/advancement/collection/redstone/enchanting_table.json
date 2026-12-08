@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "enchanting_table"
+			"id": "minecraft:enchanting_table"
 		},
 		"title": {
 			"text": "Enchanting Table",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"enchanting_table"
+							"minecraft:enchanting_table"
 						],
 						"count": {
 							"min": 1

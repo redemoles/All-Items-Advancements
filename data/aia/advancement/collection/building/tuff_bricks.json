@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "tuff_bricks"
+			"id": "minecraft:tuff_bricks"
 		},
 		"title": {
 			"text": "Tuff Bricks",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"tuff_bricks"
+							"minecraft:tuff_bricks"
 						],
 						"count": {
 							"min": 1
@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:collection/building/tuff_wall",
+	"parent": "aia:collection/building/polished_tuff_wall",
 	"rewards": {
 		"function": "aia:advancement/item/tuff_bricks"
 	}

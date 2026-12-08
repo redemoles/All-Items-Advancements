@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "water_bucket"
+			"id": "minecraft:water_bucket"
 		},
 		"title": {
 			"text": "Water Bucket",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"water_bucket"
+							"minecraft:water_bucket"
 						],
 						"count": {
 							"min": 1

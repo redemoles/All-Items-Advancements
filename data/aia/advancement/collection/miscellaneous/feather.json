@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "feather"
+			"id": "minecraft:feather"
 		},
 		"title": {
 			"text": "Feather",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"feather"
+							"minecraft:feather"
 						],
 						"count": {
 							"min": 1

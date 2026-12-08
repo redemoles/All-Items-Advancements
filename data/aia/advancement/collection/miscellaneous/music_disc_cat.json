@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "music_disc_cat"
+			"id": "minecraft:music_disc_cat"
 		},
 		"title": {
 			"text": "Music Disc Cat",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"music_disc_cat"
+							"minecraft:music_disc_cat"
 						],
 						"count": {
 							"min": 1

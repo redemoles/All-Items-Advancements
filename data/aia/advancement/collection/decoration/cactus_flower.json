@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cactus_flower"
+			"id": "minecraft:cactus_flower"
 		},
 		"title": {
 			"text": "Cactus Flower",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cactus_flower"
+							"minecraft:cactus_flower"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 
 #> aia:advancement/new_adv/score
 #
-# @within			aia:advancement/new_adv/root
+# @within			aia:advancement/new_adv/main
 #		
 #
 # @description		Executed when the player completes the advancement

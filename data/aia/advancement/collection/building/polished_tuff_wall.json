@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "polished_tuff_wall"
+			"id": "minecraft:polished_tuff_wall"
 		},
 		"title": {
 			"text": "Polished Tuff Wall",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"polished_tuff_wall"
+							"minecraft:polished_tuff_wall"
 						],
 						"count": {
 							"min": 1

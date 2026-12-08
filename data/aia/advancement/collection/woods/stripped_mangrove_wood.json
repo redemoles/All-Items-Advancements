@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "stripped_mangrove_wood"
+			"id": "minecraft:stripped_mangrove_wood"
 		},
 		"title": {
 			"text": "Stripped Mangrove Wood",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"stripped_mangrove_wood"
+							"minecraft:stripped_mangrove_wood"
 						],
 						"count": {
 							"min": 1

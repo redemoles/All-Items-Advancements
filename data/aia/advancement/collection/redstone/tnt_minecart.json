@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "tnt_minecart"
+			"id": "minecraft:tnt_minecart"
 		},
 		"title": {
 			"text": "Tnt Minecart",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"tnt_minecart"
+							"minecraft:tnt_minecart"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "mutton"
+			"id": "minecraft:mutton"
 		},
 		"title": {
 			"text": "Mutton",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"mutton"
+							"minecraft:mutton"
 						],
 						"count": {
 							"min": 1

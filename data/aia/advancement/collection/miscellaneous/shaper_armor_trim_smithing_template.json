@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "shaper_armor_trim_smithing_template"
+			"id": "minecraft:shaper_armor_trim_smithing_template"
 		},
 		"title": {
 			"text": "Shaper Armor Trim Smithing Template",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"shaper_armor_trim_smithing_template"
+							"minecraft:shaper_armor_trim_smithing_template"
 						],
 						"count": {
 							"min": 1

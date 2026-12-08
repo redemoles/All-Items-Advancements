@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "birch_slab"
+			"id": "minecraft:birch_slab"
 		},
 		"title": {
 			"text": "Birch Slab",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"birch_slab"
+							"minecraft:birch_slab"
 						],
 						"count": {
 							"min": 1

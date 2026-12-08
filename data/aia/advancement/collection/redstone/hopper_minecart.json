@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "hopper_minecart"
+			"id": "minecraft:hopper_minecart"
 		},
 		"title": {
 			"text": "Hopper Minecart",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"hopper_minecart"
+							"minecraft:hopper_minecart"
 						],
 						"count": {
 							"min": 1

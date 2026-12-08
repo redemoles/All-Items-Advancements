@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "mud_brick_stairs"
+			"id": "minecraft:mud_brick_stairs"
 		},
 		"title": {
 			"text": "Mud Brick Stairs",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"mud_brick_stairs"
+							"minecraft:mud_brick_stairs"
 						],
 						"count": {
 							"min": 1

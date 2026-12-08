@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cocoa_beans"
+			"id": "minecraft:cocoa_beans"
 		},
 		"title": {
 			"text": "Cocoa Beans",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cocoa_beans"
+							"minecraft:cocoa_beans"
 						],
 						"count": {
 							"min": 1

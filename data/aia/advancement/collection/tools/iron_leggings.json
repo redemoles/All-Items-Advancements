@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "iron_leggings"
+			"id": "minecraft:iron_leggings"
 		},
 		"title": {
 			"text": "Iron Leggings",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"iron_leggings"
-						]
+							"minecraft:iron_leggings"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

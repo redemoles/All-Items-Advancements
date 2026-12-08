@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "resin_clump"
+			"id": "minecraft:resin_clump"
 		},
 		"title": {
 			"text": "Resin Clump",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"resin_clump"
+							"minecraft:resin_clump"
 						],
 						"count": {
 							"min": 1

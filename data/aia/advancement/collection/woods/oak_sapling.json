@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "oak_sapling"
+			"id": "minecraft:oak_sapling"
 		},
 		"title": {
 			"text": "Oak Sapling",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"oak_sapling"
+							"minecraft:oak_sapling"
 						],
 						"count": {
 							"min": 1
@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:collection/woods/_fake_challenge_basic",
+	"parent": "aia:collection/woods/_fake_challenge_overworld_other",
 	"rewards": {
 		"function": "aia:advancement/item/oak_sapling"
 	}

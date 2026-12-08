@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "porkchop"
+			"id": "minecraft:porkchop"
 		},
 		"title": {
 			"text": "Porkchop",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"porkchop"
+							"minecraft:porkchop"
 						],
 						"count": {
 							"min": 1

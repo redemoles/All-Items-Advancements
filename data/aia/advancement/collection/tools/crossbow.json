@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "crossbow"
+			"id": "minecraft:crossbow"
 		},
 		"title": {
 			"text": "Crossbow",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"crossbow"
-						]
+							"minecraft:crossbow"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

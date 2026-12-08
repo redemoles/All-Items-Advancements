@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "acacia_fence"
+			"id": "minecraft:acacia_fence"
 		},
 		"title": {
 			"text": "Acacia Fence",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"acacia_fence"
+							"minecraft:acacia_fence"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "tripwire_hook"
+			"id": "minecraft:tripwire_hook"
 		},
 		"title": {
 			"text": "Tripwire Hook",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"tripwire_hook"
+							"minecraft:tripwire_hook"
 						],
 						"count": {
 							"min": 1

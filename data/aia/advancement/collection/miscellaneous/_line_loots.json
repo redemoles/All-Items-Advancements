@@ -4,5 +4,5 @@
 			"trigger": "minecraft:location"
 		}
 	},
-	"parent": "aia:collection/miscellaneous/experience_bottle"
+	"parent": "aia:collection/miscellaneous/chiseled_soulshale"
 }

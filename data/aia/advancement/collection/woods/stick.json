@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "stick"
+			"id": "minecraft:stick"
 		},
 		"title": {
 			"text": "Stick",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"stick"
+							"minecraft:stick"
 						],
 						"count": {
 							"min": 1

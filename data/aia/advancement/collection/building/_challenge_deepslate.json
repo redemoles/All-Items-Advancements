@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "deepslate"
+			"id": "minecraft:deepslate"
 		},
 		"title": {
 			"text": "Deepslate",
@@ -17,6 +17,22 @@
 		"hidden": false
 	},
 	"criteria": {
+		"chiseled_deepslate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/chiseled_deepslate": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"cobbled_deepslate": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -27,22 +43,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/building/cobbled_deepslate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"cobbled_deepslate_stairs": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/cobbled_deepslate_stairs": true
 							}
 						}
 					}
@@ -65,6 +65,22 @@
 				}
 			}
 		},
+		"cobbled_deepslate_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/cobbled_deepslate_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"cobbled_deepslate_wall": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -75,86 +91,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/building/cobbled_deepslate_wall": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"deepslate_bricks": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/deepslate_bricks": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"deepslate_brick_stairs": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/deepslate_brick_stairs": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"deepslate_brick_slab": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/deepslate_brick_slab": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"deepslate_brick_wall": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/deepslate_brick_wall": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"deepslate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/deepslate": true
 							}
 						}
 					}
@@ -177,7 +113,7 @@
 				}
 			}
 		},
-		"polished_deepslate": {
+		"cracked_deepslate_tiles": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -186,14 +122,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/polished_deepslate": true
+								"aia:collection/building/cracked_deepslate_tiles": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"polished_deepslate_stairs": {
+		"deepslate": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -202,14 +138,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/polished_deepslate_stairs": true
+								"aia:collection/building/deepslate": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"polished_deepslate_slab": {
+		"deepslate_brick_slab": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -218,14 +154,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/polished_deepslate_slab": true
+								"aia:collection/building/deepslate_brick_slab": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"polished_deepslate_wall": {
+		"deepslate_brick_stairs": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -234,14 +170,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/polished_deepslate_wall": true
+								"aia:collection/building/deepslate_brick_stairs": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"deepslate_tiles": {
+		"deepslate_brick_wall": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -250,14 +186,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/deepslate_tiles": true
+								"aia:collection/building/deepslate_brick_wall": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"deepslate_tile_stairs": {
+		"deepslate_bricks": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -266,7 +202,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/deepslate_tile_stairs": true
+								"aia:collection/building/deepslate_bricks": true
 							}
 						}
 					}
@@ -289,6 +225,22 @@
 				}
 			}
 		},
+		"deepslate_tile_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/deepslate_tile_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"deepslate_tile_wall": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -305,7 +257,7 @@
 				}
 			}
 		},
-		"chiseled_deepslate": {
+		"deepslate_tiles": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -314,14 +266,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/chiseled_deepslate": true
+								"aia:collection/building/deepslate_tiles": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"cracked_deepslate_tiles": {
+		"polished_deepslate": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -330,7 +282,55 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/cracked_deepslate_tiles": true
+								"aia:collection/building/polished_deepslate": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"polished_deepslate_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/polished_deepslate_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"polished_deepslate_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/polished_deepslate_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"polished_deepslate_wall": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/polished_deepslate_wall": true
 							}
 						}
 					}

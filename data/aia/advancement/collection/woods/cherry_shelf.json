@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cherry_shelf"
+			"id": "minecraft:cherry_shelf"
 		},
 		"title": {
 			"text": "Cherry Shelf",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cherry_shelf"
+							"minecraft:cherry_shelf"
 						],
 						"count": {
 							"min": 1

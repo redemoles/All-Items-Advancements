@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "oak_stairs"
+			"id": "minecraft:oak_stairs"
 		},
 		"title": {
 			"text": "Oak Stairs",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"oak_stairs"
+							"minecraft:oak_stairs"
 						],
 						"count": {
 							"min": 1

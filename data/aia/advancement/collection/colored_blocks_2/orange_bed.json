@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "orange_bed"
+			"id": "minecraft:orange_bed"
 		},
 		"title": {
 			"text": "Orange Bed",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"orange_bed"
+							"minecraft:orange_bed"
 						],
 						"count": {
 							"min": 1

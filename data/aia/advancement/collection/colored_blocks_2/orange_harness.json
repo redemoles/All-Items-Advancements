@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "orange_harness"
+			"id": "minecraft:orange_harness"
 		},
 		"title": {
 			"text": "Orange Harness",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"orange_harness"
+							"minecraft:orange_harness"
 						],
 						"count": {
 							"min": 1

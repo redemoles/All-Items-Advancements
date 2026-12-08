@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "gray_bundle"
+			"id": "minecraft:gray_bundle"
 		},
 		"title": {
 			"text": "Gray Bundle",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"gray_bundle"
+							"minecraft:gray_bundle"
 						],
 						"count": {
 							"min": 1

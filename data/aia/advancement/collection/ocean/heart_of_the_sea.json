@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "heart_of_the_sea"
+			"id": "minecraft:heart_of_the_sea"
 		},
 		"title": {
 			"text": "Heart Of The Sea",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"heart_of_the_sea"
+							"minecraft:heart_of_the_sea"
 						],
 						"count": {
 							"min": 1

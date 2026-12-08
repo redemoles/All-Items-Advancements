@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "written_book"
+			"id": "minecraft:written_book"
 		},
 		"title": {
 			"text": "Written Book",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"written_book"
+							"minecraft:written_book"
 						],
 						"count": {
 							"min": 1

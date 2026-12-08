@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "spruce_planks"
+			"id": "minecraft:spruce_planks"
 		},
 		"title": {
 			"text": "Spruce Planks",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"spruce_planks"
+							"minecraft:spruce_planks"
 						],
 						"count": {
 							"min": 1

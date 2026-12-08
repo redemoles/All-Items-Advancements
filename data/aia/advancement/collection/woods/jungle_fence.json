@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "jungle_fence"
+			"id": "minecraft:jungle_fence"
 		},
 		"title": {
 			"text": "Jungle Fence",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"jungle_fence"
+							"minecraft:jungle_fence"
 						],
 						"count": {
 							"min": 1

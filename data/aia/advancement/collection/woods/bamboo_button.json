@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "bamboo_button"
+			"id": "minecraft:bamboo_button"
 		},
 		"title": {
 			"text": "Bamboo Button",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"bamboo_button"
+							"minecraft:bamboo_button"
 						],
 						"count": {
 							"min": 1

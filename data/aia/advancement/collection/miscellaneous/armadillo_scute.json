@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "armadillo_scute"
+			"id": "minecraft:armadillo_scute"
 		},
 		"title": {
 			"text": "Armadillo Scute",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"armadillo_scute"
+							"minecraft:armadillo_scute"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "beetroot_seeds"
+			"id": "minecraft:beetroot_seeds"
 		},
 		"title": {
 			"text": "Beetroot Seeds",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"beetroot_seeds"
+							"minecraft:beetroot_seeds"
 						],
 						"count": {
 							"min": 1

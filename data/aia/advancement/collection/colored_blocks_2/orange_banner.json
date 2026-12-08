@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "orange_banner"
+			"id": "minecraft:orange_banner"
 		},
 		"title": {
 			"text": "Orange Banner",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"orange_banner"
+							"minecraft:orange_banner"
 						],
 						"count": {
 							"min": 1

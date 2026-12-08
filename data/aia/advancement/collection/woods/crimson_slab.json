@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "crimson_slab"
+			"id": "minecraft:crimson_slab"
 		},
 		"title": {
 			"text": "Crimson Slab",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"crimson_slab"
+							"minecraft:crimson_slab"
 						],
 						"count": {
 							"min": 1

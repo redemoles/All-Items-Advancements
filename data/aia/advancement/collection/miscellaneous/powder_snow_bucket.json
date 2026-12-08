@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "powder_snow_bucket"
+			"id": "minecraft:powder_snow_bucket"
 		},
 		"title": {
 			"text": "Powder Snow Bucket",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"powder_snow_bucket"
+							"minecraft:powder_snow_bucket"
 						],
 						"count": {
 							"min": 1

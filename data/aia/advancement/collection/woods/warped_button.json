@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "warped_button"
+			"id": "minecraft:warped_button"
 		},
 		"title": {
 			"text": "Warped Button",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"warped_button"
+							"minecraft:warped_button"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "totem_of_undying"
+			"id": "minecraft:totem_of_undying"
 		},
 		"title": {
 			"text": "Totem Of Undying",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"totem_of_undying"
-						]
+							"minecraft:totem_of_undying"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

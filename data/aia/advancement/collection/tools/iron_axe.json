@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "iron_axe"
+			"id": "minecraft:iron_axe"
 		},
 		"title": {
 			"text": "Iron Axe",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"iron_axe"
-						]
+							"minecraft:iron_axe"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

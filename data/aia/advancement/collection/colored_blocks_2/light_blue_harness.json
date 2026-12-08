@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "light_blue_harness"
+			"id": "minecraft:light_blue_harness"
 		},
 		"title": {
 			"text": "Light Blue Harness",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"light_blue_harness"
+							"minecraft:light_blue_harness"
 						],
 						"count": {
 							"min": 1

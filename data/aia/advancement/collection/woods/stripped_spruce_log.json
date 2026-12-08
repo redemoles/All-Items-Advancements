@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "stripped_spruce_log"
+			"id": "minecraft:stripped_spruce_log"
 		},
 		"title": {
 			"text": "Stripped Spruce Log",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"stripped_spruce_log"
+							"minecraft:stripped_spruce_log"
 						],
 						"count": {
 							"min": 1

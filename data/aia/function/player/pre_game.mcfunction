@@ -7,6 +7,6 @@
 # @description		Joueur sans équipe
 #
 
-execute unless score @s aia.player.check matches 1 run return run function aia:player/first_join_game
-execute if score @s aia.player.disconnect matches 1 run return run function aia:player/join_game
+execute unless score @s aia.player.check matches 1 run return run function aia:player/first_login
+execute if score @s aia.player.disconnect matches 1 run return run function aia:player/login
 function aia:player/join_team

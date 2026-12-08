@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "music_disc_strad"
+			"id": "minecraft:music_disc_strad"
 		},
 		"title": {
 			"text": "Music Disc Strad",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"music_disc_strad"
+							"minecraft:music_disc_strad"
 						],
 						"count": {
 							"min": 1

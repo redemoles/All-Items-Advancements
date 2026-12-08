@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "lime_shulker_box"
+			"id": "minecraft:lime_shulker_box"
 		},
 		"title": {
 			"text": "Lime Shulker Box",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"lime_shulker_box"
+							"minecraft:lime_shulker_box"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "piston"
+			"id": "minecraft:piston"
 		},
 		"title": {
 			"text": "Piston",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"piston"
+							"minecraft:piston"
 						],
 						"count": {
 							"min": 1

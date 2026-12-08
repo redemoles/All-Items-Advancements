@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "polished_deepslate"
+			"id": "minecraft:polished_deepslate"
 		},
 		"title": {
 			"text": "Polished Deepslate",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"polished_deepslate"
+							"minecraft:polished_deepslate"
 						],
 						"count": {
 							"min": 1
@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:collection/building/_challenge_deepslate",
+	"parent": "aia:collection/building/cobbled_deepslate_wall",
 	"rewards": {
 		"function": "aia:advancement/item/polished_deepslate"
 	}

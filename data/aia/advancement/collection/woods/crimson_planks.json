@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "crimson_planks"
+			"id": "minecraft:crimson_planks"
 		},
 		"title": {
 			"text": "Crimson Planks",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"crimson_planks"
+							"minecraft:crimson_planks"
 						],
 						"count": {
 							"min": 1

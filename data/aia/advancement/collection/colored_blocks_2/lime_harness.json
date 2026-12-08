@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "lime_harness"
+			"id": "minecraft:lime_harness"
 		},
 		"title": {
 			"text": "Lime Harness",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"lime_harness"
+							"minecraft:lime_harness"
 						],
 						"count": {
 							"min": 1

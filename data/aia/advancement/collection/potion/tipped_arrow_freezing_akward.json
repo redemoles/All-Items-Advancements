@@ -1,0 +1,50 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:tipped_arrow",
+			"components": {
+				"minecraft:potion_contents": {
+					"custom_color": 10415854
+				}
+			}
+		},
+		"title": {
+			"text": "Arrow of Freezing",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "Normal",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:tipped_arrow"
+						],
+						"components": {
+							"minecraft:potion_contents": {
+								"potion": "minecraft:freezing"
+							}
+						},
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/potion/tipped_arrow_fire_resistance_akward",
+	"rewards": {
+		"function": "aia:advancement/item/tipped_arrow_freezing_akward"
+	}
+}

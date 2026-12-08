@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "acacia_leaves"
+			"id": "minecraft:acacia_leaves"
 		},
 		"title": {
 			"text": "Acacia Leaves",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"acacia_leaves"
+							"minecraft:acacia_leaves"
 						],
 						"count": {
 							"min": 1

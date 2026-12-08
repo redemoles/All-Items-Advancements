@@ -169,6 +169,7 @@ scoreboard objectives add aia.data.item.brick_slab dummy
 scoreboard objectives add aia.data.item.brick_stairs dummy
 scoreboard objectives add aia.data.item.brick_wall dummy
 scoreboard objectives add aia.data.item.bricks dummy
+scoreboard objectives add aia.data.item.brittle_ice dummy
 scoreboard objectives add aia.data.item.brown_banner dummy
 scoreboard objectives add aia.data.item.brown_bed dummy
 scoreboard objectives add aia.data.item.brown_bundle dummy
@@ -201,12 +202,17 @@ scoreboard objectives add aia.data.item.bundle dummy
 scoreboard objectives add aia.data.item.buried_ancient_city_map dummy
 scoreboard objectives add aia.data.item.buried_mineshaft_map dummy
 scoreboard objectives add aia.data.item.buried_treasure_map dummy
+scoreboard objectives add aia.data.item.buried_trial_chambers_map dummy
 scoreboard objectives add aia.data.item.burn_pottery_sherd dummy
 scoreboard objectives add aia.data.item.bush dummy
 scoreboard objectives add aia.data.item.cactus dummy
 scoreboard objectives add aia.data.item.cactus_flower dummy
 scoreboard objectives add aia.data.item.cake dummy
 scoreboard objectives add aia.data.item.calcite dummy
+scoreboard objectives add aia.data.item.calcite_pillar dummy
+scoreboard objectives add aia.data.item.calcite_slab dummy
+scoreboard objectives add aia.data.item.calcite_stairs dummy
+scoreboard objectives add aia.data.item.calcite_wall dummy
 scoreboard objectives add aia.data.item.calibrated_sculk_sensor dummy
 scoreboard objectives add aia.data.item.campfire dummy
 scoreboard objectives add aia.data.item.candle dummy
@@ -247,11 +253,13 @@ scoreboard objectives add aia.data.item.chiseled_cinnabar dummy
 scoreboard objectives add aia.data.item.chiseled_copper dummy
 scoreboard objectives add aia.data.item.chiseled_deepslate dummy
 scoreboard objectives add aia.data.item.chiseled_nether_bricks dummy
+scoreboard objectives add aia.data.item.chiseled_packed_ice dummy
 scoreboard objectives add aia.data.item.chiseled_polished_blackstone dummy
 scoreboard objectives add aia.data.item.chiseled_quartz_block dummy
 scoreboard objectives add aia.data.item.chiseled_red_sandstone dummy
 scoreboard objectives add aia.data.item.chiseled_resin_bricks dummy
 scoreboard objectives add aia.data.item.chiseled_sandstone dummy
+scoreboard objectives add aia.data.item.chiseled_soulshale dummy
 scoreboard objectives add aia.data.item.chiseled_stone_bricks dummy
 scoreboard objectives add aia.data.item.chiseled_sulfur dummy
 scoreboard objectives add aia.data.item.chiseled_tuff dummy
@@ -639,6 +647,9 @@ scoreboard objectives add aia.data.item.horn_coral_fan dummy
 scoreboard objectives add aia.data.item.host_armor_trim_smithing_template dummy
 scoreboard objectives add aia.data.item.howl_pottery_sherd dummy
 scoreboard objectives add aia.data.item.ice dummy
+scoreboard objectives add aia.data.item.ice_ball dummy
+scoreboard objectives add aia.data.item.ice_crystal dummy
+scoreboard objectives add aia.data.item.icicle dummy
 scoreboard objectives add aia.data.item.ink_sac dummy
 scoreboard objectives add aia.data.item.iron_axe dummy
 scoreboard objectives add aia.data.item.iron_bars dummy
@@ -667,7 +678,6 @@ scoreboard objectives add aia.data.item.jungle_boat dummy
 scoreboard objectives add aia.data.item.jungle_button dummy
 scoreboard objectives add aia.data.item.jungle_chest_boat dummy
 scoreboard objectives add aia.data.item.jungle_door dummy
-scoreboard objectives add aia.data.item.jungle_pyramid_map dummy
 scoreboard objectives add aia.data.item.jungle_fence dummy
 scoreboard objectives add aia.data.item.jungle_fence_gate dummy
 scoreboard objectives add aia.data.item.jungle_hanging_sign dummy
@@ -675,6 +685,7 @@ scoreboard objectives add aia.data.item.jungle_leaves dummy
 scoreboard objectives add aia.data.item.jungle_log dummy
 scoreboard objectives add aia.data.item.jungle_planks dummy
 scoreboard objectives add aia.data.item.jungle_pressure_plate dummy
+scoreboard objectives add aia.data.item.jungle_pyramid_map dummy
 scoreboard objectives add aia.data.item.jungle_sapling dummy
 scoreboard objectives add aia.data.item.jungle_shelf dummy
 scoreboard objectives add aia.data.item.jungle_sign dummy
@@ -848,6 +859,7 @@ scoreboard objectives add aia.data.item.music_disc_chirp dummy
 scoreboard objectives add aia.data.item.music_disc_creator dummy
 scoreboard objectives add aia.data.item.music_disc_creator_music_box dummy
 scoreboard objectives add aia.data.item.music_disc_far dummy
+scoreboard objectives add aia.data.item.music_disc_flurry dummy
 scoreboard objectives add aia.data.item.music_disc_lava_chicken dummy
 scoreboard objectives add aia.data.item.music_disc_mall dummy
 scoreboard objectives add aia.data.item.music_disc_mellohi dummy
@@ -957,6 +969,10 @@ scoreboard objectives add aia.data.item.oxidized_cut_copper_slab dummy
 scoreboard objectives add aia.data.item.oxidized_cut_copper_stairs dummy
 scoreboard objectives add aia.data.item.oxidized_lightning_rod dummy
 scoreboard objectives add aia.data.item.packed_ice dummy
+scoreboard objectives add aia.data.item.packed_ice_brick_slab dummy
+scoreboard objectives add aia.data.item.packed_ice_brick_stairs dummy
+scoreboard objectives add aia.data.item.packed_ice_brick_wall dummy
+scoreboard objectives add aia.data.item.packed_ice_bricks dummy
 scoreboard objectives add aia.data.item.packed_mud dummy
 scoreboard objectives add aia.data.item.painting dummy
 scoreboard objectives add aia.data.item.pale_hanging_moss dummy
@@ -1030,6 +1046,14 @@ scoreboard objectives add aia.data.item.polished_blackstone_pressure_plate dummy
 scoreboard objectives add aia.data.item.polished_blackstone_slab dummy
 scoreboard objectives add aia.data.item.polished_blackstone_stairs dummy
 scoreboard objectives add aia.data.item.polished_blackstone_wall dummy
+scoreboard objectives add aia.data.item.polished_calcite dummy
+scoreboard objectives add aia.data.item.polished_calcite_brick_slab dummy
+scoreboard objectives add aia.data.item.polished_calcite_brick_stairs dummy
+scoreboard objectives add aia.data.item.polished_calcite_brick_wall dummy
+scoreboard objectives add aia.data.item.polished_calcite_bricks dummy
+scoreboard objectives add aia.data.item.polished_calcite_slab dummy
+scoreboard objectives add aia.data.item.polished_calcite_stairs dummy
+scoreboard objectives add aia.data.item.polished_calcite_wall dummy
 scoreboard objectives add aia.data.item.polished_cinnabar dummy
 scoreboard objectives add aia.data.item.polished_cinnabar_slab dummy
 scoreboard objectives add aia.data.item.polished_cinnabar_stairs dummy
@@ -1244,6 +1268,10 @@ scoreboard objectives add aia.data.item.snort_pottery_sherd dummy
 scoreboard objectives add aia.data.item.snout_armor_trim_smithing_template dummy
 scoreboard objectives add aia.data.item.snow dummy
 scoreboard objectives add aia.data.item.snow_block dummy
+scoreboard objectives add aia.data.item.snow_brick_slab dummy
+scoreboard objectives add aia.data.item.snow_brick_stairs dummy
+scoreboard objectives add aia.data.item.snow_brick_wall dummy
+scoreboard objectives add aia.data.item.snow_bricks dummy
 scoreboard objectives add aia.data.item.snowball dummy
 scoreboard objectives add aia.data.item.snowy_village_map dummy
 scoreboard objectives add aia.data.item.soul_campfire dummy
@@ -1352,7 +1380,6 @@ scoreboard objectives add aia.data.item.torchflower dummy
 scoreboard objectives add aia.data.item.torchflower_seeds dummy
 scoreboard objectives add aia.data.item.totem_of_undying dummy
 scoreboard objectives add aia.data.item.trapped_chest dummy
-scoreboard objectives add aia.data.item.buried_trial_chambers_map dummy
 scoreboard objectives add aia.data.item.trial_key dummy
 scoreboard objectives add aia.data.item.trident dummy
 scoreboard objectives add aia.data.item.tripwire_hook dummy
@@ -1537,187 +1564,6 @@ scoreboard objectives add aia.data.item.yellow_wool_slab dummy
 scoreboard objectives add aia.data.item.yellow_wool_stairs dummy
 scoreboard objectives add aia.data.item.zombie_head dummy
 
-scoreboard objectives add aia.data.item.lingering_potion_empty_akward dummy
-scoreboard objectives add aia.data.item.lingering_potion_empty_mundane dummy
-scoreboard objectives add aia.data.item.lingering_potion_empty_thick dummy
-scoreboard objectives add aia.data.item.lingering_potion_fire_resistance_akward dummy
-scoreboard objectives add aia.data.item.lingering_potion_fire_resistance_mundane dummy
-scoreboard objectives add aia.data.item.lingering_potion_infestation_akward dummy
-scoreboard objectives add aia.data.item.lingering_potion_instant_damage_akward dummy
-scoreboard objectives add aia.data.item.lingering_potion_instant_damage_thick dummy
-scoreboard objectives add aia.data.item.lingering_potion_instant_health_akward dummy
-scoreboard objectives add aia.data.item.lingering_potion_instant_health_thick dummy
-scoreboard objectives add aia.data.item.lingering_potion_invisibility_akward dummy
-scoreboard objectives add aia.data.item.lingering_potion_invisibility_mundane dummy
-scoreboard objectives add aia.data.item.lingering_potion_jump_boost_akward dummy
-scoreboard objectives add aia.data.item.lingering_potion_jump_boost_mundane dummy
-scoreboard objectives add aia.data.item.lingering_potion_jump_boost_thick dummy
-scoreboard objectives add aia.data.item.lingering_potion_night_vision_akward dummy
-scoreboard objectives add aia.data.item.lingering_potion_night_vision_mundane dummy
-scoreboard objectives add aia.data.item.lingering_potion_oozing_akward dummy
-scoreboard objectives add aia.data.item.lingering_potion_poison_akward dummy
-scoreboard objectives add aia.data.item.lingering_potion_poison_mundane dummy
-scoreboard objectives add aia.data.item.lingering_potion_poison_thick dummy
-scoreboard objectives add aia.data.item.lingering_potion_regeneration_akward dummy
-scoreboard objectives add aia.data.item.lingering_potion_regeneration_mundane dummy
-scoreboard objectives add aia.data.item.lingering_potion_regeneration_thick dummy
-scoreboard objectives add aia.data.item.lingering_potion_slow_falling_akward dummy
-scoreboard objectives add aia.data.item.lingering_potion_slow_falling_mundane dummy
-scoreboard objectives add aia.data.item.lingering_potion_slowness_akward dummy
-scoreboard objectives add aia.data.item.lingering_potion_slowness_mundane dummy
-scoreboard objectives add aia.data.item.lingering_potion_slowness_thick dummy
-scoreboard objectives add aia.data.item.lingering_potion_strength_akward dummy
-scoreboard objectives add aia.data.item.lingering_potion_strength_mundane dummy
-scoreboard objectives add aia.data.item.lingering_potion_strength_thick dummy
-scoreboard objectives add aia.data.item.lingering_potion_swiftness_akward dummy
-scoreboard objectives add aia.data.item.lingering_potion_swiftness_mundane dummy
-scoreboard objectives add aia.data.item.lingering_potion_swiftness_thick dummy
-scoreboard objectives add aia.data.item.lingering_potion_turtle_master_akward dummy
-scoreboard objectives add aia.data.item.lingering_potion_turtle_master_mundane dummy
-scoreboard objectives add aia.data.item.lingering_potion_turtle_master_thick dummy
-scoreboard objectives add aia.data.item.lingering_potion_water dummy
-scoreboard objectives add aia.data.item.lingering_potion_water_breathing_akward dummy
-scoreboard objectives add aia.data.item.lingering_potion_water_breathing_mundane dummy
-scoreboard objectives add aia.data.item.lingering_potion_weakness_akward dummy
-scoreboard objectives add aia.data.item.lingering_potion_weakness_mundane dummy
-scoreboard objectives add aia.data.item.lingering_potion_weaving_akward dummy
-scoreboard objectives add aia.data.item.lingering_potion_wind_charging_akward dummy
-scoreboard objectives add aia.data.item.potion_empty_akward dummy
-scoreboard objectives add aia.data.item.potion_empty_mundane dummy
-scoreboard objectives add aia.data.item.potion_empty_thick dummy
-scoreboard objectives add aia.data.item.potion_fire_resistance_akward dummy
-scoreboard objectives add aia.data.item.potion_fire_resistance_mundane dummy
-scoreboard objectives add aia.data.item.potion_infestation_akward dummy
-scoreboard objectives add aia.data.item.potion_instant_damage_akward dummy
-scoreboard objectives add aia.data.item.potion_instant_damage_thick dummy
-scoreboard objectives add aia.data.item.potion_instant_health_akward dummy
-scoreboard objectives add aia.data.item.potion_instant_health_thick dummy
-scoreboard objectives add aia.data.item.potion_invisibility_akward dummy
-scoreboard objectives add aia.data.item.potion_invisibility_mundane dummy
-scoreboard objectives add aia.data.item.potion_jump_boost_akward dummy
-scoreboard objectives add aia.data.item.potion_jump_boost_mundane dummy
-scoreboard objectives add aia.data.item.potion_jump_boost_thick dummy
-scoreboard objectives add aia.data.item.potion_night_vision_akward dummy
-scoreboard objectives add aia.data.item.potion_night_vision_mundane dummy
-scoreboard objectives add aia.data.item.potion_oozing_akward dummy
-scoreboard objectives add aia.data.item.potion_poison_akward dummy
-scoreboard objectives add aia.data.item.potion_poison_mundane dummy
-scoreboard objectives add aia.data.item.potion_poison_thick dummy
-scoreboard objectives add aia.data.item.potion_regeneration_akward dummy
-scoreboard objectives add aia.data.item.potion_regeneration_mundane dummy
-scoreboard objectives add aia.data.item.potion_regeneration_thick dummy
-scoreboard objectives add aia.data.item.potion_slow_falling_akward dummy
-scoreboard objectives add aia.data.item.potion_slow_falling_mundane dummy
-scoreboard objectives add aia.data.item.potion_slowness_akward dummy
-scoreboard objectives add aia.data.item.potion_slowness_mundane dummy
-scoreboard objectives add aia.data.item.potion_slowness_thick dummy
-scoreboard objectives add aia.data.item.potion_strength_akward dummy
-scoreboard objectives add aia.data.item.potion_strength_mundane dummy
-scoreboard objectives add aia.data.item.potion_strength_thick dummy
-scoreboard objectives add aia.data.item.potion_swiftness_akward dummy
-scoreboard objectives add aia.data.item.potion_swiftness_mundane dummy
-scoreboard objectives add aia.data.item.potion_swiftness_thick dummy
-scoreboard objectives add aia.data.item.potion_turtle_master_akward dummy
-scoreboard objectives add aia.data.item.potion_turtle_master_mundane dummy
-scoreboard objectives add aia.data.item.potion_turtle_master_thick dummy
-scoreboard objectives add aia.data.item.potion_water dummy
-scoreboard objectives add aia.data.item.potion_water_breathing_akward dummy
-scoreboard objectives add aia.data.item.potion_water_breathing_mundane dummy
-scoreboard objectives add aia.data.item.potion_weakness_akward dummy
-scoreboard objectives add aia.data.item.potion_weakness_mundane dummy
-scoreboard objectives add aia.data.item.potion_weaving_akward dummy
-scoreboard objectives add aia.data.item.potion_wind_charging_akward dummy
-scoreboard objectives add aia.data.item.splash_potion_empty_akward dummy
-scoreboard objectives add aia.data.item.splash_potion_empty_mundane dummy
-scoreboard objectives add aia.data.item.splash_potion_empty_thick dummy
-scoreboard objectives add aia.data.item.splash_potion_fire_resistance_akward dummy
-scoreboard objectives add aia.data.item.splash_potion_fire_resistance_mundane dummy
-scoreboard objectives add aia.data.item.splash_potion_infestation_akward dummy
-scoreboard objectives add aia.data.item.splash_potion_instant_damage_akward dummy
-scoreboard objectives add aia.data.item.splash_potion_instant_damage_thick dummy
-scoreboard objectives add aia.data.item.splash_potion_instant_health_akward dummy
-scoreboard objectives add aia.data.item.splash_potion_instant_health_thick dummy
-scoreboard objectives add aia.data.item.splash_potion_invisibility_akward dummy
-scoreboard objectives add aia.data.item.splash_potion_invisibility_mundane dummy
-scoreboard objectives add aia.data.item.splash_potion_jump_boost_akward dummy
-scoreboard objectives add aia.data.item.splash_potion_jump_boost_mundane dummy
-scoreboard objectives add aia.data.item.splash_potion_jump_boost_thick dummy
-scoreboard objectives add aia.data.item.splash_potion_night_vision_akward dummy
-scoreboard objectives add aia.data.item.splash_potion_night_vision_mundane dummy
-scoreboard objectives add aia.data.item.splash_potion_oozing_akward dummy
-scoreboard objectives add aia.data.item.splash_potion_poison_akward dummy
-scoreboard objectives add aia.data.item.splash_potion_poison_mundane dummy
-scoreboard objectives add aia.data.item.splash_potion_poison_thick dummy
-scoreboard objectives add aia.data.item.splash_potion_regeneration_akward dummy
-scoreboard objectives add aia.data.item.splash_potion_regeneration_mundane dummy
-scoreboard objectives add aia.data.item.splash_potion_regeneration_thick dummy
-scoreboard objectives add aia.data.item.splash_potion_slow_falling_akward dummy
-scoreboard objectives add aia.data.item.splash_potion_slow_falling_mundane dummy
-scoreboard objectives add aia.data.item.splash_potion_slowness_akward dummy
-scoreboard objectives add aia.data.item.splash_potion_slowness_mundane dummy
-scoreboard objectives add aia.data.item.splash_potion_slowness_thick dummy
-scoreboard objectives add aia.data.item.splash_potion_strength_akward dummy
-scoreboard objectives add aia.data.item.splash_potion_strength_mundane dummy
-scoreboard objectives add aia.data.item.splash_potion_strength_thick dummy
-scoreboard objectives add aia.data.item.splash_potion_swiftness_akward dummy
-scoreboard objectives add aia.data.item.splash_potion_swiftness_mundane dummy
-scoreboard objectives add aia.data.item.splash_potion_swiftness_thick dummy
-scoreboard objectives add aia.data.item.splash_potion_turtle_master_akward dummy
-scoreboard objectives add aia.data.item.splash_potion_turtle_master_mundane dummy
-scoreboard objectives add aia.data.item.splash_potion_turtle_master_thick dummy
-scoreboard objectives add aia.data.item.splash_potion_water dummy
-scoreboard objectives add aia.data.item.splash_potion_water_breathing_akward dummy
-scoreboard objectives add aia.data.item.splash_potion_water_breathing_mundane dummy
-scoreboard objectives add aia.data.item.splash_potion_weakness_akward dummy
-scoreboard objectives add aia.data.item.splash_potion_weakness_mundane dummy
-scoreboard objectives add aia.data.item.splash_potion_weaving_akward dummy
-scoreboard objectives add aia.data.item.splash_potion_wind_charging_akward dummy
-scoreboard objectives add aia.data.item.tipped_arrow_empty_akward dummy
-scoreboard objectives add aia.data.item.tipped_arrow_empty_mundane dummy
-scoreboard objectives add aia.data.item.tipped_arrow_empty_thick dummy
-scoreboard objectives add aia.data.item.tipped_arrow_fire_resistance_akward dummy
-scoreboard objectives add aia.data.item.tipped_arrow_fire_resistance_mundane dummy
-scoreboard objectives add aia.data.item.tipped_arrow_infestation_akward dummy
-scoreboard objectives add aia.data.item.tipped_arrow_instant_damage_akward dummy
-scoreboard objectives add aia.data.item.tipped_arrow_instant_damage_thick dummy
-scoreboard objectives add aia.data.item.tipped_arrow_instant_health_akward dummy
-scoreboard objectives add aia.data.item.tipped_arrow_instant_health_thick dummy
-scoreboard objectives add aia.data.item.tipped_arrow_invisibility_akward dummy
-scoreboard objectives add aia.data.item.tipped_arrow_invisibility_mundane dummy
-scoreboard objectives add aia.data.item.tipped_arrow_jump_boost_akward dummy
-scoreboard objectives add aia.data.item.tipped_arrow_jump_boost_mundane dummy
-scoreboard objectives add aia.data.item.tipped_arrow_jump_boost_thick dummy
-scoreboard objectives add aia.data.item.tipped_arrow_night_vision_akward dummy
-scoreboard objectives add aia.data.item.tipped_arrow_night_vision_mundane dummy
-scoreboard objectives add aia.data.item.tipped_arrow_oozing_akward dummy
-scoreboard objectives add aia.data.item.tipped_arrow_poison_akward dummy
-scoreboard objectives add aia.data.item.tipped_arrow_poison_mundane dummy
-scoreboard objectives add aia.data.item.tipped_arrow_poison_thick dummy
-scoreboard objectives add aia.data.item.tipped_arrow_regeneration_akward dummy
-scoreboard objectives add aia.data.item.tipped_arrow_regeneration_mundane dummy
-scoreboard objectives add aia.data.item.tipped_arrow_regeneration_thick dummy
-scoreboard objectives add aia.data.item.tipped_arrow_slow_falling_akward dummy
-scoreboard objectives add aia.data.item.tipped_arrow_slow_falling_mundane dummy
-scoreboard objectives add aia.data.item.tipped_arrow_slowness_akward dummy
-scoreboard objectives add aia.data.item.tipped_arrow_slowness_mundane dummy
-scoreboard objectives add aia.data.item.tipped_arrow_slowness_thick dummy
-scoreboard objectives add aia.data.item.tipped_arrow_strength_akward dummy
-scoreboard objectives add aia.data.item.tipped_arrow_strength_mundane dummy
-scoreboard objectives add aia.data.item.tipped_arrow_strength_thick dummy
-scoreboard objectives add aia.data.item.tipped_arrow_swiftness_akward dummy
-scoreboard objectives add aia.data.item.tipped_arrow_swiftness_mundane dummy
-scoreboard objectives add aia.data.item.tipped_arrow_swiftness_thick dummy
-scoreboard objectives add aia.data.item.tipped_arrow_turtle_master_akward dummy
-scoreboard objectives add aia.data.item.tipped_arrow_turtle_master_mundane dummy
-scoreboard objectives add aia.data.item.tipped_arrow_turtle_master_thick dummy
-scoreboard objectives add aia.data.item.tipped_arrow_water dummy
-scoreboard objectives add aia.data.item.tipped_arrow_water_breathing_akward dummy
-scoreboard objectives add aia.data.item.tipped_arrow_water_breathing_mundane dummy
-scoreboard objectives add aia.data.item.tipped_arrow_weakness_akward dummy
-scoreboard objectives add aia.data.item.tipped_arrow_weakness_mundane dummy
-scoreboard objectives add aia.data.item.tipped_arrow_weaving_akward dummy
-scoreboard objectives add aia.data.item.tipped_arrow_wind_charging_akward dummy
-
 scoreboard objectives add aia.data.item.aqua_affinity dummy
 scoreboard objectives add aia.data.item.bane_of_arthropods_1 dummy
 scoreboard objectives add aia.data.item.bane_of_arthropods_2 dummy
@@ -1847,12 +1693,6 @@ scoreboard objectives add aia.data.item.wind_burst_1 dummy
 scoreboard objectives add aia.data.item.wind_burst_2 dummy
 scoreboard objectives add aia.data.item.wind_burst_3 dummy
 
-scoreboard objectives add aia.data.item.ominous_bottle_1 dummy
-scoreboard objectives add aia.data.item.ominous_bottle_2 dummy
-scoreboard objectives add aia.data.item.ominous_bottle_3 dummy
-scoreboard objectives add aia.data.item.ominous_bottle_4 dummy
-scoreboard objectives add aia.data.item.ominous_bottle_5 dummy
-
 scoreboard objectives add aia.data.item.suspicious_stew_blindness dummy
 scoreboard objectives add aia.data.item.suspicious_stew_fire_resistance dummy
 scoreboard objectives add aia.data.item.suspicious_stew_jump_boost dummy
@@ -1866,59 +1706,298 @@ scoreboard objectives add aia.data.item.suspicious_stew_wither dummy
 
 scoreboard objectives add aia.data.item.admire_goat_horn dummy
 scoreboard objectives add aia.data.item.call_goat_horn dummy
-scoreboard objectives add aia.data.item.feel_goat_horn dummy
 scoreboard objectives add aia.data.item.dream_goat_horn dummy
+scoreboard objectives add aia.data.item.feel_goat_horn dummy
 scoreboard objectives add aia.data.item.ponder_goat_horn dummy
 scoreboard objectives add aia.data.item.seek_goat_horn dummy
 scoreboard objectives add aia.data.item.sing_goat_horn dummy
 scoreboard objectives add aia.data.item.yearn_goat_horn dummy
 
+scoreboard objectives add aia.data.item.lingering_potion_empty_akward dummy
+scoreboard objectives add aia.data.item.lingering_potion_empty_mundane dummy
+scoreboard objectives add aia.data.item.lingering_potion_empty_thick dummy
+scoreboard objectives add aia.data.item.lingering_potion_fire_resistance_akward dummy
+scoreboard objectives add aia.data.item.lingering_potion_fire_resistance_mundane dummy
+scoreboard objectives add aia.data.item.lingering_potion_freezing_akward dummy
+scoreboard objectives add aia.data.item.lingering_potion_freezing_mundane dummy
+scoreboard objectives add aia.data.item.lingering_potion_infestation_akward dummy
+scoreboard objectives add aia.data.item.lingering_potion_instant_damage_akward dummy
+scoreboard objectives add aia.data.item.lingering_potion_instant_damage_thick dummy
+scoreboard objectives add aia.data.item.lingering_potion_instant_health_akward dummy
+scoreboard objectives add aia.data.item.lingering_potion_instant_health_thick dummy
+scoreboard objectives add aia.data.item.lingering_potion_invisibility_akward dummy
+scoreboard objectives add aia.data.item.lingering_potion_invisibility_mundane dummy
+scoreboard objectives add aia.data.item.lingering_potion_jump_boost_akward dummy
+scoreboard objectives add aia.data.item.lingering_potion_jump_boost_mundane dummy
+scoreboard objectives add aia.data.item.lingering_potion_jump_boost_thick dummy
+scoreboard objectives add aia.data.item.lingering_potion_night_vision_akward dummy
+scoreboard objectives add aia.data.item.lingering_potion_night_vision_mundane dummy
+scoreboard objectives add aia.data.item.lingering_potion_oozing_akward dummy
+scoreboard objectives add aia.data.item.lingering_potion_poison_akward dummy
+scoreboard objectives add aia.data.item.lingering_potion_poison_mundane dummy
+scoreboard objectives add aia.data.item.lingering_potion_poison_thick dummy
+scoreboard objectives add aia.data.item.lingering_potion_regeneration_akward dummy
+scoreboard objectives add aia.data.item.lingering_potion_regeneration_mundane dummy
+scoreboard objectives add aia.data.item.lingering_potion_regeneration_thick dummy
+scoreboard objectives add aia.data.item.lingering_potion_slow_falling_akward dummy
+scoreboard objectives add aia.data.item.lingering_potion_slow_falling_mundane dummy
+scoreboard objectives add aia.data.item.lingering_potion_slowness_akward dummy
+scoreboard objectives add aia.data.item.lingering_potion_slowness_mundane dummy
+scoreboard objectives add aia.data.item.lingering_potion_slowness_thick dummy
+scoreboard objectives add aia.data.item.lingering_potion_strength_akward dummy
+scoreboard objectives add aia.data.item.lingering_potion_strength_mundane dummy
+scoreboard objectives add aia.data.item.lingering_potion_strength_thick dummy
+scoreboard objectives add aia.data.item.lingering_potion_swiftness_akward dummy
+scoreboard objectives add aia.data.item.lingering_potion_swiftness_mundane dummy
+scoreboard objectives add aia.data.item.lingering_potion_swiftness_thick dummy
+scoreboard objectives add aia.data.item.lingering_potion_turtle_master_akward dummy
+scoreboard objectives add aia.data.item.lingering_potion_turtle_master_mundane dummy
+scoreboard objectives add aia.data.item.lingering_potion_turtle_master_thick dummy
+scoreboard objectives add aia.data.item.lingering_potion_water dummy
+scoreboard objectives add aia.data.item.lingering_potion_water_breathing_akward dummy
+scoreboard objectives add aia.data.item.lingering_potion_water_breathing_mundane dummy
+scoreboard objectives add aia.data.item.lingering_potion_weakness_akward dummy
+scoreboard objectives add aia.data.item.lingering_potion_weakness_mundane dummy
+scoreboard objectives add aia.data.item.lingering_potion_weaving_akward dummy
+scoreboard objectives add aia.data.item.lingering_potion_wind_charging_akward dummy
+scoreboard objectives add aia.data.item.potion_empty_akward dummy
+scoreboard objectives add aia.data.item.potion_empty_mundane dummy
+scoreboard objectives add aia.data.item.potion_empty_thick dummy
+scoreboard objectives add aia.data.item.potion_fire_resistance_akward dummy
+scoreboard objectives add aia.data.item.potion_fire_resistance_mundane dummy
+scoreboard objectives add aia.data.item.potion_freezing_akward dummy
+scoreboard objectives add aia.data.item.potion_freezing_mundane dummy
+scoreboard objectives add aia.data.item.potion_infestation_akward dummy
+scoreboard objectives add aia.data.item.potion_instant_damage_akward dummy
+scoreboard objectives add aia.data.item.potion_instant_damage_thick dummy
+scoreboard objectives add aia.data.item.potion_instant_health_akward dummy
+scoreboard objectives add aia.data.item.potion_instant_health_thick dummy
+scoreboard objectives add aia.data.item.potion_invisibility_akward dummy
+scoreboard objectives add aia.data.item.potion_invisibility_mundane dummy
+scoreboard objectives add aia.data.item.potion_jump_boost_akward dummy
+scoreboard objectives add aia.data.item.potion_jump_boost_mundane dummy
+scoreboard objectives add aia.data.item.potion_jump_boost_thick dummy
+scoreboard objectives add aia.data.item.potion_night_vision_akward dummy
+scoreboard objectives add aia.data.item.potion_night_vision_mundane dummy
+scoreboard objectives add aia.data.item.potion_oozing_akward dummy
+scoreboard objectives add aia.data.item.potion_poison_akward dummy
+scoreboard objectives add aia.data.item.potion_poison_mundane dummy
+scoreboard objectives add aia.data.item.potion_poison_thick dummy
+scoreboard objectives add aia.data.item.potion_regeneration_akward dummy
+scoreboard objectives add aia.data.item.potion_regeneration_mundane dummy
+scoreboard objectives add aia.data.item.potion_regeneration_thick dummy
+scoreboard objectives add aia.data.item.potion_slow_falling_akward dummy
+scoreboard objectives add aia.data.item.potion_slow_falling_mundane dummy
+scoreboard objectives add aia.data.item.potion_slowness_akward dummy
+scoreboard objectives add aia.data.item.potion_slowness_mundane dummy
+scoreboard objectives add aia.data.item.potion_slowness_thick dummy
+scoreboard objectives add aia.data.item.potion_strength_akward dummy
+scoreboard objectives add aia.data.item.potion_strength_mundane dummy
+scoreboard objectives add aia.data.item.potion_strength_thick dummy
+scoreboard objectives add aia.data.item.potion_swiftness_akward dummy
+scoreboard objectives add aia.data.item.potion_swiftness_mundane dummy
+scoreboard objectives add aia.data.item.potion_swiftness_thick dummy
+scoreboard objectives add aia.data.item.potion_turtle_master_akward dummy
+scoreboard objectives add aia.data.item.potion_turtle_master_mundane dummy
+scoreboard objectives add aia.data.item.potion_turtle_master_thick dummy
+scoreboard objectives add aia.data.item.potion_water dummy
+scoreboard objectives add aia.data.item.potion_water_breathing_akward dummy
+scoreboard objectives add aia.data.item.potion_water_breathing_mundane dummy
+scoreboard objectives add aia.data.item.potion_weakness_akward dummy
+scoreboard objectives add aia.data.item.potion_weakness_mundane dummy
+scoreboard objectives add aia.data.item.potion_weaving_akward dummy
+scoreboard objectives add aia.data.item.potion_wind_charging_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_empty_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_empty_mundane dummy
+scoreboard objectives add aia.data.item.splash_potion_empty_thick dummy
+scoreboard objectives add aia.data.item.splash_potion_fire_resistance_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_fire_resistance_mundane dummy
+scoreboard objectives add aia.data.item.splash_potion_freezing_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_freezing_mundane dummy
+scoreboard objectives add aia.data.item.splash_potion_infestation_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_instant_damage_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_instant_damage_thick dummy
+scoreboard objectives add aia.data.item.splash_potion_instant_health_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_instant_health_thick dummy
+scoreboard objectives add aia.data.item.splash_potion_invisibility_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_invisibility_mundane dummy
+scoreboard objectives add aia.data.item.splash_potion_jump_boost_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_jump_boost_mundane dummy
+scoreboard objectives add aia.data.item.splash_potion_jump_boost_thick dummy
+scoreboard objectives add aia.data.item.splash_potion_night_vision_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_night_vision_mundane dummy
+scoreboard objectives add aia.data.item.splash_potion_oozing_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_poison_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_poison_mundane dummy
+scoreboard objectives add aia.data.item.splash_potion_poison_thick dummy
+scoreboard objectives add aia.data.item.splash_potion_regeneration_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_regeneration_mundane dummy
+scoreboard objectives add aia.data.item.splash_potion_regeneration_thick dummy
+scoreboard objectives add aia.data.item.splash_potion_slow_falling_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_slow_falling_mundane dummy
+scoreboard objectives add aia.data.item.splash_potion_slowness_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_slowness_mundane dummy
+scoreboard objectives add aia.data.item.splash_potion_slowness_thick dummy
+scoreboard objectives add aia.data.item.splash_potion_strength_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_strength_mundane dummy
+scoreboard objectives add aia.data.item.splash_potion_strength_thick dummy
+scoreboard objectives add aia.data.item.splash_potion_swiftness_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_swiftness_mundane dummy
+scoreboard objectives add aia.data.item.splash_potion_swiftness_thick dummy
+scoreboard objectives add aia.data.item.splash_potion_turtle_master_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_turtle_master_mundane dummy
+scoreboard objectives add aia.data.item.splash_potion_turtle_master_thick dummy
+scoreboard objectives add aia.data.item.splash_potion_water dummy
+scoreboard objectives add aia.data.item.splash_potion_water_breathing_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_water_breathing_mundane dummy
+scoreboard objectives add aia.data.item.splash_potion_weakness_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_weakness_mundane dummy
+scoreboard objectives add aia.data.item.splash_potion_weaving_akward dummy
+scoreboard objectives add aia.data.item.splash_potion_wind_charging_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_empty_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_empty_mundane dummy
+scoreboard objectives add aia.data.item.tipped_arrow_empty_thick dummy
+scoreboard objectives add aia.data.item.tipped_arrow_fire_resistance_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_fire_resistance_mundane dummy
+scoreboard objectives add aia.data.item.tipped_arrow_freezing_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_freezing_mundane dummy
+scoreboard objectives add aia.data.item.tipped_arrow_infestation_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_instant_damage_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_instant_damage_thick dummy
+scoreboard objectives add aia.data.item.tipped_arrow_instant_health_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_instant_health_thick dummy
+scoreboard objectives add aia.data.item.tipped_arrow_invisibility_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_invisibility_mundane dummy
+scoreboard objectives add aia.data.item.tipped_arrow_jump_boost_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_jump_boost_mundane dummy
+scoreboard objectives add aia.data.item.tipped_arrow_jump_boost_thick dummy
+scoreboard objectives add aia.data.item.tipped_arrow_night_vision_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_night_vision_mundane dummy
+scoreboard objectives add aia.data.item.tipped_arrow_oozing_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_poison_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_poison_mundane dummy
+scoreboard objectives add aia.data.item.tipped_arrow_poison_thick dummy
+scoreboard objectives add aia.data.item.tipped_arrow_regeneration_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_regeneration_mundane dummy
+scoreboard objectives add aia.data.item.tipped_arrow_regeneration_thick dummy
+scoreboard objectives add aia.data.item.tipped_arrow_slow_falling_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_slow_falling_mundane dummy
+scoreboard objectives add aia.data.item.tipped_arrow_slowness_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_slowness_mundane dummy
+scoreboard objectives add aia.data.item.tipped_arrow_slowness_thick dummy
+scoreboard objectives add aia.data.item.tipped_arrow_strength_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_strength_mundane dummy
+scoreboard objectives add aia.data.item.tipped_arrow_strength_thick dummy
+scoreboard objectives add aia.data.item.tipped_arrow_swiftness_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_swiftness_mundane dummy
+scoreboard objectives add aia.data.item.tipped_arrow_swiftness_thick dummy
+scoreboard objectives add aia.data.item.tipped_arrow_turtle_master_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_turtle_master_mundane dummy
+scoreboard objectives add aia.data.item.tipped_arrow_turtle_master_thick dummy
+scoreboard objectives add aia.data.item.tipped_arrow_water dummy
+scoreboard objectives add aia.data.item.tipped_arrow_water_breathing_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_water_breathing_mundane dummy
+scoreboard objectives add aia.data.item.tipped_arrow_weakness_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_weakness_mundane dummy
+scoreboard objectives add aia.data.item.tipped_arrow_weaving_akward dummy
+scoreboard objectives add aia.data.item.tipped_arrow_wind_charging_akward dummy
+
+scoreboard objectives add aia.data.item.ominous_bottle_1 dummy
+scoreboard objectives add aia.data.item.ominous_bottle_2 dummy
+scoreboard objectives add aia.data.item.ominous_bottle_3 dummy
+scoreboard objectives add aia.data.item.ominous_bottle_4 dummy
+scoreboard objectives add aia.data.item.ominous_bottle_5 dummy
+
 scoreboard objectives add aia.data.collection.building.count dummy
-scoreboard objectives add aia.data.collection.caves.count dummy
-scoreboard objectives add aia.data.collection.miscellaneous.count dummy
 scoreboard objectives add aia.data.collection.colored_blocks.count dummy
 scoreboard objectives add aia.data.collection.colored_blocks_1.count dummy
 scoreboard objectives add aia.data.collection.colored_blocks_2.count dummy
 scoreboard objectives add aia.data.collection.decoration.count dummy
+scoreboard objectives add aia.data.collection.dimension.count dummy
 scoreboard objectives add aia.data.collection.enchantments.count dummy
 scoreboard objectives add aia.data.collection.foods.count dummy
-scoreboard objectives add aia.data.collection.nether.count dummy
+scoreboard objectives add aia.data.collection.miscellaneous.count dummy
 scoreboard objectives add aia.data.collection.ocean.count dummy
 scoreboard objectives add aia.data.collection.potion.count dummy
 scoreboard objectives add aia.data.collection.redstone.count dummy
 scoreboard objectives add aia.data.collection.tools.count dummy
+scoreboard objectives add aia.data.collection.underground.count dummy
 scoreboard objectives add aia.data.collection.woods.count dummy
 
 scoreboard objectives add aia.data.collection.building.finished dummy
-scoreboard objectives add aia.data.collection.caves.finished dummy
-scoreboard objectives add aia.data.collection.miscellaneous.finished dummy
 scoreboard objectives add aia.data.collection.colored_blocks_1.finished dummy
+scoreboard objectives add aia.data.collection.colored_blocks_2.finished dummy
 scoreboard objectives add aia.data.collection.decoration.finished dummy
+scoreboard objectives add aia.data.collection.dimension.finished dummy
 scoreboard objectives add aia.data.collection.enchantments.finished dummy
 scoreboard objectives add aia.data.collection.foods.finished dummy
-scoreboard objectives add aia.data.collection.nether.finished dummy
+scoreboard objectives add aia.data.collection.miscellaneous.finished dummy
 scoreboard objectives add aia.data.collection.ocean.finished dummy
 scoreboard objectives add aia.data.collection.potion.finished dummy
 scoreboard objectives add aia.data.collection.redstone.finished dummy
 scoreboard objectives add aia.data.collection.tools.finished dummy
+scoreboard objectives add aia.data.collection.underground.finished dummy
 scoreboard objectives add aia.data.collection.woods.finished dummy
 
-# Texte
-scoreboard players set #max aia.data.collection.building.count 149
-scoreboard players set #max aia.data.collection.caves.count 189
+# Texte - Nombre d'items en jeu et nombre d'items par collection
+scoreboard players set #max_item_count aia.data.temp 1895
+scoreboard players set #max aia.data.collection.building.count 180
 scoreboard players set #max aia.data.collection.colored_blocks.count 327
 scoreboard players set #max aia.data.collection.colored_blocks_1.count 199
 scoreboard players set #max aia.data.collection.colored_blocks_2.count 128
-scoreboard players set #max aia.data.collection.decoration.count 76
-scoreboard players set #max aia.data.collection.enchantments.count 125
+scoreboard players set #max aia.data.collection.decoration.count 70
+scoreboard players set #max aia.data.collection.dimension.count 98
+scoreboard players set #max aia.data.collection.enchantments.count 128
 scoreboard players set #max aia.data.collection.foods.count 80
-scoreboard players set #max aia.data.collection.miscellaneous.count 148
-scoreboard players set #max aia.data.collection.nether.count 98
+scoreboard players set #max aia.data.collection.miscellaneous.count 151
 scoreboard players set #max aia.data.collection.ocean.count 53
-scoreboard players set #max aia.data.collection.potion.count 188
+scoreboard players set #max aia.data.collection.potion.count 196
 scoreboard players set #max aia.data.collection.redstone.count 58
-scoreboard players set #max aia.data.collection.tools.count 87
+scoreboard players set #max aia.data.collection.tools.count 100
+scoreboard players set #max aia.data.collection.underground.count 188
 scoreboard players set #max aia.data.collection.woods.count 266
+
+# Texte - Couleur d'item dans le chat
+scoreboard players set #admire_goat_horn aia.item.color 1
+scoreboard players set #call_goat_horn aia.item.color 1
+scoreboard players set #conduit aia.item.color 2
+scoreboard players set #creeper_head aia.item.color 1
+scoreboard players set #deepslate_coal_ore aia.item.color 1
+scoreboard players set #deepslate_emerald_ore aia.item.color 2
+scoreboard players set #diamond_nautilus_armor aia.item.color 2
+scoreboard players set #diamond_ore aia.item.color 1
+scoreboard players set #dragon_egg aia.item.color 1
+scoreboard players set #dream_goat_horn aia.item.color 1
+scoreboard players set #dune_armor_trim_smithing_template aia.item.color 1
+scoreboard players set #elytra aia.item.color 1
+scoreboard players set #frost_walker_1 aia.item.color 1
+scoreboard players set #frost_walker_2 aia.item.color 1
+scoreboard players set #globe_banner_pattern aia.item.color 1
+scoreboard players set #heavy_core aia.item.color 1
+scoreboard players set #large_fern aia.item.color 1
+scoreboard players set #music_disc_bounce aia.item.color 2
+scoreboard players set #music_disc_flurry aia.item.color 1
+scoreboard players set #music_disc_lava_chicken aia.item.color 2
+scoreboard players set #mycelium aia.item.color 1
+scoreboard players set #nether_star aia.item.color 1
+scoreboard players set #netherite_block aia.item.color 1
+scoreboard players set #ochre_froglight aia.item.color 1
+scoreboard players set #pearlescent_froglight aia.item.color 1
+scoreboard players set #piglin_head aia.item.color 1
+scoreboard players set #rib_armor_trim_smithing_template aia.item.color 1
+scoreboard players set #silence_armor_trim_smithing_template aia.item.color 2
+scoreboard players set #spire_armor_trim_smithing_template aia.item.color 1
+scoreboard players set #tall_grass aia.item.color 1
+scoreboard players set #tide_armor_trim_smithing_template aia.item.color 1
+scoreboard players set #trident aia.item.color 1
+scoreboard players set #verdant_froglight aia.item.color 2
+scoreboard players set #vex_armor_trim_smithing_template aia.item.color 2
+scoreboard players set #wild_armor_trim_smithing_template aia.item.color 1
+scoreboard players set #wind_burst_1 aia.item.color 1
+scoreboard players set #wind_burst_2 aia.item.color 2
+scoreboard players set #wind_burst_3 aia.item.color 2
+scoreboard players set #yearn_goat_horn aia.item.color 1
+scoreboard players set #zombie_head aia.item.color 1
 
 scoreboard players set #multi_tab aia.data.collection.colored_blocks_1.count 1
 scoreboard players set #multi_tab aia.data.collection.colored_blocks_2.count 1

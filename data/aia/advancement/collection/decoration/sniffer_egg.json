@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "sniffer_egg"
+			"id": "minecraft:sniffer_egg"
 		},
 		"title": {
 			"text": "Sniffer Egg",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"sniffer_egg"
-						]
+							"minecraft:sniffer_egg"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

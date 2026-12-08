@@ -1,8 +1,0 @@
-{
-	"criteria": {
-		"gamemode": {
-			"trigger": "minecraft:location"
-		}
-	},
-	"parent": "aia:collection/caves/sulfur_spike"
-}

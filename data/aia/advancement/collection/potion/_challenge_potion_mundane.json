@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "redstone"
+			"id": "minecraft:redstone"
 		},
 		"title": {
 			"text": "Long Potions",
@@ -33,6 +33,54 @@
 				}
 			}
 		},
+		"lingering_potion_fire_resistance_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/lingering_potion_fire_resistance_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lingering_potion_freezing_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/lingering_potion_freezing_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lingering_potion_invisibility_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/lingering_potion_invisibility_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"lingering_potion_jump_boost_mundane": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -43,6 +91,22 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/potion/lingering_potion_jump_boost_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lingering_potion_night_vision_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/lingering_potion_night_vision_mundane": true
 							}
 						}
 					}
@@ -75,6 +139,22 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/potion/lingering_potion_regeneration_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lingering_potion_slow_falling_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/lingering_potion_slow_falling_mundane": true
 							}
 						}
 					}
@@ -145,70 +225,6 @@
 				}
 			}
 		},
-		"lingering_potion_fire_resistance_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/lingering_potion_fire_resistance_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"lingering_potion_invisibility_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/lingering_potion_invisibility_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"lingering_potion_night_vision_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/lingering_potion_night_vision_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"lingering_potion_slow_falling_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/lingering_potion_slow_falling_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"lingering_potion_water_breathing_mundane": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -241,230 +257,6 @@
 				}
 			}
 		},
-		"splash_potion_empty_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_empty_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_jump_boost_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_jump_boost_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_poison_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_poison_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_regeneration_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_regeneration_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_slowness_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_slowness_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_strength_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_strength_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_swiftness_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_swiftness_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_turtle_master_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_turtle_master_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_fire_resistance_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_fire_resistance_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_invisibility_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_invisibility_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_night_vision_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_night_vision_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_slow_falling_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_slow_falling_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_water_breathing_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_water_breathing_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"splash_potion_weakness_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/splash_potion_weakness_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"potion_empty_mundane": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -481,6 +273,54 @@
 				}
 			}
 		},
+		"potion_fire_resistance_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/potion_fire_resistance_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"potion_freezing_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/potion_freezing_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"potion_invisibility_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/potion_invisibility_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"potion_jump_boost_mundane": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -491,6 +331,22 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/potion/potion_jump_boost_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"potion_night_vision_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/potion_night_vision_mundane": true
 							}
 						}
 					}
@@ -523,6 +379,22 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/potion/potion_regeneration_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"potion_slow_falling_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/potion_slow_falling_mundane": true
 							}
 						}
 					}
@@ -593,70 +465,6 @@
 				}
 			}
 		},
-		"potion_fire_resistance_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/potion_fire_resistance_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"potion_invisibility_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/potion_invisibility_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"potion_night_vision_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/potion_night_vision_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"potion_slow_falling_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/potion_slow_falling_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"potion_water_breathing_mundane": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -683,6 +491,246 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/potion/potion_weakness_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_empty_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_empty_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_fire_resistance_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_fire_resistance_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_freezing_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_freezing_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_invisibility_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_invisibility_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_jump_boost_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_jump_boost_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_night_vision_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_night_vision_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_poison_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_poison_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_regeneration_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_regeneration_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_slow_falling_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_slow_falling_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_slowness_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_slowness_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_strength_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_strength_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_swiftness_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_swiftness_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_turtle_master_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_turtle_master_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_water_breathing_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_water_breathing_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"splash_potion_weakness_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/splash_potion_weakness_mundane": true
 							}
 						}
 					}

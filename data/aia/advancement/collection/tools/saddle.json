@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "saddle"
+			"id": "minecraft:saddle"
 		},
 		"title": {
 			"text": "Saddle",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"saddle"
-						]
+							"minecraft:saddle"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "bamboo_slab"
+			"id": "minecraft:bamboo_slab"
 		},
 		"title": {
 			"text": "Bamboo Slab",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"bamboo_slab"
+							"minecraft:bamboo_slab"
 						],
 						"count": {
 							"min": 1

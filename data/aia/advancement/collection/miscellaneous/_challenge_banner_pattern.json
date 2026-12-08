@@ -1,10 +1,10 @@
 {
 	"display": {
 		"icon": {
-			"id": "bordure_indented_banner_pattern"
+			"id": "minecraft:bordure_indented_banner_pattern"
 		},
 		"title": {
-			"text": "Banner Patterns",
+			"text": "Banner Pattern",
 			"color": "#3FE7FF"
 		},
 		"description": {

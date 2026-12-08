@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "diamond_axe"
+			"id": "minecraft:diamond_axe"
 		},
 		"title": {
 			"text": "Diamond Axe",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"diamond_axe"
-						]
+							"minecraft:diamond_axe"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

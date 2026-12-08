@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "spider_eye"
+			"id": "minecraft:spider_eye"
 		},
 		"title": {
 			"text": "Spider Eye",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"spider_eye"
+							"minecraft:spider_eye"
 						],
 						"count": {
 							"min": 1

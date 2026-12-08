@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "black_dye"
+			"id": "minecraft:black_dye"
 		},
 		"title": {
 			"text": "Black Dye",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"black_dye"
+							"minecraft:black_dye"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "sugar"
+			"id": "minecraft:sugar"
 		},
 		"title": {
 			"text": "Sugar",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"sugar"
+							"minecraft:sugar"
 						],
 						"count": {
 							"min": 1

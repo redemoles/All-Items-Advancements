@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "jungle_wood"
+			"id": "minecraft:jungle_wood"
 		},
 		"title": {
 			"text": "Jungle Wood",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"jungle_wood"
+							"minecraft:jungle_wood"
 						],
 						"count": {
 							"min": 1

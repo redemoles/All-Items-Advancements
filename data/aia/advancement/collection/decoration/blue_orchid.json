@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "blue_orchid"
+			"id": "minecraft:blue_orchid"
 		},
 		"title": {
 			"text": "Blue Orchid",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"blue_orchid"
+							"minecraft:blue_orchid"
 						],
 						"count": {
 							"min": 1

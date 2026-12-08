@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cobweb"
+			"id": "minecraft:cobweb"
 		},
 		"title": {
 			"text": "Cobweb",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cobweb"
+							"minecraft:cobweb"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "fishing_rod"
+			"id": "minecraft:fishing_rod"
 		},
 		"title": {
 			"text": "Enchantments for Fishing Rod",
@@ -9,14 +9,13 @@
 		},
 		"description": {
 			"text": "",
-			"color": "#ffffff"
+			"color": "#FFFFFF"
 		},
 		"frame": "challenge",
 		"show_toast": false,
 		"announce_to_chat": false,
 		"hidden": false
 	},
-	"parent": "aia:collection/_root_12_enchantments",
 	"criteria": {
 		"luck_of_the_sea_1": {
 			"trigger": "minecraft:location",
@@ -114,5 +113,6 @@
 				}
 			}
 		}
-	}
+	},
+	"parent": "aia:collection/_root_12_enchantments"
 }

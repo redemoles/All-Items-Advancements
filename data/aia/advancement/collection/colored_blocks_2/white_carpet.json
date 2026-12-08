@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "white_carpet"
+			"id": "minecraft:white_carpet"
 		},
 		"title": {
 			"text": "White Carpet",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"white_carpet"
+							"minecraft:white_carpet"
 						],
 						"count": {
 							"min": 1

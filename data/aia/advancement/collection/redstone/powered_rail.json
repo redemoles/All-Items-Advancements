@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "powered_rail"
+			"id": "minecraft:powered_rail"
 		},
 		"title": {
 			"text": "Powered Rail",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"powered_rail"
+							"minecraft:powered_rail"
 						],
 						"count": {
 							"min": 1

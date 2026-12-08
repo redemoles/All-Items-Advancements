@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "diorite"
+			"id": "minecraft:diorite"
 		},
 		"title": {
 			"text": "Diorite",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"diorite"
+							"minecraft:diorite"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "magenta_wool"
+			"id": "minecraft:magenta_wool"
 		},
 		"title": {
 			"text": "Magenta Wool",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"magenta_wool"
+							"minecraft:magenta_wool"
 						],
 						"count": {
 							"min": 1

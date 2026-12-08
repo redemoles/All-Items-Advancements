@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "crimson_trapdoor"
+			"id": "minecraft:crimson_trapdoor"
 		},
 		"title": {
 			"text": "Crimson Trapdoor",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"crimson_trapdoor"
+							"minecraft:crimson_trapdoor"
 						],
 						"count": {
 							"min": 1

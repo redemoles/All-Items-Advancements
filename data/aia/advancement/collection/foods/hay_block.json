@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "hay_block"
+			"id": "minecraft:hay_block"
 		},
 		"title": {
 			"text": "Hay Block",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"hay_block"
+							"minecraft:hay_block"
 						],
 						"count": {
 							"min": 1

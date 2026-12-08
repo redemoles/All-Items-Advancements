@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "stone_brick_wall"
+			"id": "minecraft:stone_brick_wall"
 		},
 		"title": {
 			"text": "Stone Brick Wall",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"stone_brick_wall"
+							"minecraft:stone_brick_wall"
 						],
 						"count": {
 							"min": 1

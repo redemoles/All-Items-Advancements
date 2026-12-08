@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "crimson_hyphae"
+			"id": "minecraft:crimson_hyphae"
 		},
 		"title": {
 			"text": "Crimson Hyphae",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"crimson_hyphae"
+							"minecraft:crimson_hyphae"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "fern"
+			"id": "minecraft:fern"
 		},
 		"title": {
 			"text": "Fern",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"fern"
+							"minecraft:fern"
 						],
 						"count": {
 							"min": 1

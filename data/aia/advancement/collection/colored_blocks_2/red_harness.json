@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "red_harness"
+			"id": "minecraft:red_harness"
 		},
 		"title": {
 			"text": "Red Harness",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"red_harness"
+							"minecraft:red_harness"
 						],
 						"count": {
 							"min": 1

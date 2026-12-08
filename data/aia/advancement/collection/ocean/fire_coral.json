@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "fire_coral"
+			"id": "minecraft:fire_coral"
 		},
 		"title": {
 			"text": "Fire Coral",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"fire_coral"
+							"minecraft:fire_coral"
 						],
 						"count": {
 							"min": 1

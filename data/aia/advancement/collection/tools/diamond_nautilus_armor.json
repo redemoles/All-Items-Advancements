@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "diamond_nautilus_armor"
+			"id": "minecraft:diamond_nautilus_armor"
 		},
 		"title": {
 			"text": "Diamond Nautilus Armor",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"diamond_nautilus_armor"
-						]
+							"minecraft:diamond_nautilus_armor"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

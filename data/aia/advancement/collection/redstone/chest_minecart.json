@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "chest_minecart"
+			"id": "minecraft:chest_minecart"
 		},
 		"title": {
 			"text": "Chest Minecart",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"chest_minecart"
+							"minecraft:chest_minecart"
 						],
 						"count": {
 							"min": 1

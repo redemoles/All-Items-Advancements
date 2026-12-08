@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "birch_stairs"
+			"id": "minecraft:birch_stairs"
 		},
 		"title": {
 			"text": "Birch Stairs",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"birch_stairs"
+							"minecraft:birch_stairs"
 						],
 						"count": {
 							"min": 1

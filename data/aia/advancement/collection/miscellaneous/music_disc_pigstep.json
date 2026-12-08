@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "music_disc_pigstep"
+			"id": "minecraft:music_disc_pigstep"
 		},
 		"title": {
 			"text": "Music Disc Pigstep",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"music_disc_pigstep"
+							"minecraft:music_disc_pigstep"
 						],
 						"count": {
 							"min": 1

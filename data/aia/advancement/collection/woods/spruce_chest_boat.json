@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "spruce_chest_boat"
+			"id": "minecraft:spruce_chest_boat"
 		},
 		"title": {
 			"text": "Spruce Chest Boat",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"spruce_chest_boat"
+							"minecraft:spruce_chest_boat"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "lime_bundle"
+			"id": "minecraft:lime_bundle"
 		},
 		"title": {
 			"text": "Lime Bundle",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"lime_bundle"
+							"minecraft:lime_bundle"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "mud"
+			"id": "minecraft:mud"
 		},
 		"title": {
 			"text": "Mud",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"mud"
+							"minecraft:mud"
 						],
 						"count": {
 							"min": 1

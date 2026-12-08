@@ -28,4 +28,4 @@ scoreboard players enable @s aia.black
 # Ajout du trigger pour obtenir vision nocturne infini
 scoreboard players enable @s aia.night_vision
 
-function aia:player/join_game
+function aia:player/login

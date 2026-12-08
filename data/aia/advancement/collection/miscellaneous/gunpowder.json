@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "gunpowder"
+			"id": "minecraft:gunpowder"
 		},
 		"title": {
 			"text": "Gunpowder",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"gunpowder"
+							"minecraft:gunpowder"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cracked_deepslate_bricks"
+			"id": "minecraft:cracked_deepslate_bricks"
 		},
 		"title": {
 			"text": "Cracked Deepslate Bricks",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cracked_deepslate_bricks"
+							"minecraft:cracked_deepslate_bricks"
 						],
 						"count": {
 							"min": 1
@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:collection/building/deepslate",
+	"parent": "aia:collection/building/deepslate_tile_wall",
 	"rewards": {
 		"function": "aia:advancement/item/cracked_deepslate_bricks"
 	}

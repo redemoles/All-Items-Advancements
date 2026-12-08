@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "music_disc_tears"
+			"id": "minecraft:music_disc_tears"
 		},
 		"title": {
 			"text": "Music Disc Tears",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"music_disc_tears"
+							"minecraft:music_disc_tears"
 						],
 						"count": {
 							"min": 1

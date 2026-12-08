@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "stripped_jungle_log"
+			"id": "minecraft:stripped_jungle_log"
 		},
 		"title": {
 			"text": "Stripped Jungle Log",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"stripped_jungle_log"
+							"minecraft:stripped_jungle_log"
 						],
 						"count": {
 							"min": 1

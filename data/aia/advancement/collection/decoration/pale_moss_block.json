@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pale_moss_block"
+			"id": "minecraft:pale_moss_block"
 		},
 		"title": {
 			"text": "Pale Moss Block",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pale_moss_block"
+							"minecraft:pale_moss_block"
 						],
 						"count": {
 							"min": 1

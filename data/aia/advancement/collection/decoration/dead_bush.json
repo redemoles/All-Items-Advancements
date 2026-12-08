@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "dead_bush"
+			"id": "minecraft:dead_bush"
 		},
 		"title": {
 			"text": "Dead Bush",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"dead_bush"
+							"minecraft:dead_bush"
 						],
 						"count": {
 							"min": 1

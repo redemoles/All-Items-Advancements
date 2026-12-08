@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "snort_pottery_sherd"
+			"id": "minecraft:snort_pottery_sherd"
 		},
 		"title": {
 			"text": "Snort Pottery Sherd",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"snort_pottery_sherd"
+							"minecraft:snort_pottery_sherd"
 						],
 						"count": {
 							"min": 1

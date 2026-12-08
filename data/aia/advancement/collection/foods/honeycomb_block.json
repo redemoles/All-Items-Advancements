@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "honeycomb_block"
+			"id": "minecraft:honeycomb_block"
 		},
 		"title": {
 			"text": "Honeycomb Block",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"honeycomb_block"
+							"minecraft:honeycomb_block"
 						],
 						"count": {
 							"min": 1

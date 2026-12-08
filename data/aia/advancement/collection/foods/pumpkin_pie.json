@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pumpkin_pie"
+			"id": "minecraft:pumpkin_pie"
 		},
 		"title": {
 			"text": "Pumpkin Pie",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pumpkin_pie"
+							"minecraft:pumpkin_pie"
 						],
 						"count": {
 							"min": 1

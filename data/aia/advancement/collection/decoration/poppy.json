@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "poppy"
+			"id": "minecraft:poppy"
 		},
 		"title": {
 			"text": "Poppy",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"poppy"
+							"minecraft:poppy"
 						],
 						"count": {
 							"min": 1

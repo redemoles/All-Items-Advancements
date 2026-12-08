@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "stripped_acacia_wood"
+			"id": "minecraft:stripped_acacia_wood"
 		},
 		"title": {
 			"text": "Stripped Acacia Wood",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"stripped_acacia_wood"
+							"minecraft:stripped_acacia_wood"
 						],
 						"count": {
 							"min": 1

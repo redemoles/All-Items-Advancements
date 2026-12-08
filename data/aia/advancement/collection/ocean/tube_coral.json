@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "tube_coral"
+			"id": "minecraft:tube_coral"
 		},
 		"title": {
 			"text": "Tube Coral",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"tube_coral"
+							"minecraft:tube_coral"
 						],
 						"count": {
 							"min": 1

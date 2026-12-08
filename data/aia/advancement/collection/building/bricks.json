@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "bricks"
+			"id": "minecraft:bricks"
 		},
 		"title": {
 			"text": "Bricks",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"bricks"
+							"minecraft:bricks"
 						],
 						"count": {
 							"min": 1

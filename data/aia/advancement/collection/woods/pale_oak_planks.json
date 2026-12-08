@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pale_oak_planks"
+			"id": "minecraft:pale_oak_planks"
 		},
 		"title": {
 			"text": "Pale Oak Planks",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pale_oak_planks"
+							"minecraft:pale_oak_planks"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "music_disc_creator_music_box"
+			"id": "minecraft:music_disc_creator_music_box"
 		},
 		"title": {
 			"text": "Music Disc Creator Music Box",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"music_disc_creator_music_box"
+							"minecraft:music_disc_creator_music_box"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cut_red_sandstone"
+			"id": "minecraft:cut_red_sandstone"
 		},
 		"title": {
 			"text": "Cut Red Sandstone",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cut_red_sandstone"
+							"minecraft:cut_red_sandstone"
 						],
 						"count": {
 							"min": 1

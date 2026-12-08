@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cherry_fence"
+			"id": "minecraft:cherry_fence"
 		},
 		"title": {
 			"text": "Cherry Fence",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cherry_fence"
+							"minecraft:cherry_fence"
 						],
 						"count": {
 							"min": 1

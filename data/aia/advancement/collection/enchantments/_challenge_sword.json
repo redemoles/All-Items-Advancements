@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "diamond_sword"
+			"id": "minecraft:diamond_sword"
 		},
 		"title": {
 			"text": "Enchantments for Sword and Spear",
@@ -9,14 +9,13 @@
 		},
 		"description": {
 			"text": "",
-			"color": "#ffffff"
+			"color": "#FFFFFF"
 		},
 		"frame": "challenge",
 		"show_toast": false,
 		"announce_to_chat": false,
 		"hidden": false
 	},
-	"parent": "aia:collection/_root_12_enchantments",
 	"criteria": {
 		"bane_of_arthropods_1": {
 			"trigger": "minecraft:location",
@@ -92,6 +91,166 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/enchantments/bane_of_arthropods_5": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"fire_aspect_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/fire_aspect_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"fire_aspect_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/fire_aspect_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"knockback_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/knockback_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"knockback_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/knockback_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"looting_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/looting_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"looting_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/looting_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"looting_3": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/looting_3": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lunge_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/lunge_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lunge_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/lunge_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lunge_3": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/lunge_3": true
 							}
 						}
 					}
@@ -258,166 +417,6 @@
 				}
 			}
 		},
-		"knockback_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/knockback_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"knockback_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/knockback_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"fire_aspect_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/fire_aspect_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"fire_aspect_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/fire_aspect_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"looting_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/looting_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"looting_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/looting_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"looting_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/looting_3": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"lunge_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/lunge_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"lunge_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/lunge_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"lunge_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/lunge_3": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"sweeping_edge_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -466,5 +465,6 @@
 				}
 			}
 		}
-	}
+	},
+	"parent": "aia:collection/_root_12_enchantments"
 }

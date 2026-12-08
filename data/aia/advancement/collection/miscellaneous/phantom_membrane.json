@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "phantom_membrane"
+			"id": "minecraft:phantom_membrane"
 		},
 		"title": {
 			"text": "Phantom Membrane",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"phantom_membrane"
+							"minecraft:phantom_membrane"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "oak_leaves"
+			"id": "minecraft:oak_leaves"
 		},
 		"title": {
 			"text": "Oak Leaves",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"oak_leaves"
+							"minecraft:oak_leaves"
 						],
 						"count": {
 							"min": 1

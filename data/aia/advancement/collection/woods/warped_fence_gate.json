@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "warped_fence_gate"
+			"id": "minecraft:warped_fence_gate"
 		},
 		"title": {
 			"text": "Warped Fence Gate",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"warped_fence_gate"
+							"minecraft:warped_fence_gate"
 						],
 						"count": {
 							"min": 1

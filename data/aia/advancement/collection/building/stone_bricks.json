@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "stone_bricks"
+			"id": "minecraft:stone_bricks"
 		},
 		"title": {
 			"text": "Stone Bricks",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"stone_bricks"
+							"minecraft:stone_bricks"
 						],
 						"count": {
 							"min": 1
@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:collection/building/cobblestone_wall",
+	"parent": "aia:collection/building/_fake_stone_wall",
 	"rewards": {
 		"function": "aia:advancement/item/stone_bricks"
 	}

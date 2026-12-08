@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "eye_armor_trim_smithing_template"
+			"id": "minecraft:eye_armor_trim_smithing_template"
 		},
 		"title": {
 			"text": "Eye Armor Trim Smithing Template",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"eye_armor_trim_smithing_template"
+							"minecraft:eye_armor_trim_smithing_template"
 						],
 						"count": {
 							"min": 1

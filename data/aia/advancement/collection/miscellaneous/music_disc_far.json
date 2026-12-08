@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "music_disc_far"
+			"id": "minecraft:music_disc_far"
 		},
 		"title": {
 			"text": "Music Disc Far",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"music_disc_far"
+							"minecraft:music_disc_far"
 						],
 						"count": {
 							"min": 1

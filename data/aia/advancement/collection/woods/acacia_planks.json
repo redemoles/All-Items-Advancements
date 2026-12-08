@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "acacia_planks"
+			"id": "minecraft:acacia_planks"
 		},
 		"title": {
 			"text": "Acacia Planks",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"acacia_planks"
+							"minecraft:acacia_planks"
 						],
 						"count": {
 							"min": 1

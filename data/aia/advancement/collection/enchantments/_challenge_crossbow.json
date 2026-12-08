@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "crossbow"
+			"id": "minecraft:crossbow"
 		},
 		"title": {
 			"text": "Enchantments for Crossbow",
@@ -9,16 +9,15 @@
 		},
 		"description": {
 			"text": "",
-			"color": "#ffffff"
+			"color": "#FFFFFF"
 		},
 		"frame": "challenge",
 		"show_toast": false,
 		"announce_to_chat": false,
 		"hidden": false
 	},
-	"parent": "aia:collection/_root_12_enchantments",
 	"criteria": {
-		"quick_charge_1": {
+		"multishot": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -27,39 +26,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/quick_charge_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"quick_charge_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/quick_charge_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"quick_charge_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/quick_charge_3": true
+								"aia:collection/enchantments/multishot": true
 							}
 						}
 					}
@@ -130,7 +97,7 @@
 				}
 			}
 		},
-		"multishot": {
+		"quick_charge_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -139,12 +106,45 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/enchantments/multishot": true
+								"aia:collection/enchantments/quick_charge_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"quick_charge_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/quick_charge_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"quick_charge_3": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/quick_charge_3": true
 							}
 						}
 					}
 				}
 			}
 		}
-	}
+	},
+	"parent": "aia:collection/_root_12_enchantments"
 }

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "spruce_stairs"
+			"id": "minecraft:spruce_stairs"
 		},
 		"title": {
 			"text": "Spruce Stairs",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"spruce_stairs"
+							"minecraft:spruce_stairs"
 						],
 						"count": {
 							"min": 1

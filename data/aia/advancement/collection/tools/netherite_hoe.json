@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "netherite_hoe"
+			"id": "minecraft:netherite_hoe"
 		},
 		"title": {
 			"text": "Netherite Hoe",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"netherite_hoe"
-						]
+							"minecraft:netherite_hoe"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

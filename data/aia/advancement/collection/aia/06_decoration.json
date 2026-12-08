@@ -22,7 +22,7 @@
 		"function": "aia:advancement/collection/decoration"
 	},
 	"criteria": {
-		"blue_ice": {
+		"allium": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -31,14 +31,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/decoration/blue_ice": true
+								"aia:collection/decoration/allium": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"packed_ice": {
+		"azure_bluet": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -47,14 +47,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/decoration/packed_ice": true
+								"aia:collection/decoration/azure_bluet": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"ice": {
+		"blue_orchid": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -63,14 +63,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/decoration/ice": true
+								"aia:collection/decoration/blue_orchid": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"snow_block": {
+		"bone": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -79,14 +79,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/decoration/snow_block": true
+								"aia:collection/decoration/bone": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"snow": {
+		"bone_block": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -95,14 +95,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/decoration/snow": true
+								"aia:collection/decoration/bone_block": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"snowball": {
+		"bone_meal": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -111,279 +111,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/decoration/snowball": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"grass_block": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/grass_block": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"podzol": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/podzol": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"mycelium": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/mycelium": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"dirt": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/dirt": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"coarse_dirt": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/coarse_dirt": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"suspicious_sand": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/suspicious_sand": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"suspicious_gravel": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/suspicious_gravel": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"gravel": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/gravel": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"flint": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/flint": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"pale_moss_block": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/pale_moss_block": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"pale_moss_carpet": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/pale_moss_carpet": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"pale_hanging_moss": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/pale_hanging_moss": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"vine": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/vine": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"tall_grass": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/tall_grass": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"large_fern": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/large_fern": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"short_grass": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/short_grass": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"fern": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/fern": true
+								"aia:collection/decoration/bone_meal": true
 							}
 						}
 					}
@@ -400,70 +128,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/decoration/bush": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"firefly_bush": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/firefly_bush": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"red_shrub": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/red_shrub": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"shelf_mushroom": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/shelf_mushroom": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"lily_pad": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/lily_pad": true
 							}
 						}
 					}
@@ -502,7 +166,7 @@
 				}
 			}
 		},
-		"tall_dry_grass": {
+		"campfire": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -511,327 +175,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/decoration/tall_dry_grass": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"short_dry_grass": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/short_dry_grass": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"dead_bush": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/dead_bush": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"flower_pot": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/flower_pot": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"peony": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/peony": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"lilac": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/lilac": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"rose_bush": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/rose_bush": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"sunflower": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/sunflower": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"poppy": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/poppy": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"dandelion": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/dandelion": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"golden_dandelion": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/golden_dandelion": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"blue_orchid": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/blue_orchid": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"azure_bluet": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/azure_bluet": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"orange_tulip": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/orange_tulip": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"pink_tulip": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/pink_tulip": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"red_tulip": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/red_tulip": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"white_tulip": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/white_tulip": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"lily_of_the_valley": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/lily_of_the_valley": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"cornflower": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/cornflower": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"allium": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/allium": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"oxeye_daisy": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/oxeye_daisy": true
+								"aia:collection/decoration/campfire": true
 							}
 						}
 					}
@@ -854,7 +198,7 @@
 				}
 			}
 		},
-		"open_eyeblossom": {
+		"coarse_dirt": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -863,183 +207,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/decoration/open_eyeblossom": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"sniffer_egg": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/sniffer_egg": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"pitcher_plant": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/pitcher_plant": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"torchflower_seeds": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/torchflower_seeds": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"pitcher_pod": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/pitcher_pod": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"torchflower": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/torchflower": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"ochre_froglight": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/ochre_froglight": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"pearlescent_froglight": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/pearlescent_froglight": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"verdant_froglight": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/verdant_froglight": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"bone_block": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/bone_block": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"bone": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/bone": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"bone_meal": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/bone_meal": true
+								"aia:collection/decoration/coarse_dirt": true
 							}
 						}
 					}
@@ -1062,70 +230,6 @@
 				}
 			}
 		},
-		"straw_bed": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/straw_bed": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"campfire": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/campfire": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"lantern": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/lantern": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"torch": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/decoration/torch": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"copper_torch": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -1142,7 +246,7 @@
 				}
 			}
 		},
-		"ladder": {
+		"cornflower": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1151,7 +255,183 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/decoration/ladder": true
+								"aia:collection/decoration/cornflower": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"dandelion": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/dandelion": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"dead_bush": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/dead_bush": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"dirt": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/dirt": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"fern": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/fern": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"firefly_bush": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/firefly_bush": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"flint": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/flint": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"flower_pot": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/flower_pot": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"glow_item_frame": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/glow_item_frame": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"golden_dandelion": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/golden_dandelion": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"grass_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/grass_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gravel": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/gravel": true
 							}
 						}
 					}
@@ -1206,7 +486,7 @@
 				}
 			}
 		},
-		"glow_item_frame": {
+		"ladder": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1215,7 +495,167 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/decoration/glow_item_frame": true
+								"aia:collection/decoration/ladder": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lantern": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/lantern": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"large_fern": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/large_fern": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lilac": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/lilac": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lily_of_the_valley": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/lily_of_the_valley": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lily_pad": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/lily_pad": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mycelium": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/mycelium": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"ochre_froglight": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/ochre_froglight": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"open_eyeblossom": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/open_eyeblossom": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"orange_tulip": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/orange_tulip": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"oxeye_daisy": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/oxeye_daisy": true
 							}
 						}
 					}
@@ -1232,6 +672,470 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/decoration/painting": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pale_hanging_moss": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/pale_hanging_moss": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pale_moss_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/pale_moss_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pale_moss_carpet": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/pale_moss_carpet": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pearlescent_froglight": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/pearlescent_froglight": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"peony": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/peony": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pink_tulip": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/pink_tulip": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pitcher_plant": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/pitcher_plant": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pitcher_pod": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/pitcher_pod": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"podzol": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/podzol": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"poppy": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/poppy": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"red_shrub": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/red_shrub": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"red_tulip": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/red_tulip": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"rose_bush": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/rose_bush": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"shelf_mushroom": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/shelf_mushroom": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"short_dry_grass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/short_dry_grass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"short_grass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/short_grass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sniffer_egg": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/sniffer_egg": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"straw_bed": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/straw_bed": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sunflower": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/sunflower": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"suspicious_gravel": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/suspicious_gravel": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"suspicious_sand": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/suspicious_sand": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"tall_dry_grass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/tall_dry_grass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"tall_grass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/tall_grass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"torch": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/torch": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"torchflower": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/torchflower": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"torchflower_seeds": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/torchflower_seeds": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"verdant_froglight": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/verdant_froglight": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"vine": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/vine": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"white_tulip": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/decoration/white_tulip": true
 							}
 						}
 					}

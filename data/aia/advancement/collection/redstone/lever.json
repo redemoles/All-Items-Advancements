@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "lever"
+			"id": "minecraft:lever"
 		},
 		"title": {
 			"text": "Lever",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"lever"
+							"minecraft:lever"
 						],
 						"count": {
 							"min": 1

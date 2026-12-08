@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "redstone"
+			"id": "minecraft:redstone"
 		},
 		"title": {
 			"text": "Long Potions",
@@ -33,6 +33,54 @@
 				}
 			}
 		},
+		"tipped_arrow_fire_resistance_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/tipped_arrow_fire_resistance_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"tipped_arrow_freezing_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/tipped_arrow_freezing_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"tipped_arrow_invisibility_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/tipped_arrow_invisibility_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"tipped_arrow_jump_boost_mundane": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -43,6 +91,22 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/potion/tipped_arrow_jump_boost_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"tipped_arrow_night_vision_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/tipped_arrow_night_vision_mundane": true
 							}
 						}
 					}
@@ -75,6 +139,22 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/potion/tipped_arrow_regeneration_mundane": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"tipped_arrow_slow_falling_mundane": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/potion/tipped_arrow_slow_falling_mundane": true
 							}
 						}
 					}
@@ -139,70 +219,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/potion/tipped_arrow_turtle_master_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"tipped_arrow_fire_resistance_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/tipped_arrow_fire_resistance_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"tipped_arrow_invisibility_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/tipped_arrow_invisibility_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"tipped_arrow_night_vision_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/tipped_arrow_night_vision_mundane": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"tipped_arrow_slow_falling_mundane": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/potion/tipped_arrow_slow_falling_mundane": true
 							}
 						}
 					}

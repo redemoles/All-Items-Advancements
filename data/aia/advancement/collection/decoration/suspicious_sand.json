@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "suspicious_sand"
+			"id": "minecraft:suspicious_sand"
 		},
 		"title": {
 			"text": "Suspicious Sand",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"suspicious_sand"
+							"minecraft:suspicious_sand"
 						],
 						"count": {
 							"min": 1

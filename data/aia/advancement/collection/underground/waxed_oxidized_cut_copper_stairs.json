@@ -1,0 +1,40 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:waxed_oxidized_cut_copper_stairs"
+		},
+		"title": {
+			"text": "Waxed Oxidized Cut Copper Stairs",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:waxed_oxidized_cut_copper_stairs"
+						],
+						"count": {
+							"min": 1
+						}
+					}
+				]
+			}
+		}
+	},
+	"parent": "aia:collection/underground/waxed_oxidized_cut_copper",
+	"rewards": {
+		"function": "aia:advancement/item/waxed_oxidized_cut_copper_stairs"
+	}
+}

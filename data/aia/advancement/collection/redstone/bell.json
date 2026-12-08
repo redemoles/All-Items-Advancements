@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "bell"
+			"id": "minecraft:bell"
 		},
 		"title": {
 			"text": "Bell",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"bell"
+							"minecraft:bell"
 						],
 						"count": {
 							"min": 1

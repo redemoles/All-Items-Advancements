@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "heavy_core"
+			"id": "minecraft:heavy_core"
 		},
 		"title": {
 			"text": "Heavy Core",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"heavy_core"
+							"minecraft:heavy_core"
 						],
 						"count": {
 							"min": 1

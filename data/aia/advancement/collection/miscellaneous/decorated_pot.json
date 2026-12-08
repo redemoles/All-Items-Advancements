@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "decorated_pot"
+			"id": "minecraft:decorated_pot"
 		},
 		"title": {
 			"text": "Decorated Pot",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"decorated_pot"
+							"minecraft:decorated_pot"
 						],
 						"count": {
 							"min": 1

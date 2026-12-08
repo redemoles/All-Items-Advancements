@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cyan_carpet"
+			"id": "minecraft:cyan_carpet"
 		},
 		"title": {
 			"text": "Cyan Carpet",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cyan_carpet"
+							"minecraft:cyan_carpet"
 						],
 						"count": {
 							"min": 1

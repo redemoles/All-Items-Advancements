@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "smithing_table"
+			"id": "minecraft:smithing_table"
 		},
 		"title": {
 			"text": "Smithing Table",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"smithing_table"
+							"minecraft:smithing_table"
 						],
 						"count": {
 							"min": 1

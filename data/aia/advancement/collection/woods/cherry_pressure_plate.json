@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cherry_pressure_plate"
+			"id": "minecraft:cherry_pressure_plate"
 		},
 		"title": {
 			"text": "Cherry Pressure Plate",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cherry_pressure_plate"
+							"minecraft:cherry_pressure_plate"
 						],
 						"count": {
 							"min": 1

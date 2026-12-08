@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "spruce_wood"
+			"id": "minecraft:spruce_wood"
 		},
 		"title": {
 			"text": "Spruce Wood",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"spruce_wood"
+							"minecraft:spruce_wood"
 						],
 						"count": {
 							"min": 1

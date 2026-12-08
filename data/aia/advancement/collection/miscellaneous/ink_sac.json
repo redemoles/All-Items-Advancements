@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "ink_sac"
+			"id": "minecraft:ink_sac"
 		},
 		"title": {
 			"text": "Ink Sac",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"ink_sac"
+							"minecraft:ink_sac"
 						],
 						"count": {
 							"min": 1

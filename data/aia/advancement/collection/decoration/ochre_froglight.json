@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "ochre_froglight"
+			"id": "minecraft:ochre_froglight"
 		},
 		"title": {
 			"text": "Ochre Froglight",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"ochre_froglight"
+							"minecraft:ochre_froglight"
 						],
 						"count": {
 							"min": 1

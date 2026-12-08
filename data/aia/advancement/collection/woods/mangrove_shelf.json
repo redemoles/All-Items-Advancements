@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "mangrove_shelf"
+			"id": "minecraft:mangrove_shelf"
 		},
 		"title": {
 			"text": "Mangrove Shelf",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"mangrove_shelf"
+							"minecraft:mangrove_shelf"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "tropical_fish"
+			"id": "minecraft:tropical_fish"
 		},
 		"title": {
 			"text": "Tropical Fish",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"tropical_fish"
+							"minecraft:tropical_fish"
 						],
 						"count": {
 							"min": 1

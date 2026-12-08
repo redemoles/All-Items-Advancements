@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pink_concrete_powder"
+			"id": "minecraft:pink_concrete_powder"
 		},
 		"title": {
 			"text": "Pink Concrete Powder",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pink_concrete_powder"
+							"minecraft:pink_concrete_powder"
 						],
 						"count": {
 							"min": 1

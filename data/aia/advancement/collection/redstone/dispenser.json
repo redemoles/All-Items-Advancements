@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "dispenser"
+			"id": "minecraft:dispenser"
 		},
 		"title": {
 			"text": "Dispenser",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"dispenser"
+							"minecraft:dispenser"
 						],
 						"count": {
 							"min": 1

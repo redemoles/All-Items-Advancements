@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "yellow_wool"
+			"id": "minecraft:yellow_wool"
 		},
 		"title": {
 			"text": "Yellow Wool",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"yellow_wool"
+							"minecraft:yellow_wool"
 						],
 						"count": {
 							"min": 1

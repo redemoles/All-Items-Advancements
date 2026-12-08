@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "diamond_hoe"
+			"id": "minecraft:diamond_hoe"
 		},
 		"title": {
 			"text": "Diamond Hoe",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"diamond_hoe"
-						]
+							"minecraft:diamond_hoe"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

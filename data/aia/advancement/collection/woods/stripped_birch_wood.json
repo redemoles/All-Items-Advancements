@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "stripped_birch_wood"
+			"id": "minecraft:stripped_birch_wood"
 		},
 		"title": {
 			"text": "Stripped Birch Wood",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"stripped_birch_wood"
+							"minecraft:stripped_birch_wood"
 						],
 						"count": {
 							"min": 1

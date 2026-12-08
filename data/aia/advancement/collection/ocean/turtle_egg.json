@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "turtle_egg"
+			"id": "minecraft:turtle_egg"
 		},
 		"title": {
 			"text": "Turtle Egg",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"turtle_egg"
+							"minecraft:turtle_egg"
 						],
 						"count": {
 							"min": 1

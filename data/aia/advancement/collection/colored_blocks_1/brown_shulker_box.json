@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "brown_shulker_box"
+			"id": "minecraft:brown_shulker_box"
 		},
 		"title": {
 			"text": "Brown Shulker Box",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"brown_shulker_box"
+							"minecraft:brown_shulker_box"
 						],
 						"count": {
 							"min": 1

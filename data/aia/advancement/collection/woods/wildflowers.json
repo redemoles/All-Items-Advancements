@@ -1,10 +1,10 @@
 {
 	"display": {
 		"icon": {
-			"id": "wildflowers"
+			"id": "minecraft:wildflowers"
 		},
 		"title": {
-			"text": "Wildflowers",
+			"text": "Wild Flowers",
 			"color": "#FFFFFF"
 		},
 		"description": {
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"wildflowers"
+							"minecraft:wildflowers"
 						],
 						"count": {
 							"min": 1

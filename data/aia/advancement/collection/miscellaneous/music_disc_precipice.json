@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "music_disc_precipice"
+			"id": "minecraft:music_disc_precipice"
 		},
 		"title": {
 			"text": "Music Disc Precipice",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"music_disc_precipice"
+							"minecraft:music_disc_precipice"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "recovery_compass"
+			"id": "minecraft:recovery_compass"
 		},
 		"title": {
 			"text": "Recovery Compass",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"recovery_compass"
+							"minecraft:recovery_compass"
 						],
 						"count": {
 							"min": 1

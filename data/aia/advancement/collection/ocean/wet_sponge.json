@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "wet_sponge"
+			"id": "minecraft:wet_sponge"
 		},
 		"title": {
 			"text": "Wet Sponge",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"wet_sponge"
+							"minecraft:wet_sponge"
 						],
 						"count": {
 							"min": 1

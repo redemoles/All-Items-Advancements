@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "jukebox"
+			"id": "minecraft:jukebox"
 		},
 		"title": {
 			"text": "Music Disc",
@@ -17,6 +17,70 @@
 		"hidden": false
 	},
 	"criteria": {
+		"disc_fragment_5": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/disc_fragment_5": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"music_disc_11": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/music_disc_11": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"music_disc_13": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/music_disc_13": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"music_disc_5": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/music_disc_5": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"music_disc_blocks": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -27,6 +91,38 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/miscellaneous/music_disc_blocks": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"music_disc_bounce": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/music_disc_bounce": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"music_disc_cat": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/music_disc_cat": true
 							}
 						}
 					}
@@ -49,6 +145,38 @@
 				}
 			}
 		},
+		"music_disc_creator": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/music_disc_creator": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"music_disc_creator_music_box": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/music_disc_creator_music_box": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"music_disc_far": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -59,6 +187,38 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/miscellaneous/music_disc_far": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"music_disc_flurry": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/music_disc_flurry": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"music_disc_lava_chicken": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/music_disc_lava_chicken": true
 							}
 						}
 					}
@@ -97,6 +257,70 @@
 				}
 			}
 		},
+		"music_disc_otherside": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/music_disc_otherside": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"music_disc_pigstep": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/music_disc_pigstep": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"music_disc_precipice": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/music_disc_precipice": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"music_disc_relic": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/music_disc_relic": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"music_disc_stal": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -129,6 +353,22 @@
 				}
 			}
 		},
+		"music_disc_tears": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/miscellaneous/music_disc_tears": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"music_disc_wait": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -155,230 +395,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/miscellaneous/music_disc_ward": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"music_disc_11": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/miscellaneous/music_disc_11": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"music_disc_tears": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/miscellaneous/music_disc_tears": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"music_disc_lava_chicken": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/miscellaneous/music_disc_lava_chicken": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"music_disc_13": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/miscellaneous/music_disc_13": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"music_disc_cat": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/miscellaneous/music_disc_cat": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"music_disc_bounce": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/miscellaneous/music_disc_bounce": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"music_disc_relic": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/miscellaneous/music_disc_relic": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"music_disc_creator_music_box": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/miscellaneous/music_disc_creator_music_box": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"music_disc_precipice": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/miscellaneous/music_disc_precipice": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"music_disc_creator": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/miscellaneous/music_disc_creator": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"music_disc_pigstep": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/miscellaneous/music_disc_pigstep": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"music_disc_otherside": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/miscellaneous/music_disc_otherside": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"music_disc_5": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/miscellaneous/music_disc_5": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"disc_fragment_5": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/miscellaneous/disc_fragment_5": true
 							}
 						}
 					}

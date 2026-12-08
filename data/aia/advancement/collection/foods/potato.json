@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "potato"
+			"id": "minecraft:potato"
 		},
 		"title": {
 			"text": "Potato",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"potato"
+							"minecraft:potato"
 						],
 						"count": {
 							"min": 1

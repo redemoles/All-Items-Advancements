@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "skeleton_skull"
+			"id": "minecraft:skeleton_skull"
 		},
 		"title": {
 			"text": "Skeleton Skull",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"skeleton_skull"
+							"minecraft:skeleton_skull"
 						],
 						"count": {
 							"min": 1

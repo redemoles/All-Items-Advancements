@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "music_disc_relic"
+			"id": "minecraft:music_disc_relic"
 		},
 		"title": {
 			"text": "Music Disc Relic",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"music_disc_relic"
+							"minecraft:music_disc_relic"
 						],
 						"count": {
 							"min": 1

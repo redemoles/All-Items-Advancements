@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "flow_pottery_sherd"
+			"id": "minecraft:flow_pottery_sherd"
 		},
 		"title": {
 			"text": "Flow Pottery Sherd",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"flow_pottery_sherd"
+							"minecraft:flow_pottery_sherd"
 						],
 						"count": {
 							"min": 1

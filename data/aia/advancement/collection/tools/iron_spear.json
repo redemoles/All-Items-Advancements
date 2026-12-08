@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "iron_spear"
+			"id": "minecraft:iron_spear"
 		},
 		"title": {
 			"text": "Iron Spear",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"iron_spear"
-						]
+							"minecraft:iron_spear"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

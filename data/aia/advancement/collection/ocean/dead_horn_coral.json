@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "dead_horn_coral"
+			"id": "minecraft:dead_horn_coral"
 		},
 		"title": {
 			"text": "Dead Horn Coral",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"dead_horn_coral"
+							"minecraft:dead_horn_coral"
 						],
 						"count": {
 							"min": 1

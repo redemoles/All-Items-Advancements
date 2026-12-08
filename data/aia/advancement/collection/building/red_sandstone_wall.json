@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "red_sandstone_wall"
+			"id": "minecraft:red_sandstone_wall"
 		},
 		"title": {
 			"text": "Red Sandstone Wall",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"red_sandstone_wall"
+							"minecraft:red_sandstone_wall"
 						],
 						"count": {
 							"min": 1

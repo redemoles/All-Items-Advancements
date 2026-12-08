@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "netherite_chestplate"
+			"id": "minecraft:netherite_chestplate"
 		},
 		"title": {
 			"text": "Netherite Chestplate",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"netherite_chestplate"
-						]
+							"minecraft:netherite_chestplate"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

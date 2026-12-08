@@ -1,0 +1,358 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:end_stone"
+		},
+		"title": {
+			"text": "End",
+			"color": "#3FE7FF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "challenge",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"chorus_flower": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/chorus_flower": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"chorus_fruit": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/chorus_fruit": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"dragon_breath": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/dragon_breath": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"dragon_egg": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/dragon_egg": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"dragon_head": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/dragon_head": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"end_crystal": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/end_crystal": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"end_rod": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/end_rod": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"end_stone": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/end_stone": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"end_stone_brick_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/end_stone_brick_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"end_stone_brick_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/end_stone_brick_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"end_stone_brick_wall": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/end_stone_brick_wall": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"end_stone_bricks": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/end_stone_bricks": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"ender_chest": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/ender_chest": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"ender_eye": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/ender_eye": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"ender_pearl": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/ender_pearl": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"popped_chorus_fruit": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/popped_chorus_fruit": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"purpur_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/purpur_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"purpur_pillar": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/purpur_pillar": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"purpur_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/purpur_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"purpur_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/purpur_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"shulker_shell": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/dimension/shulker_shell": true
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"parent": "aia:collection/_root_11_dimension"
+}

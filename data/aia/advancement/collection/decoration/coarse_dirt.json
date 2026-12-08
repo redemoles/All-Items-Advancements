@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "coarse_dirt"
+			"id": "minecraft:coarse_dirt"
 		},
 		"title": {
 			"text": "Coarse Dirt",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"coarse_dirt"
+							"minecraft:coarse_dirt"
 						],
 						"count": {
 							"min": 1

@@ -1,0 +1,3034 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:diamond_ore"
+		},
+		"title": {
+			"text": "Underground",
+			"color": "#3FE7FF",
+			"bold": true
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "goal",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"parent": "aia:collection/aia/02_woods",
+	"rewards": {
+		"function": "aia:advancement/collection/underground"
+	},
+	"criteria": {
+		"amethyst_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/amethyst_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"amethyst_cluster": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/amethyst_cluster": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"amethyst_shard": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/amethyst_shard": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"azalea": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/azalea": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"azalea_leaves": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/azalea_leaves": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"big_dripleaf": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/big_dripleaf": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"calibrated_sculk_sensor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/calibrated_sculk_sensor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"chiseled_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/chiseled_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"coal": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/coal": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"coal_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/coal_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"coal_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/coal_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_bars": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/copper_bars": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/copper_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_bulb": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/copper_bulb": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_chain": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/copper_chain": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_chest": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/copper_chest": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_door": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/copper_door": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_golem_statue": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/copper_golem_statue": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_grate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/copper_grate": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_ingot": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/copper_ingot": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_lantern": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/copper_lantern": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_nugget": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/copper_nugget": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/copper_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_trapdoor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/copper_trapdoor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cut_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/cut_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cut_copper_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/cut_copper_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cut_copper_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/cut_copper_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"deepslate_coal_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/deepslate_coal_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"deepslate_copper_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/deepslate_copper_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"deepslate_diamond_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/deepslate_diamond_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"deepslate_emerald_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/deepslate_emerald_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"deepslate_gold_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/deepslate_gold_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"deepslate_iron_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/deepslate_iron_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"deepslate_lapis_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/deepslate_lapis_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"deepslate_redstone_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/deepslate_redstone_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"diamond": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/diamond": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"diamond_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/diamond_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"diamond_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/diamond_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"dripstone_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/dripstone_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"emerald": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/emerald": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"emerald_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/emerald_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"emerald_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/emerald_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"exposed_chiseled_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/exposed_chiseled_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"exposed_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/exposed_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"exposed_copper_bars": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/exposed_copper_bars": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"exposed_copper_bulb": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/exposed_copper_bulb": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"exposed_copper_chain": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/exposed_copper_chain": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"exposed_copper_chest": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/exposed_copper_chest": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"exposed_copper_door": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/exposed_copper_door": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"exposed_copper_golem_statue": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/exposed_copper_golem_statue": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"exposed_copper_grate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/exposed_copper_grate": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"exposed_copper_lantern": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/exposed_copper_lantern": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"exposed_copper_trapdoor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/exposed_copper_trapdoor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"exposed_cut_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/exposed_cut_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"exposed_cut_copper_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/exposed_cut_copper_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"exposed_cut_copper_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/exposed_cut_copper_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"exposed_lightning_rod": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/exposed_lightning_rod": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"flowering_azalea": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/flowering_azalea": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"flowering_azalea_leaves": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/flowering_azalea_leaves": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"glow_lichen": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/glow_lichen": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gold_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/gold_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gold_ingot": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/gold_ingot": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gold_nugget": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/gold_nugget": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"gold_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/gold_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"hanging_roots": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/hanging_roots": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"iron_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/iron_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"iron_ingot": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/iron_ingot": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"iron_nugget": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/iron_nugget": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"iron_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/iron_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lapis_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/lapis_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lapis_lazuli": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/lapis_lazuli": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lapis_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/lapis_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"large_amethyst_bud": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/large_amethyst_bud": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lightning_rod": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/lightning_rod": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"medium_amethyst_bud": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/medium_amethyst_bud": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"moss_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/moss_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"moss_carpet": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/moss_carpet": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"oxidized_chiseled_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/oxidized_chiseled_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"oxidized_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/oxidized_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"oxidized_copper_bars": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/oxidized_copper_bars": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"oxidized_copper_bulb": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/oxidized_copper_bulb": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"oxidized_copper_chain": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/oxidized_copper_chain": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"oxidized_copper_chest": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/oxidized_copper_chest": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"oxidized_copper_door": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/oxidized_copper_door": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"oxidized_copper_golem_statue": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/oxidized_copper_golem_statue": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"oxidized_copper_grate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/oxidized_copper_grate": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"oxidized_copper_lantern": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/oxidized_copper_lantern": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"oxidized_copper_trapdoor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/oxidized_copper_trapdoor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"oxidized_cut_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/oxidized_cut_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"oxidized_cut_copper_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/oxidized_cut_copper_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"oxidized_cut_copper_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/oxidized_cut_copper_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"oxidized_lightning_rod": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/oxidized_lightning_rod": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"pointed_dripstone": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/pointed_dripstone": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"potent_sulfur": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/potent_sulfur": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"raw_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/raw_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"raw_copper_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/raw_copper_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"raw_gold": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/raw_gold": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"raw_gold_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/raw_gold_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"raw_iron": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/raw_iron": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"raw_iron_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/raw_iron_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"redstone": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/redstone": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"redstone_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/redstone_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"redstone_ore": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/redstone_ore": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"rooted_dirt": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/rooted_dirt": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sculk": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/sculk": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sculk_catalyst": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/sculk_catalyst": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sculk_sensor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/sculk_sensor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sculk_shrieker": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/sculk_shrieker": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sculk_vein": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/sculk_vein": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"small_amethyst_bud": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/small_amethyst_bud": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"small_dripleaf": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/small_dripleaf": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"spore_blossom": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/spore_blossom": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sulfur_spike": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/sulfur_spike": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_chiseled_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_chiseled_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_copper_bars": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_copper_bars": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_copper_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_copper_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_copper_bulb": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_copper_bulb": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_copper_chain": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_copper_chain": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_copper_chest": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_copper_chest": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_copper_door": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_copper_door": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_copper_golem_statue": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_copper_golem_statue": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_copper_grate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_copper_grate": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_copper_lantern": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_copper_lantern": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_copper_trapdoor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_copper_trapdoor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_cut_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_cut_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_cut_copper_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_cut_copper_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_cut_copper_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_cut_copper_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_exposed_chiseled_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_exposed_chiseled_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_exposed_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_exposed_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_exposed_copper_bars": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_exposed_copper_bars": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_exposed_copper_bulb": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_exposed_copper_bulb": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_exposed_copper_chain": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_exposed_copper_chain": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_exposed_copper_chest": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_exposed_copper_chest": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_exposed_copper_door": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_exposed_copper_door": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_exposed_copper_golem_statue": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_exposed_copper_golem_statue": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_exposed_copper_grate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_exposed_copper_grate": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_exposed_copper_lantern": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_exposed_copper_lantern": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_exposed_copper_trapdoor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_exposed_copper_trapdoor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_exposed_cut_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_exposed_cut_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_exposed_cut_copper_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_exposed_cut_copper_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_exposed_cut_copper_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_exposed_cut_copper_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_exposed_lightning_rod": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_exposed_lightning_rod": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_lightning_rod": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_lightning_rod": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_oxidized_chiseled_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_oxidized_chiseled_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_oxidized_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_oxidized_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_oxidized_copper_bars": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_oxidized_copper_bars": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_oxidized_copper_bulb": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_oxidized_copper_bulb": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_oxidized_copper_chain": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_oxidized_copper_chain": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_oxidized_copper_chest": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_oxidized_copper_chest": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_oxidized_copper_door": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_oxidized_copper_door": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_oxidized_copper_golem_statue": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_oxidized_copper_golem_statue": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_oxidized_copper_grate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_oxidized_copper_grate": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_oxidized_copper_lantern": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_oxidized_copper_lantern": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_oxidized_copper_trapdoor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_oxidized_copper_trapdoor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_oxidized_cut_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_oxidized_cut_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_oxidized_cut_copper_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_oxidized_cut_copper_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_oxidized_cut_copper_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_oxidized_cut_copper_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_oxidized_lightning_rod": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_oxidized_lightning_rod": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_weathered_chiseled_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_weathered_chiseled_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_weathered_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_weathered_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_weathered_copper_bars": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_weathered_copper_bars": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_weathered_copper_bulb": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_weathered_copper_bulb": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_weathered_copper_chain": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_weathered_copper_chain": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_weathered_copper_chest": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_weathered_copper_chest": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_weathered_copper_door": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_weathered_copper_door": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_weathered_copper_golem_statue": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_weathered_copper_golem_statue": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_weathered_copper_grate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_weathered_copper_grate": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_weathered_copper_lantern": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_weathered_copper_lantern": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_weathered_copper_trapdoor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_weathered_copper_trapdoor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_weathered_cut_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_weathered_cut_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_weathered_cut_copper_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_weathered_cut_copper_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_weathered_cut_copper_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_weathered_cut_copper_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"waxed_weathered_lightning_rod": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/waxed_weathered_lightning_rod": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"weathered_chiseled_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/weathered_chiseled_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"weathered_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/weathered_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"weathered_copper_bars": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/weathered_copper_bars": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"weathered_copper_bulb": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/weathered_copper_bulb": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"weathered_copper_chain": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/weathered_copper_chain": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"weathered_copper_chest": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/weathered_copper_chest": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"weathered_copper_door": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/weathered_copper_door": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"weathered_copper_golem_statue": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/weathered_copper_golem_statue": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"weathered_copper_grate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/weathered_copper_grate": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"weathered_copper_lantern": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/weathered_copper_lantern": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"weathered_copper_trapdoor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/weathered_copper_trapdoor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"weathered_cut_copper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/weathered_cut_copper": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"weathered_cut_copper_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/weathered_cut_copper_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"weathered_cut_copper_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/weathered_cut_copper_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"weathered_lightning_rod": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/underground/weathered_lightning_rod": true
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

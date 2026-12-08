@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "acacia_sapling"
+			"id": "minecraft:acacia_sapling"
 		},
 		"title": {
 			"text": "Acacia Sapling",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"acacia_sapling"
+							"minecraft:acacia_sapling"
 						],
 						"count": {
 							"min": 1

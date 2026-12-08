@@ -1,53 +1,47 @@
 {
 	"display": {
-	  "icon": {
-		"id": "suspicious_stew"
-	  },
-	  "title": {
-		"text": "Suspicious Stew Blindness",
-		"color": "#FFFFFF"
-	  },
-	  "description": {
-		"text": "",
-		"color": "#FFFFFF"
-	  },
-	  "frame": "task",
-	  "show_toast": false,
-	  "announce_to_chat": false,
-	  "hidden": false
+		"icon": {
+			"id": "minecraft:suspicious_stew"
+		},
+		"title": {
+			"text": "Suspicious Stew Blindness",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
 	},
 	"criteria": {
-	  "requirement": {
-		"trigger": "minecraft:inventory_changed",
-		"conditions": {
-		  "items": [
-			{
-			  "items": [
-				"suspicious_stew"
-			  ],
-			  "components": {
-				"minecraft:suspicious_stew_effects": [
-				  {
-					"id": "minecraft:blindness",
-					"duration": 220
-				  }
-				]
-			  },
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:suspicious_stew"
+						],
+						"components": {
+							"minecraft:suspicious_stew_effects": [
+								{
+									"id": "minecraft:blindness"
+								}
+							]
+						},
 						"count": {
 							"min": 1
 						}
+					}
+				]
 			}
-		  ]
 		}
-	  }
 	},
 	"parent": "aia:collection/foods/_fake_challenge_mushroom",
-	"requirements": [
-	  [
-		"requirement"
-	  ]
-	],
 	"rewards": {
-	  "function": "aia:advancement/item/suspicious_stew_blindness"
+		"function": "aia:advancement/item/suspicious_stew_blindness"
 	}
-  }
+}

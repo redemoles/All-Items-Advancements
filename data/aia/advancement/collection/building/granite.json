@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "granite"
+			"id": "minecraft:granite"
 		},
 		"title": {
 			"text": "Granite",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"granite"
+							"minecraft:granite"
 						],
 						"count": {
 							"min": 1

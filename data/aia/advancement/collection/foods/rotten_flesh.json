@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "rotten_flesh"
+			"id": "minecraft:rotten_flesh"
 		},
 		"title": {
 			"text": "Rotten Flesh",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"rotten_flesh"
+							"minecraft:rotten_flesh"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "rail"
+			"id": "minecraft:rail"
 		},
 		"title": {
 			"text": "Rail",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"rail"
+							"minecraft:rail"
 						],
 						"count": {
 							"min": 1

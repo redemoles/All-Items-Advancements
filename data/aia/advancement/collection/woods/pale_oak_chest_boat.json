@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pale_oak_chest_boat"
+			"id": "minecraft:pale_oak_chest_boat"
 		},
 		"title": {
 			"text": "Pale Oak Chest Boat",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pale_oak_chest_boat"
+							"minecraft:pale_oak_chest_boat"
 						],
 						"count": {
 							"min": 1

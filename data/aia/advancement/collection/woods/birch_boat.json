@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "birch_boat"
+			"id": "minecraft:birch_boat"
 		},
 		"title": {
 			"text": "Birch Boat",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"birch_boat"
+							"minecraft:birch_boat"
 						],
 						"count": {
 							"min": 1

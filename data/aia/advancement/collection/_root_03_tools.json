@@ -19,1318 +19,6 @@
 		"hidden": false
 	},
 	"criteria": {
-		"wooden_sword": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/wooden_sword": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"wooden_pickaxe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/wooden_pickaxe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"wooden_axe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/wooden_axe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"wooden_shovel": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/wooden_shovel": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"wooden_hoe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/wooden_hoe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"wooden_spear": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/wooden_spear": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"leather_helmet": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/leather_helmet": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"leather_chestplate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/leather_chestplate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"leather_leggings": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/leather_leggings": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"leather_boots": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/leather_boots": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"leather_horse_armor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/leather_horse_armor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"stone_sword": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/stone_sword": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"stone_pickaxe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/stone_pickaxe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"stone_axe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/stone_axe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"stone_shovel": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/stone_shovel": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"stone_hoe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/stone_hoe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"stone_spear": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/stone_spear": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"chainmail_helmet": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/chainmail_helmet": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"chainmail_chestplate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/chainmail_chestplate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"chainmail_leggings": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/chainmail_leggings": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"chainmail_boots": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/chainmail_boots": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"shield": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/shield": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"golden_sword": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/golden_sword": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"golden_pickaxe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/golden_pickaxe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"golden_axe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/golden_axe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"golden_shovel": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/golden_shovel": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"golden_hoe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/golden_hoe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"golden_spear": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/golden_spear": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"golden_helmet": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/golden_helmet": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"golden_chestplate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/golden_chestplate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"golden_leggings": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/golden_leggings": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"golden_boots": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/golden_boots": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"golden_horse_armor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/golden_horse_armor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"golden_nautilus_armor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/golden_nautilus_armor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"copper_sword": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/copper_sword": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"copper_pickaxe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/copper_pickaxe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"copper_axe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/copper_axe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"copper_shovel": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/copper_shovel": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"copper_hoe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/copper_hoe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"copper_spear": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/copper_spear": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"copper_helmet": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/copper_helmet": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"copper_chestplate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/copper_chestplate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"copper_leggings": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/copper_leggings": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"copper_boots": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/copper_boots": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"copper_horse_armor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/copper_horse_armor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"copper_nautilus_armor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/copper_nautilus_armor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"iron_sword": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/iron_sword": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"iron_pickaxe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/iron_pickaxe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"iron_axe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/iron_axe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"iron_shovel": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/iron_shovel": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"iron_hoe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/iron_hoe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"iron_spear": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/iron_spear": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"iron_helmet": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/iron_helmet": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"iron_chestplate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/iron_chestplate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"iron_leggings": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/iron_leggings": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"iron_boots": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/iron_boots": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"iron_horse_armor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/iron_horse_armor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"iron_nautilus_armor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/iron_nautilus_armor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"diamond_sword": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/diamond_sword": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"diamond_pickaxe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/diamond_pickaxe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"diamond_axe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/diamond_axe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"diamond_shovel": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/diamond_shovel": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"diamond_hoe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/diamond_hoe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"diamond_spear": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/diamond_spear": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"diamond_helmet": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/diamond_helmet": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"diamond_chestplate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/diamond_chestplate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"diamond_leggings": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/diamond_leggings": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"diamond_boots": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/diamond_boots": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"diamond_horse_armor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/diamond_horse_armor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"diamond_nautilus_armor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/diamond_nautilus_armor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"netherite_sword": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/netherite_sword": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"netherite_pickaxe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/netherite_pickaxe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"netherite_axe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/netherite_axe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"netherite_shovel": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/netherite_shovel": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"netherite_hoe": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/netherite_hoe": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"netherite_spear": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/netherite_spear": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"netherite_helmet": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/netherite_helmet": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"netherite_chestplate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/netherite_chestplate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"netherite_leggings": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/netherite_leggings": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"netherite_boots": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/netherite_boots": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"netherite_horse_armor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/netherite_horse_armor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"netherite_nautilus_armor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/netherite_nautilus_armor": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"bow": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -1341,134 +29,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/tools/bow": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"crossbow": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/crossbow": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"trident": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/trident": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"mace": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/mace": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"flint_and_steel": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/flint_and_steel": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"fishing_rod": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/fishing_rod": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"carrot_on_a_stick": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/carrot_on_a_stick": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"warped_fungus_on_a_stick": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/warped_fungus_on_a_stick": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"shears": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/tools/shears": true
 							}
 						}
 					}
@@ -1491,7 +51,7 @@
 				}
 			}
 		},
-		"elytra": {
+		"carrot_on_a_stick": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1500,14 +60,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/tools/elytra": true
+								"aia:collection/tools/carrot_on_a_stick": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"compass": {
+		"chainmail_boots": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1516,14 +76,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/tools/compass": true
+								"aia:collection/tools/chainmail_boots": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"recovery_compass": {
+		"chainmail_chestplate": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1532,7 +92,39 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/tools/recovery_compass": true
+								"aia:collection/tools/chainmail_chestplate": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"chainmail_helmet": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/chainmail_helmet": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"chainmail_leggings": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/chainmail_leggings": true
 							}
 						}
 					}
@@ -1555,7 +147,7 @@
 				}
 			}
 		},
-		"spyglass": {
+		"compass": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1564,7 +156,1143 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/tools/spyglass": true
+								"aia:collection/tools/compass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_axe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/copper_axe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_boots": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/copper_boots": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_chestplate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/copper_chestplate": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_helmet": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/copper_helmet": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_hoe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/copper_hoe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_horse_armor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/copper_horse_armor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_leggings": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/copper_leggings": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_nautilus_armor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/copper_nautilus_armor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_pickaxe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/copper_pickaxe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_shovel": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/copper_shovel": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_spear": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/copper_spear": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"copper_sword": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/copper_sword": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"crossbow": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/crossbow": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"diamond_axe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/diamond_axe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"diamond_boots": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/diamond_boots": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"diamond_chestplate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/diamond_chestplate": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"diamond_helmet": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/diamond_helmet": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"diamond_hoe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/diamond_hoe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"diamond_horse_armor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/diamond_horse_armor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"diamond_leggings": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/diamond_leggings": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"diamond_nautilus_armor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/diamond_nautilus_armor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"diamond_pickaxe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/diamond_pickaxe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"diamond_shovel": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/diamond_shovel": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"diamond_spear": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/diamond_spear": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"diamond_sword": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/diamond_sword": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"elytra": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/elytra": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"fishing_rod": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/fishing_rod": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"flint_and_steel": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/flint_and_steel": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"golden_axe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/golden_axe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"golden_boots": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/golden_boots": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"golden_chestplate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/golden_chestplate": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"golden_helmet": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/golden_helmet": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"golden_hoe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/golden_hoe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"golden_horse_armor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/golden_horse_armor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"golden_leggings": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/golden_leggings": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"golden_nautilus_armor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/golden_nautilus_armor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"golden_pickaxe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/golden_pickaxe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"golden_shovel": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/golden_shovel": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"golden_spear": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/golden_spear": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"golden_sword": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/golden_sword": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"iron_axe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/iron_axe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"iron_boots": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/iron_boots": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"iron_chestplate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/iron_chestplate": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"iron_helmet": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/iron_helmet": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"iron_hoe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/iron_hoe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"iron_horse_armor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/iron_horse_armor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"iron_leggings": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/iron_leggings": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"iron_nautilus_armor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/iron_nautilus_armor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"iron_pickaxe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/iron_pickaxe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"iron_shovel": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/iron_shovel": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"iron_spear": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/iron_spear": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"iron_sword": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/iron_sword": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"leather_boots": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/leather_boots": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"leather_chestplate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/leather_chestplate": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"leather_helmet": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/leather_helmet": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"leather_horse_armor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/leather_horse_armor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"leather_leggings": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/leather_leggings": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mace": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/mace": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"netherite_axe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/netherite_axe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"netherite_boots": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/netherite_boots": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"netherite_chestplate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/netherite_chestplate": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"netherite_helmet": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/netherite_helmet": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"netherite_hoe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/netherite_hoe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"netherite_horse_armor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/netherite_horse_armor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"netherite_leggings": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/netherite_leggings": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"netherite_nautilus_armor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/netherite_nautilus_armor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"netherite_pickaxe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/netherite_pickaxe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"netherite_shovel": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/netherite_shovel": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"netherite_spear": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/netherite_spear": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"netherite_sword": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/netherite_sword": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"recovery_compass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/recovery_compass": true
 							}
 						}
 					}
@@ -1587,7 +1315,7 @@
 				}
 			}
 		},
-		"wolf_armor": {
+		"shears": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -1596,7 +1324,135 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/tools/wolf_armor": true
+								"aia:collection/tools/shears": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"shield": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/shield": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"spyglass": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/spyglass": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stone_axe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/stone_axe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stone_hoe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/stone_hoe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stone_pickaxe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/stone_pickaxe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stone_shovel": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/stone_shovel": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stone_spear": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/stone_spear": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stone_sword": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/stone_sword": true
 							}
 						}
 					}
@@ -1613,6 +1469,150 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/tools/totem_of_undying": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"trident": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/trident": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"warped_fungus_on_a_stick": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/warped_fungus_on_a_stick": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"wolf_armor": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/wolf_armor": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"wooden_axe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/wooden_axe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"wooden_hoe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/wooden_hoe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"wooden_pickaxe": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/wooden_pickaxe": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"wooden_shovel": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/wooden_shovel": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"wooden_spear": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/wooden_spear": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"wooden_sword": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/tools/wooden_sword": true
 							}
 						}
 					}

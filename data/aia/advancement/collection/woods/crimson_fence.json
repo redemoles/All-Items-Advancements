@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "crimson_fence"
+			"id": "minecraft:crimson_fence"
 		},
 		"title": {
 			"text": "Crimson Fence",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"crimson_fence"
+							"minecraft:crimson_fence"
 						],
 						"count": {
 							"min": 1

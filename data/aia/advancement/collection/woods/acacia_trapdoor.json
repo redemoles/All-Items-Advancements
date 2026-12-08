@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "acacia_trapdoor"
+			"id": "minecraft:acacia_trapdoor"
 		},
 		"title": {
 			"text": "Acacia Trapdoor",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"acacia_trapdoor"
+							"minecraft:acacia_trapdoor"
 						],
 						"count": {
 							"min": 1

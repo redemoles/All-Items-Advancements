@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cobbled_deepslate_stairs"
+			"id": "minecraft:cobbled_deepslate_stairs"
 		},
 		"title": {
 			"text": "Cobbled Deepslate Stairs",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cobbled_deepslate_stairs"
+							"minecraft:cobbled_deepslate_stairs"
 						],
 						"count": {
 							"min": 1

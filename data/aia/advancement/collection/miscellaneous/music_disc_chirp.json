@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "music_disc_chirp"
+			"id": "minecraft:music_disc_chirp"
 		},
 		"title": {
 			"text": "Music Disc Chirp",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"music_disc_chirp"
+							"minecraft:music_disc_chirp"
 						],
 						"count": {
 							"min": 1

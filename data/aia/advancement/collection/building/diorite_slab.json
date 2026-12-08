@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "diorite_slab"
+			"id": "minecraft:diorite_slab"
 		},
 		"title": {
 			"text": "Diorite Slab",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"diorite_slab"
+							"minecraft:diorite_slab"
 						],
 						"count": {
 							"min": 1

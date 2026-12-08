@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "lime_wool"
+			"id": "minecraft:lime_wool"
 		},
 		"title": {
 			"text": "Lime Wool",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"lime_wool"
+							"minecraft:lime_wool"
 						],
 						"count": {
 							"min": 1

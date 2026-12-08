@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "goat_horn"
+			"id": "minecraft:goat_horn"
 		},
 		"title": {
 			"text": "Sing Goat Horn",
@@ -23,10 +23,10 @@
 				"items": [
 					{
 						"items": [
-							"goat_horn"
+							"minecraft:goat_horn"
 						],
 						"components": {
-							"instrument": "sing_goat_horn"
+							"minecraft:instrument": "minecraft:sing_goat_horn"
 						},
 						"count": {
 							"min": 1

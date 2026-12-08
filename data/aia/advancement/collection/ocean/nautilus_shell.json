@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "nautilus_shell"
+			"id": "minecraft:nautilus_shell"
 		},
 		"title": {
 			"text": "Nautilus Shell",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"nautilus_shell"
+							"minecraft:nautilus_shell"
 						],
 						"count": {
 							"min": 1

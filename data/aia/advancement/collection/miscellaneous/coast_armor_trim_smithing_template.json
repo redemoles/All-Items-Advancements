@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "coast_armor_trim_smithing_template"
+			"id": "minecraft:coast_armor_trim_smithing_template"
 		},
 		"title": {
 			"text": "Coast Armor Trim Smithing Template",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"coast_armor_trim_smithing_template"
+							"minecraft:coast_armor_trim_smithing_template"
 						],
 						"count": {
 							"min": 1

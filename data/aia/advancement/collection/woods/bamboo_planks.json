@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "bamboo_planks"
+			"id": "minecraft:bamboo_planks"
 		},
 		"title": {
 			"text": "Bamboo Planks",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"bamboo_planks"
+							"minecraft:bamboo_planks"
 						],
 						"count": {
 							"min": 1

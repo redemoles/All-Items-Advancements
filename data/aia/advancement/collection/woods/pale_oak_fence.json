@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pale_oak_fence"
+			"id": "minecraft:pale_oak_fence"
 		},
 		"title": {
 			"text": "Pale Oak Fence",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pale_oak_fence"
+							"minecraft:pale_oak_fence"
 						],
 						"count": {
 							"min": 1

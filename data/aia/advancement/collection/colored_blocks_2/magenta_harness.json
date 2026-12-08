@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "magenta_harness"
+			"id": "minecraft:magenta_harness"
 		},
 		"title": {
 			"text": "Magenta Harness",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"magenta_harness"
+							"minecraft:magenta_harness"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "acacia_chest_boat"
+			"id": "minecraft:acacia_chest_boat"
 		},
 		"title": {
 			"text": "Acacia Chest Boat",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"acacia_chest_boat"
+							"minecraft:acacia_chest_boat"
 						],
 						"count": {
 							"min": 1

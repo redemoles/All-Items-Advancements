@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "copper_leggings"
+			"id": "minecraft:copper_leggings"
 		},
 		"title": {
 			"text": "Copper Leggings",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"copper_leggings"
-						]
+							"minecraft:copper_leggings"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

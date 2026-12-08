@@ -1,10 +1,10 @@
 {
 	"display": {
 		"icon": {
-			"id": "crafter"
+			"id": "minecraft:crafter"
 		},
 		"title": {
-			"text": "Utility and Redstone",
+			"text": "Functional and Redstone",
 			"color": "#3FE7FF",
 			"bold": true
 		},
@@ -19,7 +19,7 @@
 		"hidden": false
 	},
 	"criteria": {
-		"crafting_table": {
+		"activator_rail": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -28,151 +28,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/redstone/crafting_table": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"cartography_table": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/cartography_table": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"fletching_table": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/fletching_table": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"smithing_table": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/smithing_table": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"loom": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/loom": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"furnace": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/furnace": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"blast_furnace": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/blast_furnace": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"smoker": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/smoker": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"bookshelf": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/bookshelf": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"enchanting_table": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/enchanting_table": true
+								"aia:collection/redstone/activator_rail": true
 							}
 						}
 					}
@@ -195,7 +51,7 @@
 				}
 			}
 		},
-		"chipped_anvil": {
+		"armor_stand": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -204,103 +60,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/redstone/chipped_anvil": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"damaged_anvil": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/damaged_anvil": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"brewing_stand": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/brewing_stand": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"cauldron": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/cauldron": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"lodestone": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/lodestone": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"lectern": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/lectern": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"chiseled_bookshelf": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/chiseled_bookshelf": true
+								"aia:collection/redstone/armor_stand": true
 							}
 						}
 					}
@@ -323,54 +83,6 @@
 				}
 			}
 		},
-		"composter": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/composter": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"grindstone": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/grindstone": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"stonecutter": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/stonecutter": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"bell": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -387,7 +99,7 @@
 				}
 			}
 		},
-		"scaffolding": {
+		"blast_furnace": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -396,14 +108,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/redstone/scaffolding": true
+								"aia:collection/redstone/blast_furnace": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"redstone_torch": {
+		"bookshelf": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -412,14 +124,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/redstone/redstone_torch": true
+								"aia:collection/redstone/bookshelf": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"repeater": {
+		"brewing_stand": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -428,7 +140,103 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/redstone/repeater": true
+								"aia:collection/redstone/brewing_stand": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cartography_table": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/cartography_table": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"cauldron": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/cauldron": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"chest": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/chest": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"chest_minecart": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/chest_minecart": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"chipped_anvil": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/chipped_anvil": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"chiseled_bookshelf": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/chiseled_bookshelf": true
 							}
 						}
 					}
@@ -451,7 +259,7 @@
 				}
 			}
 		},
-		"lever": {
+		"composter": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -460,14 +268,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/redstone/lever": true
+								"aia:collection/redstone/composter": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"tripwire_hook": {
+		"crafter": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -476,7 +284,39 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/redstone/tripwire_hook": true
+								"aia:collection/redstone/crafter": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"crafting_table": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/crafting_table": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"damaged_anvil": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/damaged_anvil": true
 							}
 						}
 					}
@@ -499,7 +339,7 @@
 				}
 			}
 		},
-		"light_weighted_pressure_plate": {
+		"detector_rail": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -508,167 +348,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/redstone/light_weighted_pressure_plate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"heavy_weighted_pressure_plate": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/heavy_weighted_pressure_plate": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"iron_door": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/iron_door": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"iron_trapdoor": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/iron_trapdoor": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"redstone_lamp": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/redstone_lamp": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"target": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/target": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"observer": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/observer": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"piston": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/piston": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"sticky_piston": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/sticky_piston": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"note_block": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/note_block": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"jukebox": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/jukebox": true
+								"aia:collection/redstone/detector_rail": true
 							}
 						}
 					}
@@ -707,7 +387,7 @@
 				}
 			}
 		},
-		"crafter": {
+		"enchanting_table": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -716,14 +396,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/redstone/crafter": true
+								"aia:collection/redstone/enchanting_table": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"chest": {
+		"fletching_table": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -732,14 +412,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/redstone/chest": true
+								"aia:collection/redstone/fletching_table": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"trapped_chest": {
+		"furnace": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -748,71 +428,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/redstone/trapped_chest": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"hopper": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/hopper": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"tnt": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/tnt": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"minecart": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/minecart": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"chest_minecart": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/redstone/chest_minecart": true
+								"aia:collection/redstone/furnace": true
 							}
 						}
 					}
@@ -835,6 +451,54 @@
 				}
 			}
 		},
+		"grindstone": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/grindstone": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"heavy_weighted_pressure_plate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/heavy_weighted_pressure_plate": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"hopper": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/hopper": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"hopper_minecart": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -851,7 +515,7 @@
 				}
 			}
 		},
-		"tnt_minecart": {
+		"iron_door": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -860,14 +524,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/redstone/tnt_minecart": true
+								"aia:collection/redstone/iron_door": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"rail": {
+		"iron_trapdoor": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -876,14 +540,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/redstone/rail": true
+								"aia:collection/redstone/iron_trapdoor": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"activator_rail": {
+		"jukebox": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -892,14 +556,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/redstone/activator_rail": true
+								"aia:collection/redstone/jukebox": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"detector_rail": {
+		"lectern": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -908,7 +572,135 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/redstone/detector_rail": true
+								"aia:collection/redstone/lectern": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lever": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/lever": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"light_weighted_pressure_plate": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/light_weighted_pressure_plate": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"lodestone": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/lodestone": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"loom": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/loom": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"minecart": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/minecart": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"note_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/note_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"observer": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/observer": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"piston": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/piston": true
 							}
 						}
 					}
@@ -931,7 +723,7 @@
 				}
 			}
 		},
-		"armor_stand": {
+		"rail": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -940,7 +732,215 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/redstone/armor_stand": true
+								"aia:collection/redstone/rail": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"redstone_lamp": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/redstone_lamp": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"redstone_torch": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/redstone_torch": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"repeater": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/repeater": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"scaffolding": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/scaffolding": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"smithing_table": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/smithing_table": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"smoker": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/smoker": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sticky_piston": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/sticky_piston": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"stonecutter": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/stonecutter": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"target": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/target": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"tnt": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/tnt": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"tnt_minecart": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/tnt_minecart": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"trapped_chest": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/trapped_chest": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"tripwire_hook": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/redstone/tripwire_hook": true
 							}
 						}
 					}

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "sea_pickle"
+			"id": "minecraft:sea_pickle"
 		},
 		"title": {
 			"text": "Sea Pickle",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"sea_pickle"
+							"minecraft:sea_pickle"
 						],
 						"count": {
 							"min": 1

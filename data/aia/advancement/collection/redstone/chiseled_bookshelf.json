@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "chiseled_bookshelf"
+			"id": "minecraft:chiseled_bookshelf"
 		},
 		"title": {
 			"text": "Chiseled Bookshelf",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"chiseled_bookshelf"
+							"minecraft:chiseled_bookshelf"
 						],
 						"count": {
 							"min": 1

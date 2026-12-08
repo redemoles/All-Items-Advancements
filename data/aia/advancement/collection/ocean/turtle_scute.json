@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "turtle_scute"
+			"id": "minecraft:turtle_scute"
 		},
 		"title": {
 			"text": "Turtle Scute",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"turtle_scute"
+							"minecraft:turtle_scute"
 						],
 						"count": {
 							"min": 1

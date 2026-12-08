@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "diorite_wall"
+			"id": "minecraft:diorite_wall"
 		},
 		"title": {
 			"text": "Diorite Wall",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"diorite_wall"
+							"minecraft:diorite_wall"
 						],
 						"count": {
 							"min": 1

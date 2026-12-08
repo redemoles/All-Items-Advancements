@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "lime_stained_glass"
+			"id": "minecraft:lime_stained_glass"
 		},
 		"title": {
 			"text": "Lime Stained Glass",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"lime_stained_glass"
+							"minecraft:lime_stained_glass"
 						],
 						"count": {
 							"min": 1

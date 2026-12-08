@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "oak_shelf"
+			"id": "minecraft:oak_shelf"
 		},
 		"title": {
 			"text": "Oak Shelf",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"oak_shelf"
+							"minecraft:oak_shelf"
 						],
 						"count": {
 							"min": 1

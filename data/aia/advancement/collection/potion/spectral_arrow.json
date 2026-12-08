@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "spectral_arrow"
+			"id": "minecraft:spectral_arrow"
 		},
 		"title": {
 			"text": "Spectral Arrow",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"spectral_arrow"
+							"minecraft:spectral_arrow"
 						],
 						"count": {
 							"min": 1

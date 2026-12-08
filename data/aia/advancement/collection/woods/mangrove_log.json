@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "mangrove_log"
+			"id": "minecraft:mangrove_log"
 		},
 		"title": {
 			"text": "Mangrove Log",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"mangrove_log"
+							"minecraft:mangrove_log"
 						],
 						"count": {
 							"min": 1

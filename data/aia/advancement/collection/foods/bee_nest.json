@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "bee_nest"
+			"id": "minecraft:bee_nest"
 		},
 		"title": {
 			"text": "Bee Nest",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"bee_nest"
+							"minecraft:bee_nest"
 						],
 						"count": {
 							"min": 1

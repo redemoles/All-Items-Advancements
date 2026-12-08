@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "green_stained_glass"
+			"id": "minecraft:green_stained_glass"
 		},
 		"title": {
 			"text": "Green Stained Glass",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"green_stained_glass"
+							"minecraft:green_stained_glass"
 						],
 						"count": {
 							"min": 1

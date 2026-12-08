@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "grindstone"
+			"id": "minecraft:grindstone"
 		},
 		"title": {
 			"text": "Grindstone",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"grindstone"
+							"minecraft:grindstone"
 						],
 						"count": {
 							"min": 1

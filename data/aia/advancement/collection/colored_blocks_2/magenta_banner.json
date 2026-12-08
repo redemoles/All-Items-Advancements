@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "magenta_banner"
+			"id": "minecraft:magenta_banner"
 		},
 		"title": {
 			"text": "Magenta Banner",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"magenta_banner"
+							"minecraft:magenta_banner"
 						],
 						"count": {
 							"min": 1

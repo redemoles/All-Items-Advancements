@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "peony"
+			"id": "minecraft:peony"
 		},
 		"title": {
 			"text": "Peony",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"peony"
+							"minecraft:peony"
 						],
 						"count": {
 							"min": 1

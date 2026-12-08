@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "salmon"
+			"id": "minecraft:salmon"
 		},
 		"title": {
 			"text": "Salmon",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"salmon"
+							"minecraft:salmon"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "baked_potato"
+			"id": "minecraft:baked_potato"
 		},
 		"title": {
 			"text": "Baked Potato",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"baked_potato"
+							"minecraft:baked_potato"
 						],
 						"count": {
 							"min": 1

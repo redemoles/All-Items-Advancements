@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "beetroot_soup"
+			"id": "minecraft:beetroot_soup"
 		},
 		"title": {
 			"text": "Beetroot Soup",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"beetroot_soup"
+							"minecraft:beetroot_soup"
 						],
 						"count": {
 							"min": 1

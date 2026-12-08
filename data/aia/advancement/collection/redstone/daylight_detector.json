@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "daylight_detector"
+			"id": "minecraft:daylight_detector"
 		},
 		"title": {
 			"text": "Daylight Detector",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"daylight_detector"
+							"minecraft:daylight_detector"
 						],
 						"count": {
 							"min": 1

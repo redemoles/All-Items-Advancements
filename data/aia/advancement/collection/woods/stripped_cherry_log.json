@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "stripped_cherry_log"
+			"id": "minecraft:stripped_cherry_log"
 		},
 		"title": {
 			"text": "Stripped Cherry Log",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"stripped_cherry_log"
+							"minecraft:stripped_cherry_log"
 						],
 						"count": {
 							"min": 1

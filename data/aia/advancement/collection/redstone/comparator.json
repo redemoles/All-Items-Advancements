@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "comparator"
+			"id": "minecraft:comparator"
 		},
 		"title": {
 			"text": "Comparator",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"comparator"
+							"minecraft:comparator"
 						],
 						"count": {
 							"min": 1

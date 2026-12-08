@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "mangrove_slab"
+			"id": "minecraft:mangrove_slab"
 		},
 		"title": {
 			"text": "Mangrove Slab",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"mangrove_slab"
+							"minecraft:mangrove_slab"
 						],
 						"count": {
 							"min": 1

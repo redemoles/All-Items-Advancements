@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "shears"
+			"id": "minecraft:shears"
 		},
 		"title": {
 			"text": "Shears",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"shears"
-						]
+							"minecraft:shears"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "yellow_banner"
+			"id": "minecraft:yellow_banner"
 		},
 		"title": {
 			"text": "Yellow Banner",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"yellow_banner"
+							"minecraft:yellow_banner"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pink_carpet"
+			"id": "minecraft:pink_carpet"
 		},
 		"title": {
 			"text": "Pink Carpet",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pink_carpet"
+							"minecraft:pink_carpet"
 						],
 						"count": {
 							"min": 1

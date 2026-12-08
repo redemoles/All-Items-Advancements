@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pale_oak_button"
+			"id": "minecraft:pale_oak_button"
 		},
 		"title": {
 			"text": "Pale Oak Button",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pale_oak_button"
+							"minecraft:pale_oak_button"
 						],
 						"count": {
 							"min": 1

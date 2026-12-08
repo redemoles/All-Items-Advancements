@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "trial_key"
+			"id": "minecraft:trial_key"
 		},
 		"title": {
 			"text": "Trial Key",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"trial_key"
+							"minecraft:trial_key"
 						],
 						"count": {
 							"min": 1

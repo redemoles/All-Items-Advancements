@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cobblestone_stairs"
+			"id": "minecraft:cobblestone_stairs"
 		},
 		"title": {
 			"text": "Cobblestone Stairs",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cobblestone_stairs"
+							"minecraft:cobblestone_stairs"
 						],
 						"count": {
 							"min": 1

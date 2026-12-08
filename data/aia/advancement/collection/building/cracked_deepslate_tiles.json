@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cracked_deepslate_tiles"
+			"id": "minecraft:cracked_deepslate_tiles"
 		},
 		"title": {
 			"text": "Cracked Deepslate Tiles",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cracked_deepslate_tiles"
+							"minecraft:cracked_deepslate_tiles"
 						],
 						"count": {
 							"min": 1
@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:collection/building/chiseled_deepslate",
+	"parent": "aia:collection/building/cracked_deepslate_bricks",
 	"rewards": {
 		"function": "aia:advancement/item/cracked_deepslate_tiles"
 	}

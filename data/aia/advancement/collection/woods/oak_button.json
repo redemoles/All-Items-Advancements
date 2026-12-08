@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "oak_button"
+			"id": "minecraft:oak_button"
 		},
 		"title": {
 			"text": "Oak Button",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"oak_button"
+							"minecraft:oak_button"
 						],
 						"count": {
 							"min": 1

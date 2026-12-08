@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "firefly_bush"
+			"id": "minecraft:firefly_bush"
 		},
 		"title": {
 			"text": "Firefly Bush",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"firefly_bush"
+							"minecraft:firefly_bush"
 						],
 						"count": {
 							"min": 1

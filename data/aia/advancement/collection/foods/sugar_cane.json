@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "sugar_cane"
+			"id": "minecraft:sugar_cane"
 		},
 		"title": {
 			"text": "Sugar Cane",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"sugar_cane"
+							"minecraft:sugar_cane"
 						],
 						"count": {
 							"min": 1

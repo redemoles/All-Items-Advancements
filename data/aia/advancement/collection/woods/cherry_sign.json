@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cherry_sign"
+			"id": "minecraft:cherry_sign"
 		},
 		"title": {
 			"text": "Cherry Sign",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cherry_sign"
+							"minecraft:cherry_sign"
 						],
 						"count": {
 							"min": 1

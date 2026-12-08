@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "rib_armor_trim_smithing_template"
+			"id": "minecraft:rib_armor_trim_smithing_template"
 		},
 		"title": {
 			"text": "Rib Armor Trim Smithing Template",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"rib_armor_trim_smithing_template"
+							"minecraft:rib_armor_trim_smithing_template"
 						],
 						"count": {
 							"min": 1

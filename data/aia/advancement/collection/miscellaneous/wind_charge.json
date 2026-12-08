@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "wind_charge"
+			"id": "minecraft:wind_charge"
 		},
 		"title": {
 			"text": "Wind Charge",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"wind_charge"
+							"minecraft:wind_charge"
 						],
 						"count": {
 							"min": 1

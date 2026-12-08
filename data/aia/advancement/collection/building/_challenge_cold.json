@@ -1,0 +1,310 @@
+{
+	"display": {
+		"icon": {
+			"id": "minecraft:snow_block"
+		},
+		"title": {
+			"text": "Cold Blocks",
+			"color": "#3FE7FF"
+		},
+		"description": {
+			"text": "",
+			"color": "#FFFFFF"
+		},
+		"frame": "challenge",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
+	},
+	"criteria": {
+		"blue_ice": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/blue_ice": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"brittle_ice": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/brittle_ice": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"chiseled_packed_ice": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/chiseled_packed_ice": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"ice": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/ice": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"ice_crystal": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/ice_crystal": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"icicle": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/icicle": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"packed_ice": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/packed_ice": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"packed_ice_brick_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/packed_ice_brick_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"packed_ice_brick_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/packed_ice_brick_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"packed_ice_brick_wall": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/packed_ice_brick_wall": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"packed_ice_bricks": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/packed_ice_bricks": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"snow": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/snow": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"snow_block": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/snow_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"snowball": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/snowball": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"snow_brick_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/snow_brick_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"snow_brick_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/snow_brick_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"snow_brick_wall": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/snow_brick_wall": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"snow_bricks": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/snow_bricks": true
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"parent": "aia:collection/_root_09_building"
+}

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "lime_concrete"
+			"id": "minecraft:lime_concrete"
 		},
 		"title": {
 			"text": "Lime Concrete",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"lime_concrete"
+							"minecraft:lime_concrete"
 						],
 						"count": {
 							"min": 1

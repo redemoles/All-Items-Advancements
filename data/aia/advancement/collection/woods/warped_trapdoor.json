@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "warped_trapdoor"
+			"id": "minecraft:warped_trapdoor"
 		},
 		"title": {
 			"text": "Warped Trapdoor",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"warped_trapdoor"
+							"minecraft:warped_trapdoor"
 						],
 						"count": {
 							"min": 1

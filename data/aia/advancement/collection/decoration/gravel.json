@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "gravel"
+			"id": "minecraft:gravel"
 		},
 		"title": {
 			"text": "Gravel",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"gravel"
+							"minecraft:gravel"
 						],
 						"count": {
 							"min": 1

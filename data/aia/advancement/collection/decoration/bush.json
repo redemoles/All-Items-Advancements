@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "bush"
+			"id": "minecraft:bush"
 		},
 		"title": {
 			"text": "Bush",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"bush"
+							"minecraft:bush"
 						],
 						"count": {
 							"min": 1

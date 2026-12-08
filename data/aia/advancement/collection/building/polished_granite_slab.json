@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "polished_granite_slab"
+			"id": "minecraft:polished_granite_slab"
 		},
 		"title": {
 			"text": "Polished Granite Slab",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"polished_granite_slab"
+							"minecraft:polished_granite_slab"
 						],
 						"count": {
 							"min": 1

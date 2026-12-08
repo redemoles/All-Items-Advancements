@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "fermented_spider_eye"
+			"id": "minecraft:fermented_spider_eye"
 		},
 		"title": {
 			"text": "Fermented Spider Eye",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"fermented_spider_eye"
+							"minecraft:fermented_spider_eye"
 						],
 						"count": {
 							"min": 1

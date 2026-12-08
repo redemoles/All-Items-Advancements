@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "experience_bottle"
+			"id": "minecraft:experience_bottle"
 		},
 		"title": {
 			"text": "Experience Bottle",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"experience_bottle"
+							"minecraft:experience_bottle"
 						],
 						"count": {
 							"min": 1
@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:collection/miscellaneous/echo_shard",
+	"parent": "aia:collection/miscellaneous/heavy_core",
 	"rewards": {
 		"function": "aia:advancement/item/experience_bottle"
 	}

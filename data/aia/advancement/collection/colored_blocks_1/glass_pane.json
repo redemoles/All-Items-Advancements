@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "glass_pane"
+			"id": "minecraft:glass_pane"
 		},
 		"title": {
 			"text": "Glass Pane",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"glass_pane"
+							"minecraft:glass_pane"
 						],
 						"count": {
 							"min": 1

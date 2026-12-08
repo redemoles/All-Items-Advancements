@@ -1,7 +1,7 @@
 
 #> aia:advancement/new_adv/score
 #
-# @within			aia:advancement/new_adv/root
+# @within			aia:advancement/new_adv/main
 #
 #
 # @description		Exécuté lorsqu'un joueur réalise un item

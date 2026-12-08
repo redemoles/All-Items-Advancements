@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pale_oak_sapling"
+			"id": "minecraft:pale_oak_sapling"
 		},
 		"title": {
 			"text": "Pale Oak Sapling",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pale_oak_sapling"
+							"minecraft:pale_oak_sapling"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cyan_concrete_powder"
+			"id": "minecraft:cyan_concrete_powder"
 		},
 		"title": {
 			"text": "Cyan Concrete Powder",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cyan_concrete_powder"
+							"minecraft:cyan_concrete_powder"
 						],
 						"count": {
 							"min": 1

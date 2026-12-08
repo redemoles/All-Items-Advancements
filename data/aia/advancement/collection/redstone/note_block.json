@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "note_block"
+			"id": "minecraft:note_block"
 		},
 		"title": {
 			"text": "Note Block",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"note_block"
+							"minecraft:note_block"
 						],
 						"count": {
 							"min": 1

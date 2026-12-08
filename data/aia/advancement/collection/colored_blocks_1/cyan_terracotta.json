@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cyan_terracotta"
+			"id": "minecraft:cyan_terracotta"
 		},
 		"title": {
 			"text": "Cyan Terracotta",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cyan_terracotta"
+							"minecraft:cyan_terracotta"
 						],
 						"count": {
 							"min": 1

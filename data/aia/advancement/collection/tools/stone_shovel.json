@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "stone_shovel"
+			"id": "minecraft:stone_shovel"
 		},
 		"title": {
 			"text": "Stone Shovel",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"stone_shovel"
-						]
+							"minecraft:stone_shovel"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

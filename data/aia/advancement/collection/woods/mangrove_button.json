@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "mangrove_button"
+			"id": "minecraft:mangrove_button"
 		},
 		"title": {
 			"text": "Mangrove Button",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"mangrove_button"
+							"minecraft:mangrove_button"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pale_oak_sign"
+			"id": "minecraft:pale_oak_sign"
 		},
 		"title": {
 			"text": "Pale Oak Sign",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pale_oak_sign"
+							"minecraft:pale_oak_sign"
 						],
 						"count": {
 							"min": 1

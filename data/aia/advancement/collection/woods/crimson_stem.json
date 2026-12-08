@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "crimson_stem"
+			"id": "minecraft:crimson_stem"
 		},
 		"title": {
 			"text": "Crimson Stem",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"crimson_stem"
+							"minecraft:crimson_stem"
 						],
 						"count": {
 							"min": 1

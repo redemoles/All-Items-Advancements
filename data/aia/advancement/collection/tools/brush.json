@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "brush"
+			"id": "minecraft:brush"
 		},
 		"title": {
 			"text": "Brush",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"brush"
-						]
+							"minecraft:brush"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

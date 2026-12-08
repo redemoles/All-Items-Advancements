@@ -1,7 +1,7 @@
 
 #> aia:advancement/new_adv/cancel
 #
-# @within			aia:advancement/new_adv/root
+# @within			aia:advancement/new_adv/main
 #
 # 
 # @description		Annule l'item obtenu

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "dark_prismarine"
+			"id": "minecraft:dark_prismarine"
 		},
 		"title": {
 			"text": "Dark Prismarine",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"dark_prismarine"
+							"minecraft:dark_prismarine"
 						],
 						"count": {
 							"min": 1

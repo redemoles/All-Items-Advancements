@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "piglin_head"
+			"id": "minecraft:piglin_head"
 		},
 		"title": {
 			"text": "Piglin Head",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"piglin_head"
+							"minecraft:piglin_head"
 						],
 						"count": {
 							"min": 1

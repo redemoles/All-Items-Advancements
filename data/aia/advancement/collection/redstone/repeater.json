@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "repeater"
+			"id": "minecraft:repeater"
 		},
 		"title": {
 			"text": "Repeater",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"repeater"
+							"minecraft:repeater"
 						],
 						"count": {
 							"min": 1

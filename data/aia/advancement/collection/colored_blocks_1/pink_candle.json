@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pink_candle"
+			"id": "minecraft:pink_candle"
 		},
 		"title": {
 			"text": "Pink Candle",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pink_candle"
+							"minecraft:pink_candle"
 						],
 						"count": {
 							"min": 1

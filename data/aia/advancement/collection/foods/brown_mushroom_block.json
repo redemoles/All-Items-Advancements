@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "brown_mushroom_block"
+			"id": "minecraft:brown_mushroom_block"
 		},
 		"title": {
 			"text": "Brown Mushroom Block",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"brown_mushroom_block"
+							"minecraft:brown_mushroom_block"
 						],
 						"count": {
 							"min": 1

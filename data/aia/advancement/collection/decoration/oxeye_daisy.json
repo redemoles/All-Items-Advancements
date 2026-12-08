@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "oxeye_daisy"
+			"id": "minecraft:oxeye_daisy"
 		},
 		"title": {
 			"text": "Oxeye Daisy",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"oxeye_daisy"
+							"minecraft:oxeye_daisy"
 						],
 						"count": {
 							"min": 1

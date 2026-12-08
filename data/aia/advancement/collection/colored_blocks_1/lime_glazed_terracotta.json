@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "lime_glazed_terracotta"
+			"id": "minecraft:lime_glazed_terracotta"
 		},
 		"title": {
 			"text": "Lime Glazed Terracotta",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"lime_glazed_terracotta"
+							"minecraft:lime_glazed_terracotta"
 						],
 						"count": {
 							"min": 1

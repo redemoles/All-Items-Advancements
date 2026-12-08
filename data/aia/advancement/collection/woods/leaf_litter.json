@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "leaf_litter"
+			"id": "minecraft:leaf_litter"
 		},
 		"title": {
 			"text": "Leaf Litter",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"leaf_litter"
+							"minecraft:leaf_litter"
 						],
 						"count": {
 							"min": 1

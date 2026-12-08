@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "bolt_armor_trim_smithing_template"
+			"id": "minecraft:bolt_armor_trim_smithing_template"
 		},
 		"title": {
 			"text": "Bolt Armor Trim Smithing Template",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"bolt_armor_trim_smithing_template"
+							"minecraft:bolt_armor_trim_smithing_template"
 						],
 						"count": {
 							"min": 1

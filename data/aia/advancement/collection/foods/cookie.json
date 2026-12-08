@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cookie"
+			"id": "minecraft:cookie"
 		},
 		"title": {
 			"text": "Cookie",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cookie"
+							"minecraft:cookie"
 						],
 						"count": {
 							"min": 1

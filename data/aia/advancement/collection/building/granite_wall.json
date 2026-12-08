@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "granite_wall"
+			"id": "minecraft:granite_wall"
 		},
 		"title": {
 			"text": "Granite Wall",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"granite_wall"
+							"minecraft:granite_wall"
 						],
 						"count": {
 							"min": 1

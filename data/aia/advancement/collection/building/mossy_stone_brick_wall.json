@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "mossy_stone_brick_wall"
+			"id": "minecraft:mossy_stone_brick_wall"
 		},
 		"title": {
 			"text": "Mossy Stone Brick Wall",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"mossy_stone_brick_wall"
+							"minecraft:mossy_stone_brick_wall"
 						],
 						"count": {
 							"min": 1

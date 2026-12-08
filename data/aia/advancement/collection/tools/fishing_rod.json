@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "fishing_rod"
+			"id": "minecraft:fishing_rod"
 		},
 		"title": {
 			"text": "Fishing Rod",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"fishing_rod"
-						]
+							"minecraft:fishing_rod"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

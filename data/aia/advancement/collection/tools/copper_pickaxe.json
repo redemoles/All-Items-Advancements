@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "copper_pickaxe"
+			"id": "minecraft:copper_pickaxe"
 		},
 		"title": {
 			"text": "Copper Pickaxe",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"copper_pickaxe"
-						]
+							"minecraft:copper_pickaxe"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

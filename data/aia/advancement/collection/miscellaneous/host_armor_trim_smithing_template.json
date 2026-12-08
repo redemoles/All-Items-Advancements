@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "host_armor_trim_smithing_template"
+			"id": "minecraft:host_armor_trim_smithing_template"
 		},
 		"title": {
 			"text": "Host Armor Trim Smithing Template",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"host_armor_trim_smithing_template"
+							"minecraft:host_armor_trim_smithing_template"
 						],
 						"count": {
 							"min": 1

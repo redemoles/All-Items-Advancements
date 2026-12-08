@@ -1,10 +1,10 @@
 {
 	"display": {
 		"icon": {
-			"id": "netherite_upgrade_smithing_template"
+			"id": "minecraft:netherite_upgrade_smithing_template"
 		},
 		"title": {
-			"text": "Smithing Templates",
+			"text": "Smithing Template",
 			"color": "#3FE7FF"
 		},
 		"description": {

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "ominous_trial_key"
+			"id": "minecraft:ominous_trial_key"
 		},
 		"title": {
 			"text": "Ominous Trial Key",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"ominous_trial_key"
+							"minecraft:ominous_trial_key"
 						],
 						"count": {
 							"min": 1

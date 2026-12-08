@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "jungle_planks"
+			"id": "minecraft:jungle_planks"
 		},
 		"title": {
 			"text": "Jungle Planks",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"jungle_planks"
+							"minecraft:jungle_planks"
 						],
 						"count": {
 							"min": 1

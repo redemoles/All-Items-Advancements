@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "music_disc_otherside"
+			"id": "minecraft:music_disc_otherside"
 		},
 		"title": {
 			"text": "Music Disc Otherside",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"music_disc_otherside"
+							"minecraft:music_disc_otherside"
 						],
 						"count": {
 							"min": 1

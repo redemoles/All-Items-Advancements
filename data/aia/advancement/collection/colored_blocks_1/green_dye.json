@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "green_dye"
+			"id": "minecraft:green_dye"
 		},
 		"title": {
 			"text": "Green Dye",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"green_dye"
+							"minecraft:green_dye"
 						],
 						"count": {
 							"min": 1

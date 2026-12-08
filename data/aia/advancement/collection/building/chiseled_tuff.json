@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "chiseled_tuff"
+			"id": "minecraft:chiseled_tuff"
 		},
 		"title": {
 			"text": "Chiseled Tuff",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"chiseled_tuff"
+							"minecraft:chiseled_tuff"
 						],
 						"count": {
 							"min": 1
@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:collection/building/polished_tuff_wall",
+	"parent": "aia:collection/building/tuff_brick_wall",
 	"rewards": {
 		"function": "aia:advancement/item/chiseled_tuff"
 	}

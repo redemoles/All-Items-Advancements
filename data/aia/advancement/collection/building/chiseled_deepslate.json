@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "chiseled_deepslate"
+			"id": "minecraft:chiseled_deepslate"
 		},
 		"title": {
 			"text": "Chiseled Deepslate",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"chiseled_deepslate"
+							"minecraft:chiseled_deepslate"
 						],
 						"count": {
 							"min": 1
@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:collection/building/deepslate_tile_wall",
+	"parent": "aia:collection/building/deepslate",
 	"rewards": {
 		"function": "aia:advancement/item/chiseled_deepslate"
 	}

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "golden_boots"
+			"id": "minecraft:golden_boots"
 		},
 		"title": {
 			"text": "Golden Boots",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"golden_boots"
-						]
+							"minecraft:golden_boots"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

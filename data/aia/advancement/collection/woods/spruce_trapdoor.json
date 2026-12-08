@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "spruce_trapdoor"
+			"id": "minecraft:spruce_trapdoor"
 		},
 		"title": {
 			"text": "Spruce Trapdoor",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"spruce_trapdoor"
+							"minecraft:spruce_trapdoor"
 						],
 						"count": {
 							"min": 1

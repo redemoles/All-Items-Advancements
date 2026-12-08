@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cod"
+			"id": "minecraft:cod"
 		},
 		"title": {
 			"text": "Cod",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cod"
+							"minecraft:cod"
 						],
 						"count": {
 							"min": 1

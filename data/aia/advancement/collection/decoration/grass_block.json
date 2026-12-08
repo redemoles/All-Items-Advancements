@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "grass_block"
+			"id": "minecraft:grass_block"
 		},
 		"title": {
 			"text": "Grass Block",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"grass_block"
-						]
+							"minecraft:grass_block"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

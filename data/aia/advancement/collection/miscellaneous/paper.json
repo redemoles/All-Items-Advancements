@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "paper"
+			"id": "minecraft:paper"
 		},
 		"title": {
 			"text": "Paper",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"paper"
+							"minecraft:paper"
 						],
 						"count": {
 							"min": 1

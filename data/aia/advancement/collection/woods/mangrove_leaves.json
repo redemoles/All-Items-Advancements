@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "mangrove_leaves"
+			"id": "minecraft:mangrove_leaves"
 		},
 		"title": {
 			"text": "Mangrove Leaves",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"mangrove_leaves"
+							"minecraft:mangrove_leaves"
 						],
 						"count": {
 							"min": 1

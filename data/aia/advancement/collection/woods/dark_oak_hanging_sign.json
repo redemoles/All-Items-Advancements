@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "dark_oak_hanging_sign"
+			"id": "minecraft:dark_oak_hanging_sign"
 		},
 		"title": {
 			"text": "Dark Oak Hanging Sign",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"dark_oak_hanging_sign"
+							"minecraft:dark_oak_hanging_sign"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "glow_ink_sac"
+			"id": "minecraft:glow_ink_sac"
 		},
 		"title": {
 			"text": "Glow Ink Sac",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"glow_ink_sac"
+							"minecraft:glow_ink_sac"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "diamond_pickaxe"
+			"id": "minecraft:diamond_pickaxe"
 		},
 		"title": {
 			"text": "Enchantments for Mining",
@@ -9,14 +9,13 @@
 		},
 		"description": {
 			"text": "",
-			"color": "#ffffff"
+			"color": "#FFFFFF"
 		},
 		"frame": "challenge",
 		"show_toast": false,
 		"announce_to_chat": false,
 		"hidden": false
 	},
-	"parent": "aia:collection/_root_12_enchantments",
 	"criteria": {
 		"efficiency_1": {
 			"trigger": "minecraft:location",
@@ -162,5 +161,6 @@
 				}
 			}
 		}
-	}
+	},
+	"parent": "aia:collection/_root_12_enchantments"
 }

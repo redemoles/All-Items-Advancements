@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "birch_button"
+			"id": "minecraft:birch_button"
 		},
 		"title": {
 			"text": "Birch Button",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"birch_button"
+							"minecraft:birch_button"
 						],
 						"count": {
 							"min": 1

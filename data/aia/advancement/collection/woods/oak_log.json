@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "oak_log"
+			"id": "minecraft:oak_log"
 		},
 		"title": {
 			"text": "Oak Log",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"oak_log"
+							"minecraft:oak_log"
 						],
 						"count": {
 							"min": 1

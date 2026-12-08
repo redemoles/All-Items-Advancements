@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "lead"
+			"id": "minecraft:lead"
 		},
 		"title": {
 			"text": "Lead",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"lead"
+							"minecraft:lead"
 						],
 						"count": {
 							"min": 1
@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:collection/miscellaneous/slime_block",
+	"parent": "aia:collection/miscellaneous/string",
 	"rewards": {
 		"function": "aia:advancement/item/lead"
 	}

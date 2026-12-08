@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "activator_rail"
+			"id": "minecraft:activator_rail"
 		},
 		"title": {
 			"text": "Activator Rail",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"activator_rail"
+							"minecraft:activator_rail"
 						],
 						"count": {
 							"min": 1

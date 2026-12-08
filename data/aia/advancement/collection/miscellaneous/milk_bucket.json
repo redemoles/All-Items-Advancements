@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "milk_bucket"
+			"id": "minecraft:milk_bucket"
 		},
 		"title": {
 			"text": "Milk Bucket",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"milk_bucket"
+							"minecraft:milk_bucket"
 						],
 						"count": {
 							"min": 1

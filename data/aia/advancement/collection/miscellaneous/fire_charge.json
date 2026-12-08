@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "fire_charge"
+			"id": "minecraft:fire_charge"
 		},
 		"title": {
 			"text": "Fire Charge",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"fire_charge"
+							"minecraft:fire_charge"
 						],
 						"count": {
 							"min": 1

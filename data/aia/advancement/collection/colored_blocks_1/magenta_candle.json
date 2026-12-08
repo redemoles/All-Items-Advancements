@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "magenta_candle"
+			"id": "minecraft:magenta_candle"
 		},
 		"title": {
 			"text": "Magenta Candle",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"magenta_candle"
+							"minecraft:magenta_candle"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "leather_horse_armor"
+			"id": "minecraft:leather_horse_armor"
 		},
 		"title": {
 			"text": "Leather Horse Armor",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"leather_horse_armor"
-						]
+							"minecraft:leather_horse_armor"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

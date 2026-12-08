@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "purple_concrete"
+			"id": "minecraft:purple_concrete"
 		},
 		"title": {
 			"text": "Purple Concrete",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"purple_concrete"
+							"minecraft:purple_concrete"
 						],
 						"count": {
 							"min": 1

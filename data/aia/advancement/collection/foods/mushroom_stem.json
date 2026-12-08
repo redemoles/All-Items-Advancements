@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "mushroom_stem"
+			"id": "minecraft:mushroom_stem"
 		},
 		"title": {
 			"text": "Mushroom Stem",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"mushroom_stem"
+							"minecraft:mushroom_stem"
 						],
 						"count": {
 							"min": 1

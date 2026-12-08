@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "lime_banner"
+			"id": "minecraft:lime_banner"
 		},
 		"title": {
 			"text": "Lime Banner",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"lime_banner"
+							"minecraft:lime_banner"
 						],
 						"count": {
 							"min": 1

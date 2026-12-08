@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "iron_bars"
+			"id": "minecraft:iron_bars"
 		},
 		"title": {
 			"text": "Iron Bars",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"iron_bars"
+							"minecraft:iron_bars"
 						],
 						"count": {
 							"min": 1

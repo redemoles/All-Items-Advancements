@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "tinted_glass"
+			"id": "minecraft:tinted_glass"
 		},
 		"title": {
 			"text": "Tinted Glass",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"tinted_glass"
+							"minecraft:tinted_glass"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "orange_bundle"
+			"id": "minecraft:orange_bundle"
 		},
 		"title": {
 			"text": "Orange Bundle",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"orange_bundle"
+							"minecraft:orange_bundle"
 						],
 						"count": {
 							"min": 1

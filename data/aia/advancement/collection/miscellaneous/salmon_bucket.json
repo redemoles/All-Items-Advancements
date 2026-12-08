@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "salmon_bucket"
+			"id": "minecraft:salmon_bucket"
 		},
 		"title": {
 			"text": "Salmon Bucket",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"salmon_bucket"
+							"minecraft:salmon_bucket"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cooked_rabbit"
+			"id": "minecraft:cooked_rabbit"
 		},
 		"title": {
 			"text": "Cooked Rabbit",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cooked_rabbit"
+							"minecraft:cooked_rabbit"
 						],
 						"count": {
 							"min": 1

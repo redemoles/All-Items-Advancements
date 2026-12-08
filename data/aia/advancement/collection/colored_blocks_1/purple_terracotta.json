@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "purple_terracotta"
+			"id": "minecraft:purple_terracotta"
 		},
 		"title": {
 			"text": "Purple Terracotta",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"purple_terracotta"
+							"minecraft:purple_terracotta"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "honey_bottle"
+			"id": "minecraft:honey_bottle"
 		},
 		"title": {
 			"text": "Honey Bottle",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"honey_bottle"
+							"minecraft:honey_bottle"
 						],
 						"count": {
 							"min": 1

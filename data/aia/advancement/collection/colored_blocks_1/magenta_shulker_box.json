@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "magenta_shulker_box"
+			"id": "minecraft:magenta_shulker_box"
 		},
 		"title": {
 			"text": "Magenta Shulker Box",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"magenta_shulker_box"
+							"minecraft:magenta_shulker_box"
 						],
 						"count": {
 							"min": 1

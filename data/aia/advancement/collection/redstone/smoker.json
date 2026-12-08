@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "smoker"
+			"id": "minecraft:smoker"
 		},
 		"title": {
 			"text": "Smoker",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"smoker"
+							"minecraft:smoker"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "warped_shelf"
+			"id": "minecraft:warped_shelf"
 		},
 		"title": {
 			"text": "Warped Shelf",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"warped_shelf"
+							"minecraft:warped_shelf"
 						],
 						"count": {
 							"min": 1

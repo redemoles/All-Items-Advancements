@@ -1,7 +1,7 @@
 
 #> aia:player/bed_used
 #
-# @within			advancements #mir:in_game/bed_used
+# @within			advancements #aia:in_game/bed_used
 #
 #
 # @description		Nouveau point de réapparition pour une équipe

@@ -1,4 +1,4 @@
 
-execute if score #event_progress aia.data.temp matches 1 run data modify storage aia:temp item set value {description:"", item_name:"Weathered Copper Chest", item_id:"weathered_copper_chest", collection_name:"Underground", collection_id:"caves"}
+execute if score #event_progress aia.data.temp matches 1 run data modify storage aia:temp item set value {description:"", item_name:"Weathered Copper Chest", item_id:"weathered_copper_chest", collection_name:"Underground", collection_id:"underground"}
 execute if score #event_progress aia.data.temp matches 1 run function #aia:advancement with storage aia:temp item
-execute unless score #event_progress aia.data.temp matches 1 run advancement revoke @s only aia:collection/caves/weathered_copper_chest
+execute unless score #event_progress aia.data.temp matches 1 run advancement revoke @s only aia:collection/underground/weathered_copper_chest

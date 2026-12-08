@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "breeze_rod"
+			"id": "minecraft:breeze_rod"
 		},
 		"title": {
 			"text": "Breeze Rod",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"breeze_rod"
+							"minecraft:breeze_rod"
 						],
 						"count": {
 							"min": 1
@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:collection/miscellaneous/phantom_membrane",
+	"parent": "aia:collection/miscellaneous/slime_block",
 	"rewards": {
 		"function": "aia:advancement/item/breeze_rod"
 	}

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "iron_chain"
+			"id": "minecraft:iron_chain"
 		},
 		"title": {
 			"text": "Iron Chain",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"iron_chain"
+							"minecraft:iron_chain"
 						],
 						"count": {
 							"min": 1

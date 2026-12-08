@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "chiseled_tuff_bricks"
+			"id": "minecraft:chiseled_tuff_bricks"
 		},
 		"title": {
 			"text": "Chiseled Tuff Bricks",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"chiseled_tuff_bricks"
+							"minecraft:chiseled_tuff_bricks"
 						],
 						"count": {
 							"min": 1

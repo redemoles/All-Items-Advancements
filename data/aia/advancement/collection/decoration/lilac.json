@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "lilac"
+			"id": "minecraft:lilac"
 		},
 		"title": {
 			"text": "Lilac",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"lilac"
+							"minecraft:lilac"
 						],
 						"count": {
 							"min": 1

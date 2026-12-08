@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "acacia_button"
+			"id": "minecraft:acacia_button"
 		},
 		"title": {
 			"text": "Acacia Button",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"acacia_button"
+							"minecraft:acacia_button"
 						],
 						"count": {
 							"min": 1

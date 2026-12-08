@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "muddy_mangrove_roots"
+			"id": "minecraft:muddy_mangrove_roots"
 		},
 		"title": {
 			"text": "Muddy Mangrove Roots",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"muddy_mangrove_roots"
+							"minecraft:muddy_mangrove_roots"
 						],
 						"count": {
 							"min": 1

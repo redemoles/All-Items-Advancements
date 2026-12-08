@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "stripped_acacia_log"
+			"id": "minecraft:stripped_acacia_log"
 		},
 		"title": {
 			"text": "Stripped Acacia Log",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"stripped_acacia_log"
+							"minecraft:stripped_acacia_log"
 						],
 						"count": {
 							"min": 1

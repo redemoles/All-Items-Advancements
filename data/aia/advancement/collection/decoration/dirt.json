@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "dirt"
+			"id": "minecraft:dirt"
 		},
 		"title": {
 			"text": "Dirt",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"dirt"
+							"minecraft:dirt"
 						],
 						"count": {
 							"min": 1

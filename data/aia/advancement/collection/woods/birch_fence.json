@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "birch_fence"
+			"id": "minecraft:birch_fence"
 		},
 		"title": {
 			"text": "Birch Fence",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"birch_fence"
+							"minecraft:birch_fence"
 						],
 						"count": {
 							"min": 1

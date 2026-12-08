@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "clay_ball"
+			"id": "minecraft:clay_ball"
 		},
 		"title": {
 			"text": "Clay Ball",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"clay_ball"
+							"minecraft:clay_ball"
 						],
 						"count": {
 							"min": 1

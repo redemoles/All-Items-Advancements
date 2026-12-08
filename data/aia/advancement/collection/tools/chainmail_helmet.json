@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "chainmail_helmet"
+			"id": "minecraft:chainmail_helmet"
 		},
 		"title": {
 			"text": "Chainmail Helmet",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"chainmail_helmet"
-						]
+							"minecraft:chainmail_helmet"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

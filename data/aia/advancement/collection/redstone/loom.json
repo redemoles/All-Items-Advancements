@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "loom"
+			"id": "minecraft:loom"
 		},
 		"title": {
 			"text": "Loom",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"loom"
+							"minecraft:loom"
 						],
 						"count": {
 							"min": 1

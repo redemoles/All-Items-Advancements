@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cyan_bundle"
+			"id": "minecraft:cyan_bundle"
 		},
 		"title": {
 			"text": "Cyan Bundle",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cyan_bundle"
+							"minecraft:cyan_bundle"
 						],
 						"count": {
 							"min": 1

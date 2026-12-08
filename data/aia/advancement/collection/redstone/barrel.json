@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "barrel"
+			"id": "minecraft:barrel"
 		},
 		"title": {
 			"text": "Barrel",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"barrel"
+							"minecraft:barrel"
 						],
 						"count": {
 							"min": 1

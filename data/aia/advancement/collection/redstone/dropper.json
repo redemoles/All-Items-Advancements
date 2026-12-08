@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "dropper"
+			"id": "minecraft:dropper"
 		},
 		"title": {
 			"text": "Dropper",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"dropper"
+							"minecraft:dropper"
 						],
 						"count": {
 							"min": 1

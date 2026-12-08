@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "orange_stained_glass_pane"
+			"id": "minecraft:orange_stained_glass_pane"
 		},
 		"title": {
 			"text": "Orange Stained Glass Pane",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"orange_stained_glass_pane"
+							"minecraft:orange_stained_glass_pane"
 						],
 						"count": {
 							"min": 1

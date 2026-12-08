@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "deepslate_bricks"
+			"id": "minecraft:deepslate_bricks"
 		},
 		"title": {
 			"text": "Deepslate Bricks",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"deepslate_bricks"
+							"minecraft:deepslate_bricks"
 						],
 						"count": {
 							"min": 1
@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:collection/building/cobbled_deepslate_wall",
+	"parent": "aia:collection/building/_challenge_deepslate",
 	"rewards": {
 		"function": "aia:advancement/item/deepslate_bricks"
 	}

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "mangrove_fence_gate"
+			"id": "minecraft:mangrove_fence_gate"
 		},
 		"title": {
 			"text": "Mangrove Fence Gate",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"mangrove_fence_gate"
+							"minecraft:mangrove_fence_gate"
 						],
 						"count": {
 							"min": 1

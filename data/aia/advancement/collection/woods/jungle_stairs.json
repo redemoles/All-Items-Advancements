@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "jungle_stairs"
+			"id": "minecraft:jungle_stairs"
 		},
 		"title": {
 			"text": "Jungle Stairs",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"jungle_stairs"
+							"minecraft:jungle_stairs"
 						],
 						"count": {
 							"min": 1

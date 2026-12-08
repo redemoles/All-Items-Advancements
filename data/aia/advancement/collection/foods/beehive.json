@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "beehive"
+			"id": "minecraft:beehive"
 		},
 		"title": {
 			"text": "Beehive",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"beehive"
+							"minecraft:beehive"
 						],
 						"count": {
 							"min": 1

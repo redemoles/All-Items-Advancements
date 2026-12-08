@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "bucket"
+			"id": "minecraft:bucket"
 		},
 		"title": {
 			"text": "Bucket",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"bucket"
+							"minecraft:bucket"
 						],
 						"count": {
 							"min": 1

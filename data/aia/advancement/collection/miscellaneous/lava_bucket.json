@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "lava_bucket"
+			"id": "minecraft:lava_bucket"
 		},
 		"title": {
 			"text": "Lava Bucket",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"lava_bucket"
+							"minecraft:lava_bucket"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "dandelion"
+			"id": "minecraft:dandelion"
 		},
 		"title": {
 			"text": "Dandelion",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"dandelion"
+							"minecraft:dandelion"
 						],
 						"count": {
 							"min": 1

@@ -1,47 +1,45 @@
 {
 	"display": {
-	  "icon": {
-		"id": "minecraft:potion"
-	  },
-	  "title": {
-		"text": "Thick Potion",
-		"color": "#FFFFFF"
-	  },
-	  "description": {
-		"text": "",
-		"color": "#FFFFFF"
-	  },
-	  "frame": "task",
-	  "show_toast": false,
-	  "announce_to_chat": false,
-	  "hidden": false
+		"icon": {
+			"id": "minecraft:potion"
+		},
+		"title": {
+			"text": "Thick Potion",
+			"color": "#FFFFFF"
+		},
+		"description": {
+			"text": "Thick",
+			"color": "#FFFFFF"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false
 	},
 	"criteria": {
-	  "requirement": {
-		"trigger": "minecraft:inventory_changed",
-		"conditions": {
-		  "items": [
-			{
-			  "items": [
-				"potion"
-			  ],
-			  "components": {
-				"minecraft:potion_contents": {
-				  "potion": "minecraft:thick"
-				}
-			  }
+		"requirement": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"items": [
+					{
+						"items": [
+							"minecraft:potion"
+						],
+						"components": {
+							"minecraft:potion_contents": {
+								"potion": "minecraft:thick"
+							}
+						},
+						"count": {
+							"min": 1
+						}
+					}
+				]
 			}
-		  ]
 		}
-	  }
 	},
 	"parent": "aia:collection/potion/_challenge_potion_thick",
-	"requirements": [
-	  [
-		"requirement"
-	  ]
-	],
 	"rewards": {
-	  "function": "aia:advancement/item/potion_empty_thick"
+		"function": "aia:advancement/item/potion_empty_thick"
 	}
-  }
+}

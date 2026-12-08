@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cherry_log"
+			"id": "minecraft:cherry_log"
 		},
 		"title": {
 			"text": "Cherry Log",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cherry_log"
+							"minecraft:cherry_log"
 						],
 						"count": {
 							"min": 1

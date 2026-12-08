@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "copper_hoe"
+			"id": "minecraft:copper_hoe"
 		},
 		"title": {
 			"text": "Copper Hoe",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"copper_hoe"
-						]
+							"minecraft:copper_hoe"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "bowl"
+			"id": "minecraft:bowl"
 		},
 		"title": {
 			"text": "Bowl",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"bowl"
+							"minecraft:bowl"
 						],
 						"count": {
 							"min": 1

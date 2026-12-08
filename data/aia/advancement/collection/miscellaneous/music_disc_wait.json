@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "music_disc_wait"
+			"id": "minecraft:music_disc_wait"
 		},
 		"title": {
 			"text": "Music Disc Wait",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"music_disc_wait"
+							"minecraft:music_disc_wait"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "golden_dandelion"
+			"id": "minecraft:golden_dandelion"
 		},
 		"title": {
 			"text": "Golden Dandelion",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"golden_dandelion"
+							"minecraft:golden_dandelion"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "nether_wart_block"
+			"id": "minecraft:nether_wart_block"
 		},
 		"title": {
 			"text": "Nether Wart Block",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"nether_wart_block"
+							"minecraft:nether_wart_block"
 						],
 						"count": {
 							"min": 1

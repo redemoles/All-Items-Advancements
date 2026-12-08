@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "target"
+			"id": "minecraft:target"
 		},
 		"title": {
 			"text": "Target",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"target"
+							"minecraft:target"
 						],
 						"count": {
 							"min": 1

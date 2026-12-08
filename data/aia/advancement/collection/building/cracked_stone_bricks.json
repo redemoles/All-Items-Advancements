@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cracked_stone_bricks"
+			"id": "minecraft:cracked_stone_bricks"
 		},
 		"title": {
 			"text": "Cracked Stone Bricks",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cracked_stone_bricks"
+							"minecraft:cracked_stone_bricks"
 						],
 						"count": {
 							"min": 1

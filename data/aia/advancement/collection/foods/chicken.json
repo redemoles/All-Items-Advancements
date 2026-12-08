@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "chicken"
+			"id": "minecraft:chicken"
 		},
 		"title": {
 			"text": "Chicken",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"chicken"
+							"minecraft:chicken"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "acacia_shelf"
+			"id": "minecraft:acacia_shelf"
 		},
 		"title": {
 			"text": "Acacia Shelf",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"acacia_shelf"
+							"minecraft:acacia_shelf"
 						],
 						"count": {
 							"min": 1

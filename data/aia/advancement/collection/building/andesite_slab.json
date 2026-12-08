@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "andesite_slab"
+			"id": "minecraft:andesite_slab"
 		},
 		"title": {
 			"text": "Andesite Slab",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"andesite_slab"
+							"minecraft:andesite_slab"
 						],
 						"count": {
 							"min": 1

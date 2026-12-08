@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "green_concrete_powder"
+			"id": "minecraft:green_concrete_powder"
 		},
 		"title": {
 			"text": "Green Concrete Powder",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"green_concrete_powder"
+							"minecraft:green_concrete_powder"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "bone_block"
+			"id": "minecraft:bone_block"
 		},
 		"title": {
 			"text": "Bone Block",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"bone_block"
+							"minecraft:bone_block"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "dark_oak_shelf"
+			"id": "minecraft:dark_oak_shelf"
 		},
 		"title": {
 			"text": "Dark Oak Shelf",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"dark_oak_shelf"
+							"minecraft:dark_oak_shelf"
 						],
 						"count": {
 							"min": 1

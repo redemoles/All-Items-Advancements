@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "dead_tube_coral_fan"
+			"id": "minecraft:dead_tube_coral_fan"
 		},
 		"title": {
 			"text": "Dead Tube Coral Fan",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"dead_tube_coral_fan"
+							"minecraft:dead_tube_coral_fan"
 						],
 						"count": {
 							"min": 1

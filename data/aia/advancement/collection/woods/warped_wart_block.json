@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "warped_wart_block"
+			"id": "minecraft:warped_wart_block"
 		},
 		"title": {
 			"text": "Warped Wart Block",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"warped_wart_block"
+							"minecraft:warped_wart_block"
 						],
 						"count": {
 							"min": 1

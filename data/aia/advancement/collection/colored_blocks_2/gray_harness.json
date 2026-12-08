@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "gray_harness"
+			"id": "minecraft:gray_harness"
 		},
 		"title": {
 			"text": "Gray Harness",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"gray_harness"
+							"minecraft:gray_harness"
 						],
 						"count": {
 							"min": 1

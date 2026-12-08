@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "diorite"
+			"id": "minecraft:diorite"
 		},
 		"title": {
 			"text": "Stone",
@@ -33,22 +33,6 @@
 				}
 			}
 		},
-		"andesite_stairs": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/andesite_stairs": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"andesite_slab": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -59,6 +43,22 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/building/andesite_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"andesite_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/andesite_stairs": true
 							}
 						}
 					}
@@ -81,54 +81,6 @@
 				}
 			}
 		},
-		"polished_andesite": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/polished_andesite": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"polished_andesite_stairs": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/polished_andesite_stairs": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"polished_andesite_slab": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/polished_andesite_slab": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"diorite": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -139,22 +91,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/building/diorite": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"diorite_stairs": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/diorite_stairs": true
 							}
 						}
 					}
@@ -177,6 +113,22 @@
 				}
 			}
 		},
+		"diorite_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/diorite_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"diorite_wall": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -187,54 +139,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/building/diorite_wall": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"polished_diorite": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/polished_diorite": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"polished_diorite_stairs": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/polished_diorite_stairs": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"polished_diorite_slab": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/polished_diorite_slab": true
 							}
 						}
 					}
@@ -257,22 +161,6 @@
 				}
 			}
 		},
-		"granite_stairs": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/granite_stairs": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"granite_slab": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -283,6 +171,22 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/building/granite_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"granite_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/granite_stairs": true
 							}
 						}
 					}
@@ -305,6 +209,102 @@
 				}
 			}
 		},
+		"polished_andesite": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/polished_andesite": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"polished_andesite_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/polished_andesite_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"polished_andesite_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/polished_andesite_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"polished_diorite": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/polished_diorite": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"polished_diorite_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/polished_diorite_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"polished_diorite_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/polished_diorite_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"polished_granite": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -321,22 +321,6 @@
 				}
 			}
 		},
-		"polished_granite_stairs": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/polished_granite_stairs": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"polished_granite_slab": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -347,6 +331,22 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/building/polished_granite_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"polished_granite_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/polished_granite_stairs": true
 							}
 						}
 					}

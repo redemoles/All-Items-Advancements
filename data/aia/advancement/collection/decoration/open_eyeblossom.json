@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "open_eyeblossom"
+			"id": "minecraft:open_eyeblossom"
 		},
 		"title": {
 			"text": "Open Eyeblossom",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"open_eyeblossom"
+							"minecraft:open_eyeblossom"
 						],
 						"count": {
 							"min": 1

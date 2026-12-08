@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "deepslate_tile_stairs"
+			"id": "minecraft:deepslate_tile_stairs"
 		},
 		"title": {
 			"text": "Deepslate Tile Stairs",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"deepslate_tile_stairs"
+							"minecraft:deepslate_tile_stairs"
 						],
 						"count": {
 							"min": 1

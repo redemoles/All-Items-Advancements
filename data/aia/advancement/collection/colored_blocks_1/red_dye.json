@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "red_dye"
+			"id": "minecraft:red_dye"
 		},
 		"title": {
 			"text": "Red Dye",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"red_dye"
+							"minecraft:red_dye"
 						],
 						"count": {
 							"min": 1

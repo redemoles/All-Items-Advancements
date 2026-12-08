@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pale_oak_shelf"
+			"id": "minecraft:pale_oak_shelf"
 		},
 		"title": {
 			"text": "Pale Oak Shelf",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pale_oak_shelf"
+							"minecraft:pale_oak_shelf"
 						],
 						"count": {
 							"min": 1

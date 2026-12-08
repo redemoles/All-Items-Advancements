@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cherry_trapdoor"
+			"id": "minecraft:cherry_trapdoor"
 		},
 		"title": {
 			"text": "Cherry Trapdoor",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cherry_trapdoor"
+							"minecraft:cherry_trapdoor"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "copper_helmet"
+			"id": "minecraft:copper_helmet"
 		},
 		"title": {
 			"text": "Copper Helmet",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"copper_helmet"
-						]
+							"minecraft:copper_helmet"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "conduit"
+			"id": "minecraft:conduit"
 		},
 		"title": {
 			"text": "Conduit",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"conduit"
+							"minecraft:conduit"
 						],
 						"count": {
 							"min": 1

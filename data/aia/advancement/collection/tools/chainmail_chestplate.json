@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "chainmail_chestplate"
+			"id": "minecraft:chainmail_chestplate"
 		},
 		"title": {
 			"text": "Chainmail Chestplate",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"chainmail_chestplate"
-						]
+							"minecraft:chainmail_chestplate"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

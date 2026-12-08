@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "brain_coral_block"
+			"id": "minecraft:brain_coral_block"
 		},
 		"title": {
 			"text": "Brain Coral Block",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"brain_coral_block"
+							"minecraft:brain_coral_block"
 						],
 						"count": {
 							"min": 1

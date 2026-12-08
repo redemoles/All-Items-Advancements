@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "furnace_minecart"
+			"id": "minecraft:furnace_minecart"
 		},
 		"title": {
 			"text": "Furnace Minecart",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"furnace_minecart"
+							"minecraft:furnace_minecart"
 						],
 						"count": {
 							"min": 1

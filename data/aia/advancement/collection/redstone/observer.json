@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "observer"
+			"id": "minecraft:observer"
 		},
 		"title": {
 			"text": "Observer",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"observer"
+							"minecraft:observer"
 						],
 						"count": {
 							"min": 1

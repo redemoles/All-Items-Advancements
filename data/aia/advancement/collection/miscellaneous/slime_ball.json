@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "slime_ball"
+			"id": "minecraft:slime_ball"
 		},
 		"title": {
 			"text": "Slime Ball",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"slime_ball"
+							"minecraft:slime_ball"
 						],
 						"count": {
 							"min": 1
@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:collection/miscellaneous/string",
+	"parent": "aia:collection/miscellaneous/ice_ball",
 	"rewards": {
 		"function": "aia:advancement/item/slime_ball"
 	}

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "crimson_pressure_plate"
+			"id": "minecraft:crimson_pressure_plate"
 		},
 		"title": {
 			"text": "Crimson Pressure Plate",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"crimson_pressure_plate"
+							"minecraft:crimson_pressure_plate"
 						],
 						"count": {
 							"min": 1

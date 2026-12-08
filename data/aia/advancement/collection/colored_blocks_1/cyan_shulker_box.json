@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cyan_shulker_box"
+			"id": "minecraft:cyan_shulker_box"
 		},
 		"title": {
 			"text": "Cyan Shulker Box",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cyan_shulker_box"
+							"minecraft:cyan_shulker_box"
 						],
 						"count": {
 							"min": 1

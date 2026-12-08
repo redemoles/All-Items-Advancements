@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "light_gray_concrete_powder"
+			"id": "minecraft:light_gray_concrete_powder"
 		},
 		"title": {
 			"text": "Light Gray Concrete Powder",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"light_gray_concrete_powder"
+							"minecraft:light_gray_concrete_powder"
 						],
 						"count": {
 							"min": 1

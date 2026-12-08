@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "bubble_coral"
+			"id": "minecraft:bubble_coral"
 		},
 		"title": {
 			"text": "Bubble Coral",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"bubble_coral"
+							"minecraft:bubble_coral"
 						],
 						"count": {
 							"min": 1

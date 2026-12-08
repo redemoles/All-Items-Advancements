@@ -134,6 +134,10 @@ scoreboard objectives add aia.data.item.yellow_wool_stairs dummy
 scoreboard objectives add aia.data.collection.colored_blocks.count dummy
 scoreboard objectives add aia.data.collection.colored_blocks_1.count dummy
 scoreboard objectives add aia.data.collection.colored_blocks_2.count dummy
+scoreboard objectives add aia.data.collection.miscellaneous.count dummy
+
+scoreboard objectives add aia.data.collection.colored_blocks_1.finished dummy
+scoreboard objectives add aia.data.collection.colored_blocks_2.finished dummy
 scoreboard objectives add aia.data.collection.miscellaneous.finished dummy
 
 scoreboard players set #max aia.data.collection.miscellaneous.count 148
@@ -145,7 +149,3 @@ scoreboard players set #max aia.data.collection.woods.count 266
 
 scoreboard players set #multi_tab aia.data.collection.colored_blocks_1.count 1
 scoreboard players set #multi_tab aia.data.collection.colored_blocks_2.count 1
-
-execute in aia:lobby as @e[type=minecraft:marker,tag=aia.marker,distance=0..,predicate=aia:id_team] run scoreboard players operation @s aia.data.collection.miscellaneous.finished = @s aia.data.collection.collectionable.finished
-execute in aia:lobby as @e[type=minecraft:marker,tag=aia.marker,distance=0..,predicate=aia:id_team] run scoreboard players operation @s aia.data.collection.miscellaneous.count = @s aia.data.collection.collectionable.count
-execute as @a run function aia:admin/restore_player_advancements

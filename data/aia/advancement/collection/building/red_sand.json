@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "red_sand"
+			"id": "minecraft:red_sand"
 		},
 		"title": {
 			"text": "Red Sand",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"red_sand"
+							"minecraft:red_sand"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "fletching_table"
+			"id": "minecraft:fletching_table"
 		},
 		"title": {
 			"text": "Fletching Table",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"fletching_table"
+							"minecraft:fletching_table"
 						],
 						"count": {
 							"min": 1

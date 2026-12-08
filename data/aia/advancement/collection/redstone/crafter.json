@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "crafter"
+			"id": "minecraft:crafter"
 		},
 		"title": {
 			"text": "Crafter",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"crafter"
+							"minecraft:crafter"
 						],
 						"count": {
 							"min": 1

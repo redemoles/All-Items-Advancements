@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "yellow_bundle"
+			"id": "minecraft:yellow_bundle"
 		},
 		"title": {
 			"text": "Yellow Bundle",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"yellow_bundle"
+							"minecraft:yellow_bundle"
 						],
 						"count": {
 							"min": 1

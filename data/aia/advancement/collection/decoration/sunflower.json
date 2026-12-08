@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "sunflower"
+			"id": "minecraft:sunflower"
 		},
 		"title": {
 			"text": "Sunflower",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"sunflower"
+							"minecraft:sunflower"
 						],
 						"count": {
 							"min": 1

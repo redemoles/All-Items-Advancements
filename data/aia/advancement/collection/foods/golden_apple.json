@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "golden_apple"
+			"id": "minecraft:golden_apple"
 		},
 		"title": {
 			"text": "Golden Apple",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"golden_apple"
+							"minecraft:golden_apple"
 						],
 						"count": {
 							"min": 1

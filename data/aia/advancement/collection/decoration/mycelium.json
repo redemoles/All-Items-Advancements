@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "mycelium"
+			"id": "minecraft:mycelium"
 		},
 		"title": {
 			"text": "Mycelium",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"mycelium"
+							"minecraft:mycelium"
 						],
 						"count": {
 							"min": 1

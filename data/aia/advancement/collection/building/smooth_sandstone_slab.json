@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "smooth_sandstone_slab"
+			"id": "minecraft:smooth_sandstone_slab"
 		},
 		"title": {
 			"text": "Smooth Sandstone Slab",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"smooth_sandstone_slab"
+							"minecraft:smooth_sandstone_slab"
 						],
 						"count": {
 							"min": 1

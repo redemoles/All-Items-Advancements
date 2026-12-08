@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cyan_harness"
+			"id": "minecraft:cyan_harness"
 		},
 		"title": {
 			"text": "Cyan Harness",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cyan_harness"
+							"minecraft:cyan_harness"
 						],
 						"count": {
 							"min": 1

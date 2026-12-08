@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "kelp"
+			"id": "minecraft:kelp"
 		},
 		"title": {
 			"text": "Kelp",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"kelp"
+							"minecraft:kelp"
 						],
 						"count": {
 							"min": 1

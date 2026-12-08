@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "redstone_lamp"
+			"id": "minecraft:redstone_lamp"
 		},
 		"title": {
 			"text": "Redstone Lamp",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"redstone_lamp"
+							"minecraft:redstone_lamp"
 						],
 						"count": {
 							"min": 1

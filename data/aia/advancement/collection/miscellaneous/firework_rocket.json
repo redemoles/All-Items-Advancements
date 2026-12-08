@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "firework_rocket"
+			"id": "minecraft:firework_rocket"
 		},
 		"title": {
 			"text": "Firework Rocket",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"firework_rocket"
+							"minecraft:firework_rocket"
 						],
 						"count": {
 							"min": 1

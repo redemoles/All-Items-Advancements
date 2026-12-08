@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "brewing_stand"
+			"id": "minecraft:brewing_stand"
 		},
 		"title": {
 			"text": "Brewing Stand",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"brewing_stand"
+							"minecraft:brewing_stand"
 						],
 						"count": {
 							"min": 1

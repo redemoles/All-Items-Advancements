@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pink_bed"
+			"id": "minecraft:pink_bed"
 		},
 		"title": {
 			"text": "Pink Bed",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pink_bed"
+							"minecraft:pink_bed"
 						],
 						"count": {
 							"min": 1

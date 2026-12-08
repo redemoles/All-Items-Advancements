@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "enchanted_book"
+			"id": "minecraft:enchanted_book"
 		},
 		"title": {
 			"text": "Enchanted Book",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"enchanted_book"
+							"minecraft:enchanted_book"
 						],
 						"count": {
 							"min": 1

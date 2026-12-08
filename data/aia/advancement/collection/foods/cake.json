@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cake"
+			"id": "minecraft:cake"
 		},
 		"title": {
 			"text": "Cake",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cake"
+							"minecraft:cake"
 						],
 						"count": {
 							"min": 1

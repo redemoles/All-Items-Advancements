@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pink_petals"
+			"id": "minecraft:pink_petals"
 		},
 		"title": {
 			"text": "Pink Petals",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pink_petals"
+							"minecraft:pink_petals"
 						],
 						"count": {
 							"min": 1

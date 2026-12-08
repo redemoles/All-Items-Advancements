@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "skull_banner_pattern"
+			"id": "minecraft:skull_banner_pattern"
 		},
 		"title": {
 			"text": "Skull Banner Pattern",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"skull_banner_pattern"
+							"minecraft:skull_banner_pattern"
 						],
 						"count": {
 							"min": 1

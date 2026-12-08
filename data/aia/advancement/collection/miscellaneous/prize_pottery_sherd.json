@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "prize_pottery_sherd"
+			"id": "minecraft:prize_pottery_sherd"
 		},
 		"title": {
 			"text": "Prize Pottery Sherd",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"prize_pottery_sherd"
+							"minecraft:prize_pottery_sherd"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "jungle_sign"
+			"id": "minecraft:jungle_sign"
 		},
 		"title": {
 			"text": "Jungle Sign",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"jungle_sign"
+							"minecraft:jungle_sign"
 						],
 						"count": {
 							"min": 1

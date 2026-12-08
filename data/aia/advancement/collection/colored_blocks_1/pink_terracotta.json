@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pink_terracotta"
+			"id": "minecraft:pink_terracotta"
 		},
 		"title": {
 			"text": "Pink Terracotta",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pink_terracotta"
+							"minecraft:pink_terracotta"
 						],
 						"count": {
 							"min": 1

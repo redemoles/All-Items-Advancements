@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "horn_coral"
+			"id": "minecraft:horn_coral"
 		},
 		"title": {
 			"text": "Horn Coral",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"horn_coral"
+							"minecraft:horn_coral"
 						],
 						"count": {
 							"min": 1

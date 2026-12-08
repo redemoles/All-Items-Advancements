@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "blue_bed"
+			"id": "minecraft:blue_bed"
 		},
 		"title": {
 			"text": "Blue Bed",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"blue_bed"
+							"minecraft:blue_bed"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "ominous_bottle"
+			"id": "minecraft:ominous_bottle"
 		},
 		"title": {
 			"text": "Ominous Bottle",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"ominous_bottle"
+							"minecraft:ominous_bottle"
 						],
 						"components": {
 							"ominous_bottle_amplifier": 4

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "jungle_log"
+			"id": "minecraft:jungle_log"
 		},
 		"title": {
 			"text": "Jungle Log",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"jungle_log"
+							"minecraft:jungle_log"
 						],
 						"count": {
 							"min": 1

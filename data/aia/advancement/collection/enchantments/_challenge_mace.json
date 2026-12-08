@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "mace"
+			"id": "minecraft:mace"
 		},
 		"title": {
 			"text": "Enchantments for Mace",
@@ -9,15 +9,78 @@
 		},
 		"description": {
 			"text": "",
-			"color": "#ffffff"
+			"color": "#FFFFFF"
 		},
 		"frame": "challenge",
 		"show_toast": false,
 		"announce_to_chat": false,
 		"hidden": false
 	},
-	"parent": "aia:collection/_root_12_enchantments",
 	"criteria": {
+		"breach_1": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/breach_1": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"breach_2": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/breach_2": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"breach_3": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/breach_3": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"breach_4": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/breach_4": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"density_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -98,70 +161,6 @@
 				}
 			}
 		},
-		"breach_1": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/breach_1": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"breach_2": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/breach_2": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"breach_3": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/breach_3": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"breach_4": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/breach_4": true
-							}
-						}
-					}
-				}
-			}
-		},
 		"wind_burst_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -210,5 +209,6 @@
 				}
 			}
 		}
-	}
+	},
+	"parent": "aia:collection/_root_12_enchantments"
 }

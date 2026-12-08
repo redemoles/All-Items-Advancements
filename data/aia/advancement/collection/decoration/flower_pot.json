@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "flower_pot"
+			"id": "minecraft:flower_pot"
 		},
 		"title": {
 			"text": "Flower Pot",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"flower_pot"
-						]
+							"minecraft:flower_pot"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

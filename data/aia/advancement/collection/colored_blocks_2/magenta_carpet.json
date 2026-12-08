@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "magenta_carpet"
+			"id": "minecraft:magenta_carpet"
 		},
 		"title": {
 			"text": "Magenta Carpet",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"magenta_carpet"
+							"minecraft:magenta_carpet"
 						],
 						"count": {
 							"min": 1

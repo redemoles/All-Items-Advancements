@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cyan_bed"
+			"id": "minecraft:cyan_bed"
 		},
 		"title": {
 			"text": "Cyan Bed",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cyan_bed"
+							"minecraft:cyan_bed"
 						],
 						"count": {
 							"min": 1

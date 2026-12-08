@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "netherite_pickaxe"
+			"id": "minecraft:netherite_pickaxe"
 		},
 		"title": {
 			"text": "Netherite Pickaxe",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"netherite_pickaxe"
-						]
+							"minecraft:netherite_pickaxe"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "netherite_upgrade_smithing_template"
+			"id": "minecraft:netherite_upgrade_smithing_template"
 		},
 		"title": {
 			"text": "Netherite Upgrade Smithing Template",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"netherite_upgrade_smithing_template"
+							"minecraft:netherite_upgrade_smithing_template"
 						],
 						"count": {
 							"min": 1

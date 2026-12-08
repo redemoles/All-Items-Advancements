@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cod_bucket"
+			"id": "minecraft:cod_bucket"
 		},
 		"title": {
 			"text": "Cod Bucket",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cod_bucket"
+							"minecraft:cod_bucket"
 						],
 						"count": {
 							"min": 1

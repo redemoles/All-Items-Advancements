@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "iron_horse_armor"
+			"id": "minecraft:iron_horse_armor"
 		},
 		"title": {
 			"text": "Iron Horse Armor",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"iron_horse_armor"
-						]
+							"minecraft:iron_horse_armor"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

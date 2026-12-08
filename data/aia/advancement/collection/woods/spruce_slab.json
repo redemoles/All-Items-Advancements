@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "spruce_slab"
+			"id": "minecraft:spruce_slab"
 		},
 		"title": {
 			"text": "Spruce Slab",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"spruce_slab"
+							"minecraft:spruce_slab"
 						],
 						"count": {
 							"min": 1

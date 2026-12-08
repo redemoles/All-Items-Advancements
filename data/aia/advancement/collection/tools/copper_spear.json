@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "copper_spear"
+			"id": "minecraft:copper_spear"
 		},
 		"title": {
 			"text": "Copper Spear",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"copper_spear"
-						]
+							"minecraft:copper_spear"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

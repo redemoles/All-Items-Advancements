@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "wheat_seeds"
+			"id": "minecraft:wheat_seeds"
 		},
 		"title": {
 			"text": "Wheat Seeds",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"wheat_seeds"
+							"minecraft:wheat_seeds"
 						],
 						"count": {
 							"min": 1

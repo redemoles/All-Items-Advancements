@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "dark_oak_sign"
+			"id": "minecraft:dark_oak_sign"
 		},
 		"title": {
 			"text": "Dark Oak Sign",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"dark_oak_sign"
+							"minecraft:dark_oak_sign"
 						],
 						"count": {
 							"min": 1

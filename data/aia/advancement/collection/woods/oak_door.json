@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "oak_door"
+			"id": "minecraft:oak_door"
 		},
 		"title": {
 			"text": "Oak Door",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"oak_door"
+							"minecraft:oak_door"
 						],
 						"count": {
 							"min": 1

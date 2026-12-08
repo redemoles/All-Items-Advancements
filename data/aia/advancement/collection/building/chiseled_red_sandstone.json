@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "chiseled_red_sandstone"
+			"id": "minecraft:chiseled_red_sandstone"
 		},
 		"title": {
 			"text": "Chiseled Red Sandstone",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"chiseled_red_sandstone"
+							"minecraft:chiseled_red_sandstone"
 						],
 						"count": {
 							"min": 1

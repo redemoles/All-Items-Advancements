@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "deepslate_tile_slab"
+			"id": "minecraft:deepslate_tile_slab"
 		},
 		"title": {
 			"text": "Deepslate Tile Slab",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"deepslate_tile_slab"
+							"minecraft:deepslate_tile_slab"
 						],
 						"count": {
 							"min": 1

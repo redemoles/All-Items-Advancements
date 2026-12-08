@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "arrow"
+			"id": "minecraft:arrow"
 		},
 		"title": {
 			"text": "Arrow",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"arrow"
+							"minecraft:arrow"
 						],
 						"count": {
 							"min": 1

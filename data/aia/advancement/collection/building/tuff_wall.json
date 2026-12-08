@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "tuff_wall"
+			"id": "minecraft:tuff_wall"
 		},
 		"title": {
 			"text": "Tuff Wall",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"tuff_wall"
+							"minecraft:tuff_wall"
 						],
 						"count": {
 							"min": 1

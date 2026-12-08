@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cherry_slab"
+			"id": "minecraft:cherry_slab"
 		},
 		"title": {
 			"text": "Cherry Slab",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cherry_slab"
+							"minecraft:cherry_slab"
 						],
 						"count": {
 							"min": 1

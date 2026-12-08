@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "trapped_chest"
+			"id": "minecraft:trapped_chest"
 		},
 		"title": {
 			"text": "Trapped Chest",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"trapped_chest"
+							"minecraft:trapped_chest"
 						],
 						"count": {
 							"min": 1

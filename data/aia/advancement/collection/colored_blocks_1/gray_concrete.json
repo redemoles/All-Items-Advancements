@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "gray_concrete"
+			"id": "minecraft:gray_concrete"
 		},
 		"title": {
 			"text": "Gray Concrete",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"gray_concrete"
+							"minecraft:gray_concrete"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "charcoal"
+			"id": "minecraft:charcoal"
 		},
 		"title": {
 			"text": "Charcoal",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"charcoal"
+							"minecraft:charcoal"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "blue_bundle"
+			"id": "minecraft:blue_bundle"
 		},
 		"title": {
 			"text": "Blue Bundle",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"blue_bundle"
+							"minecraft:blue_bundle"
 						],
 						"count": {
 							"min": 1

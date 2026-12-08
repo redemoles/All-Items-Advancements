@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "clock"
+			"id": "minecraft:clock"
 		},
 		"title": {
 			"text": "Clock",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"clock"
+							"minecraft:clock"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "lime_bed"
+			"id": "minecraft:lime_bed"
 		},
 		"title": {
 			"text": "Lime Bed",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"lime_bed"
+							"minecraft:lime_bed"
 						],
 						"count": {
 							"min": 1

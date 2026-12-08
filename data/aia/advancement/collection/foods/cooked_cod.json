@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cooked_cod"
+			"id": "minecraft:cooked_cod"
 		},
 		"title": {
 			"text": "Cooked Cod",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cooked_cod"
+							"minecraft:cooked_cod"
 						],
 						"count": {
 							"min": 1

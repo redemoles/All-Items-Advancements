@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "iron_door"
+			"id": "minecraft:iron_door"
 		},
 		"title": {
 			"text": "Iron Door",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"iron_door"
+							"minecraft:iron_door"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "crimson_hanging_sign"
+			"id": "minecraft:crimson_hanging_sign"
 		},
 		"title": {
 			"text": "Crimson Hanging Sign",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"crimson_hanging_sign"
+							"minecraft:crimson_hanging_sign"
 						],
 						"count": {
 							"min": 1

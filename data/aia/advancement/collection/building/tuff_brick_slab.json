@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "tuff_brick_slab"
+			"id": "minecraft:tuff_brick_slab"
 		},
 		"title": {
 			"text": "Tuff Brick Slab",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"tuff_brick_slab"
+							"minecraft:tuff_brick_slab"
 						],
 						"count": {
 							"min": 1

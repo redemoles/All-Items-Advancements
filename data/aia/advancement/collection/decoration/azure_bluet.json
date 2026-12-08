@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "azure_bluet"
+			"id": "minecraft:azure_bluet"
 		},
 		"title": {
 			"text": "Azure Bluet",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"azure_bluet"
+							"minecraft:azure_bluet"
 						],
 						"count": {
 							"min": 1

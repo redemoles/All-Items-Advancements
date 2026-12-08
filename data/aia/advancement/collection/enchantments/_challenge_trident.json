@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "trident"
+			"id": "minecraft:trident"
 		},
 		"title": {
 			"text": "Enchantments for Trident",
@@ -9,15 +9,30 @@
 		},
 		"description": {
 			"text": "",
-			"color": "#ffffff"
+			"color": "#FFFFFF"
 		},
 		"frame": "challenge",
 		"show_toast": false,
 		"announce_to_chat": false,
 		"hidden": false
 	},
-	"parent": "aia:collection/_root_12_enchantments",
 	"criteria": {
+		"channeling": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/channeling": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"impaling_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -193,22 +208,7 @@
 					}
 				}
 			}
-		},
-		"channeling": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/channeling": true
-							}
-						}
-					}
-				}
-			}
 		}
-	}
+	},
+	"parent": "aia:collection/_root_12_enchantments"
 }

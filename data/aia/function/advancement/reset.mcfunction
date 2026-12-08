@@ -1,5 +1,5 @@
 
-#> aia:advancement/restart
+#> aia:advancement/reset
 #
 # @within			aia:admin/reset_game
 #
@@ -19,8 +19,8 @@ advancement revoke @s from aia:collection/_root_07_colored_blocks_1
 advancement revoke @s from aia:collection/_root_07_colored_blocks_2
 advancement revoke @s from aia:collection/_root_08_ocean
 advancement revoke @s from aia:collection/_root_09_building
-advancement revoke @s from aia:collection/_root_10_caves
-advancement revoke @s from aia:collection/_root_11_nether
+advancement revoke @s from aia:collection/_root_10_underground
+advancement revoke @s from aia:collection/_root_11_dimension
 advancement revoke @s from aia:collection/_root_12_enchantments
 advancement revoke @s from aia:collection/_root_13_potion
 advancement revoke @s from aia:collection/_root_14_miscellaneous

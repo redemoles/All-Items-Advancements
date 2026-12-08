@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "polished_andesite_stairs"
+			"id": "minecraft:polished_andesite_stairs"
 		},
 		"title": {
 			"text": "Polished Andesite Stairs",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"polished_andesite_stairs"
+							"minecraft:polished_andesite_stairs"
 						],
 						"count": {
 							"min": 1

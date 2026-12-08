@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "golden_carrot"
+			"id": "minecraft:golden_carrot"
 		},
 		"title": {
 			"text": "Golden Carrot",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"golden_carrot"
+							"minecraft:golden_carrot"
 						],
 						"count": {
 							"min": 1

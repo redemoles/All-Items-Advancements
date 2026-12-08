@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "turtle_helmet"
+			"id": "minecraft:turtle_helmet"
 		},
 		"title": {
 			"text": "Turtle Helmet",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"turtle_helmet"
+							"minecraft:turtle_helmet"
 						],
 						"count": {
 							"min": 1

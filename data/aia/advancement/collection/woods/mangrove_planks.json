@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "mangrove_planks"
+			"id": "minecraft:mangrove_planks"
 		},
 		"title": {
 			"text": "Mangrove Planks",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"mangrove_planks"
+							"minecraft:mangrove_planks"
 						],
 						"count": {
 							"min": 1

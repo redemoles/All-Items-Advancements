@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "seagrass"
+			"id": "minecraft:seagrass"
 		},
 		"title": {
 			"text": "Seagrass",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"seagrass"
+							"minecraft:seagrass"
 						],
 						"count": {
 							"min": 1

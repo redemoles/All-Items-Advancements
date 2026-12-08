@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "glow_item_frame"
+			"id": "minecraft:glow_item_frame"
 		},
 		"title": {
 			"text": "Glow Item Frame",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"glow_item_frame"
+							"minecraft:glow_item_frame"
 						],
 						"count": {
 							"min": 1

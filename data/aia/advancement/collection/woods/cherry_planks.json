@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cherry_planks"
+			"id": "minecraft:cherry_planks"
 		},
 		"title": {
 			"text": "Cherry Planks",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cherry_planks"
+							"minecraft:cherry_planks"
 						],
 						"count": {
 							"min": 1

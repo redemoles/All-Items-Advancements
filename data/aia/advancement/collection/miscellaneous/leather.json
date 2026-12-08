@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "leather"
+			"id": "minecraft:leather"
 		},
 		"title": {
 			"text": "Leather",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"leather"
+							"minecraft:leather"
 						],
 						"count": {
 							"min": 1

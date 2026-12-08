@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "disc_fragment_5"
+			"id": "minecraft:disc_fragment_5"
 		},
 		"title": {
 			"text": "Disc Fragment 5",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"disc_fragment_5"
+							"minecraft:disc_fragment_5"
 						],
 						"count": {
 							"min": 1

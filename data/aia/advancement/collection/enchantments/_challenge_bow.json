@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "bow"
+			"id": "minecraft:bow"
 		},
 		"title": {
 			"text": "Enchantments for Bow",
@@ -9,15 +9,46 @@
 		},
 		"description": {
 			"text": "",
-			"color": "#ffffff"
+			"color": "#FFFFFF"
 		},
 		"frame": "challenge",
 		"show_toast": false,
 		"announce_to_chat": false,
 		"hidden": false
 	},
-	"parent": "aia:collection/_root_12_enchantments",
 	"criteria": {
+		"flame": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/flame": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"infinity": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/enchantments/infinity": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"power_1": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -129,38 +160,7 @@
 					}
 				}
 			}
-		},
-		"flame": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/flame": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"infinity": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/enchantments/infinity": true
-							}
-						}
-					}
-				}
-			}
 		}
-	}
+	},
+	"parent": "aia:collection/_root_12_enchantments"
 }

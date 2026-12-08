@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "polished_diorite_slab"
+			"id": "minecraft:polished_diorite_slab"
 		},
 		"title": {
 			"text": "Polished Diorite Slab",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"polished_diorite_slab"
+							"minecraft:polished_diorite_slab"
 						],
 						"count": {
 							"min": 1

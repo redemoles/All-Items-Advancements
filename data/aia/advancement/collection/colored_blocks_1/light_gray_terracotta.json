@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "light_gray_terracotta"
+			"id": "minecraft:light_gray_terracotta"
 		},
 		"title": {
 			"text": "Light Gray Terracotta",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"light_gray_terracotta"
+							"minecraft:light_gray_terracotta"
 						],
 						"count": {
 							"min": 1

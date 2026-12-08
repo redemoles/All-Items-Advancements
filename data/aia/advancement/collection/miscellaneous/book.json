@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "book"
+			"id": "minecraft:book"
 		},
 		"title": {
 			"text": "Book",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"book"
+							"minecraft:book"
 						],
 						"count": {
 							"min": 1

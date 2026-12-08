@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "oak_slab"
+			"id": "minecraft:oak_slab"
 		},
 		"title": {
 			"text": "Oak Slab",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"oak_slab"
+							"minecraft:oak_slab"
 						],
 						"count": {
 							"min": 1

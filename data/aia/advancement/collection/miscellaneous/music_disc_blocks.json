@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "music_disc_blocks"
+			"id": "minecraft:music_disc_blocks"
 		},
 		"title": {
 			"text": "Music Disc Blocks",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"music_disc_blocks"
+							"minecraft:music_disc_blocks"
 						],
 						"count": {
 							"min": 1

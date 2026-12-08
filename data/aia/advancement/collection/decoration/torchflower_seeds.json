@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "torchflower_seeds"
+			"id": "minecraft:torchflower_seeds"
 		},
 		"title": {
 			"text": "Torchflower Seeds",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"torchflower_seeds"
+							"minecraft:torchflower_seeds"
 						],
 						"count": {
 							"min": 1

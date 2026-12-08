@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "jack_o_lantern"
+			"id": "minecraft:jack_o_lantern"
 		},
 		"title": {
 			"text": "Jack O Lantern",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"jack_o_lantern"
+							"minecraft:jack_o_lantern"
 						],
 						"count": {
 							"min": 1

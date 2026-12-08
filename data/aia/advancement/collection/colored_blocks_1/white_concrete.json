@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "white_concrete"
+			"id": "minecraft:white_concrete"
 		},
 		"title": {
 			"text": "White Concrete",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"white_concrete"
+							"minecraft:white_concrete"
 						],
 						"count": {
 							"min": 1

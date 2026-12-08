@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "glass_bottle"
+			"id": "minecraft:glass_bottle"
 		},
 		"title": {
 			"text": "Glass Bottle",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"glass_bottle"
+							"minecraft:glass_bottle"
 						],
 						"count": {
 							"min": 1

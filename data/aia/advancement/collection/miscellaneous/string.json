@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "string"
+			"id": "minecraft:string"
 		},
 		"title": {
 			"text": "String",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"string"
+							"minecraft:string"
 						],
 						"count": {
 							"min": 1

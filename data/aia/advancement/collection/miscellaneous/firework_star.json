@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "firework_star"
+			"id": "minecraft:firework_star"
 		},
 		"title": {
 			"text": "Firework Star",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"firework_star"
+							"minecraft:firework_star"
 						],
 						"count": {
 							"min": 1

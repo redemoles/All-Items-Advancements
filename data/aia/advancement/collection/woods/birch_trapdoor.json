@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "birch_trapdoor"
+			"id": "minecraft:birch_trapdoor"
 		},
 		"title": {
 			"text": "Birch Trapdoor",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"birch_trapdoor"
+							"minecraft:birch_trapdoor"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "sea_lantern"
+			"id": "minecraft:sea_lantern"
 		},
 		"title": {
 			"text": "Sea Lantern",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"sea_lantern"
+							"minecraft:sea_lantern"
 						],
 						"count": {
 							"min": 1

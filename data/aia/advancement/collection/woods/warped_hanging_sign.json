@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "warped_hanging_sign"
+			"id": "minecraft:warped_hanging_sign"
 		},
 		"title": {
 			"text": "Warped Hanging Sign",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"warped_hanging_sign"
+							"minecraft:warped_hanging_sign"
 						],
 						"count": {
 							"min": 1

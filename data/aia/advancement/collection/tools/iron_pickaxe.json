@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "iron_pickaxe"
+			"id": "minecraft:iron_pickaxe"
 		},
 		"title": {
 			"text": "Iron Pickaxe",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"iron_pickaxe"
-						]
+							"minecraft:iron_pickaxe"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

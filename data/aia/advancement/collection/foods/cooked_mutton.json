@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "cooked_mutton"
+			"id": "minecraft:cooked_mutton"
 		},
 		"title": {
 			"text": "Cooked Mutton",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"cooked_mutton"
+							"minecraft:cooked_mutton"
 						],
 						"count": {
 							"min": 1

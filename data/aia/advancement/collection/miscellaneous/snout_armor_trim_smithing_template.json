@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "snout_armor_trim_smithing_template"
+			"id": "minecraft:snout_armor_trim_smithing_template"
 		},
 		"title": {
 			"text": "Snout Armor Trim Smithing Template",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"snout_armor_trim_smithing_template"
+							"minecraft:snout_armor_trim_smithing_template"
 						],
 						"count": {
 							"min": 1

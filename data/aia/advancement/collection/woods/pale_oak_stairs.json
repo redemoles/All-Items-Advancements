@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pale_oak_stairs"
+			"id": "minecraft:pale_oak_stairs"
 		},
 		"title": {
 			"text": "Pale Oak Stairs",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pale_oak_stairs"
+							"minecraft:pale_oak_stairs"
 						],
 						"count": {
 							"min": 1

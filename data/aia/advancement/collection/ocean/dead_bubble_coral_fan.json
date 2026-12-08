@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "dead_bubble_coral_fan"
+			"id": "minecraft:dead_bubble_coral_fan"
 		},
 		"title": {
 			"text": "Dead Bubble Coral Fan",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"dead_bubble_coral_fan"
+							"minecraft:dead_bubble_coral_fan"
 						],
 						"count": {
 							"min": 1

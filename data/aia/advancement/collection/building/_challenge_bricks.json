@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "bricks"
+			"id": "minecraft:bricks"
 		},
 		"title": {
 			"text": "Bricks",
@@ -17,7 +17,7 @@
 		"hidden": false
 	},
 	"criteria": {
-		"bricks": {
+		"brick": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -26,23 +26,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/bricks": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"brick_stairs": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/brick_stairs": true
+								"aia:collection/building/brick": true
 							}
 						}
 					}
@@ -65,6 +49,22 @@
 				}
 			}
 		},
+		"brick_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/brick_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"brick_wall": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -81,7 +81,7 @@
 				}
 			}
 		},
-		"brick": {
+		"bricks": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -90,7 +90,23 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/brick": true
+								"aia:collection/building/bricks": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"chiseled_resin_bricks": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/chiseled_resin_bricks": true
 							}
 						}
 					}
@@ -129,7 +145,7 @@
 				}
 			}
 		},
-		"resin_bricks": {
+		"mud": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -138,151 +154,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/resin_bricks": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"resin_brick_stairs": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/resin_brick_stairs": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"resin_brick_slab": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/resin_brick_slab": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"resin_brick_wall": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/resin_brick_wall": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"resin_brick": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/resin_brick": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"chiseled_resin_bricks": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/chiseled_resin_bricks": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"resin_block": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/resin_block": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"resin_clump": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/resin_clump": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"mud_bricks": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/mud_bricks": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"mud_brick_stairs": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/mud_brick_stairs": true
+								"aia:collection/building/mud": true
 							}
 						}
 					}
@@ -305,6 +177,22 @@
 				}
 			}
 		},
+		"mud_brick_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/mud_brick_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"mud_brick_wall": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -315,6 +203,22 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/building/mud_brick_wall": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"mud_bricks": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/mud_bricks": true
 							}
 						}
 					}
@@ -337,7 +241,7 @@
 				}
 			}
 		},
-		"mud": {
+		"resin_block": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -346,7 +250,103 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/mud": true
+								"aia:collection/building/resin_block": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"resin_brick": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/resin_brick": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"resin_brick_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/resin_brick_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"resin_brick_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/resin_brick_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"resin_brick_wall": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/resin_brick_wall": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"resin_bricks": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/resin_bricks": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"resin_clump": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/resin_clump": true
 							}
 						}
 					}
@@ -354,5 +354,5 @@
 			}
 		}
 	},
-	"parent": "aia:collection/_root_09_building"
+	"parent": "aia:collection/building/_fake_void_1"
 }

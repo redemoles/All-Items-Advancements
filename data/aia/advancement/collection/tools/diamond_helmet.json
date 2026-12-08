@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "diamond_helmet"
+			"id": "minecraft:diamond_helmet"
 		},
 		"title": {
 			"text": "Diamond Helmet",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"diamond_helmet"
-						]
+							"minecraft:diamond_helmet"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

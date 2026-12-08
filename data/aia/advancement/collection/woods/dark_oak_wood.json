@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "dark_oak_wood"
+			"id": "minecraft:dark_oak_wood"
 		},
 		"title": {
 			"text": "Dark Oak Wood",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"dark_oak_wood"
+							"minecraft:dark_oak_wood"
 						],
 						"count": {
 							"min": 1

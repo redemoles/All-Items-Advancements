@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "flint_and_steel"
+			"id": "minecraft:flint_and_steel"
 		},
 		"title": {
 			"text": "Flint And Steel",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"flint_and_steel"
-						]
+							"minecraft:flint_and_steel"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

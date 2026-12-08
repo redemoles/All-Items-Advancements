@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "dark_oak_boat"
+			"id": "minecraft:dark_oak_boat"
 		},
 		"title": {
 			"text": "Dark Oak Boat",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"dark_oak_boat"
+							"minecraft:dark_oak_boat"
 						],
 						"count": {
 							"min": 1

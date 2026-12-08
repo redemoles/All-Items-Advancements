@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "melon_slice"
+			"id": "minecraft:melon_slice"
 		},
 		"title": {
 			"text": "Melon Slice",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"melon_slice"
+							"minecraft:melon_slice"
 						],
 						"count": {
 							"min": 1

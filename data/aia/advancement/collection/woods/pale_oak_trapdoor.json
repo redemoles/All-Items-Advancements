@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "pale_oak_trapdoor"
+			"id": "minecraft:pale_oak_trapdoor"
 		},
 		"title": {
 			"text": "Pale Oak Trapdoor",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"pale_oak_trapdoor"
+							"minecraft:pale_oak_trapdoor"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "glow_berries"
+			"id": "minecraft:glow_berries"
 		},
 		"title": {
 			"text": "Glow Berries",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"glow_berries"
+							"minecraft:glow_berries"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "vine"
+			"id": "minecraft:vine"
 		},
 		"title": {
 			"text": "Vine",
@@ -23,8 +23,11 @@
 				"items": [
 					{
 						"items": [
-							"vine"
-						]
+							"minecraft:vine"
+						],
+						"count": {
+							"min": 1
+						}
 					}
 				]
 			}

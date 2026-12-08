@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "red_glazed_terracotta"
+			"id": "minecraft:red_glazed_terracotta"
 		},
 		"title": {
 			"text": "Red Glazed Terracotta",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"red_glazed_terracotta"
+							"minecraft:red_glazed_terracotta"
 						],
 						"count": {
 							"min": 1

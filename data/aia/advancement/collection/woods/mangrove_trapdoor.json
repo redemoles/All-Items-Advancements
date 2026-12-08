@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "mangrove_trapdoor"
+			"id": "minecraft:mangrove_trapdoor"
 		},
 		"title": {
 			"text": "Mangrove Trapdoor",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"mangrove_trapdoor"
+							"minecraft:mangrove_trapdoor"
 						],
 						"count": {
 							"min": 1

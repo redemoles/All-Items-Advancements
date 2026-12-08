@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "acacia_hanging_sign"
+			"id": "minecraft:acacia_hanging_sign"
 		},
 		"title": {
 			"text": "Acacia Hanging Sign",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"acacia_hanging_sign"
+							"minecraft:acacia_hanging_sign"
 						],
 						"count": {
 							"min": 1

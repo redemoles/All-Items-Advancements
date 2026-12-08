@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "ladder"
+			"id": "minecraft:ladder"
 		},
 		"title": {
 			"text": "Ladder",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"ladder"
+							"minecraft:ladder"
 						],
 						"count": {
 							"min": 1

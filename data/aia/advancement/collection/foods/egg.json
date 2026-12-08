@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "egg"
+			"id": "minecraft:egg"
 		},
 		"title": {
 			"text": "Egg",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"egg"
+							"minecraft:egg"
 						],
 						"count": {
 							"min": 1

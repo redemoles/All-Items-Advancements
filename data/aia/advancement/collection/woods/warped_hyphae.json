@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "warped_hyphae"
+			"id": "minecraft:warped_hyphae"
 		},
 		"title": {
 			"text": "Warped Hyphae",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"warped_hyphae"
+							"minecraft:warped_hyphae"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "stripped_warped_stem"
+			"id": "minecraft:stripped_warped_stem"
 		},
 		"title": {
 			"text": "Stripped Warped Stem",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"stripped_warped_stem"
+							"minecraft:stripped_warped_stem"
 						],
 						"count": {
 							"min": 1

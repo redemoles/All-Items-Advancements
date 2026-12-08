@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "compass"
+			"id": "minecraft:compass"
 		},
 		"title": {
 			"text": "Compass",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"compass"
+							"minecraft:compass"
 						],
 						"count": {
 							"min": 1

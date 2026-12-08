@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "magenta_stained_glass_pane"
+			"id": "minecraft:magenta_stained_glass_pane"
 		},
 		"title": {
 			"text": "Magenta Stained Glass Pane",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"magenta_stained_glass_pane"
+							"minecraft:magenta_stained_glass_pane"
 						],
 						"count": {
 							"min": 1

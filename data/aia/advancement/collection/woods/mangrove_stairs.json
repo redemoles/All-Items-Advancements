@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "mangrove_stairs"
+			"id": "minecraft:mangrove_stairs"
 		},
 		"title": {
 			"text": "Mangrove Stairs",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"mangrove_stairs"
+							"minecraft:mangrove_stairs"
 						],
 						"count": {
 							"min": 1

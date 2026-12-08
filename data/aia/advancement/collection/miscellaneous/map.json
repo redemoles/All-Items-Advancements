@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "map"
+			"id": "minecraft:map"
 		},
 		"title": {
 			"text": "Map",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"map"
+							"minecraft:map"
 						],
 						"count": {
 							"min": 1

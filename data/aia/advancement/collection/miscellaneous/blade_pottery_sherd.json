@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "blade_pottery_sherd"
+			"id": "minecraft:blade_pottery_sherd"
 		},
 		"title": {
 			"text": "Blade Pottery Sherd",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"blade_pottery_sherd"
+							"minecraft:blade_pottery_sherd"
 						],
 						"count": {
 							"min": 1

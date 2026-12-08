@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "sand"
+			"id": "minecraft:sand"
 		},
 		"title": {
 			"text": "Sand",
@@ -17,7 +17,7 @@
 		"hidden": false
 	},
 	"criteria": {
-		"sandstone": {
+		"chiseled_red_sandstone": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -26,14 +26,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/sandstone": true
+								"aia:collection/building/chiseled_red_sandstone": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"sandstone_slab": {
+		"chiseled_sandstone": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -42,14 +42,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/sandstone_slab": true
+								"aia:collection/building/chiseled_sandstone": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"sandstone_stairs": {
+		"cut_red_sandstone": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -58,14 +58,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/sandstone_stairs": true
+								"aia:collection/building/cut_red_sandstone": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"sandstone_wall": {
+		"cut_red_sandstone_slab": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -74,55 +74,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/sandstone_wall": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"smooth_sandstone": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/smooth_sandstone": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"smooth_sandstone_stairs": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/smooth_sandstone_stairs": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"smooth_sandstone_slab": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/smooth_sandstone_slab": true
+								"aia:collection/building/cut_red_sandstone_slab": true
 							}
 						}
 					}
@@ -161,7 +113,7 @@
 				}
 			}
 		},
-		"chiseled_sandstone": {
+		"red_sand": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -170,23 +122,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/chiseled_sandstone": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"sand": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/sand": true
+								"aia:collection/building/red_sand": true
 							}
 						}
 					}
@@ -257,6 +193,86 @@
 				}
 			}
 		},
+		"sand": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/sand": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sandstone": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/sandstone": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sandstone_slab": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/sandstone_slab": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sandstone_stairs": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/sandstone_stairs": true
+							}
+						}
+					}
+				}
+			}
+		},
+		"sandstone_wall": {
+			"trigger": "minecraft:location",
+			"conditions": {
+				"player": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"type_specific/player": {
+							"advancements": {
+								"aia:collection/building/sandstone_wall": true
+							}
+						}
+					}
+				}
+			}
+		},
 		"smooth_red_sandstone": {
 			"trigger": "minecraft:location",
 			"conditions": {
@@ -267,22 +283,6 @@
 						"type_specific/player": {
 							"advancements": {
 								"aia:collection/building/smooth_red_sandstone": true
-							}
-						}
-					}
-				}
-			}
-		},
-		"smooth_red_sandstone_stairs": {
-			"trigger": "minecraft:location",
-			"conditions": {
-				"player": {
-					"type": "minecraft:entity_properties",
-					"entity": "this",
-					"predicate": {
-						"type_specific/player": {
-							"advancements": {
-								"aia:collection/building/smooth_red_sandstone_stairs": true
 							}
 						}
 					}
@@ -305,7 +305,7 @@
 				}
 			}
 		},
-		"cut_red_sandstone": {
+		"smooth_red_sandstone_stairs": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -314,14 +314,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/cut_red_sandstone": true
+								"aia:collection/building/smooth_red_sandstone_stairs": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"cut_red_sandstone_slab": {
+		"smooth_sandstone": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -330,14 +330,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/cut_red_sandstone_slab": true
+								"aia:collection/building/smooth_sandstone": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"chiseled_red_sandstone": {
+		"smooth_sandstone_slab": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -346,14 +346,14 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/chiseled_red_sandstone": true
+								"aia:collection/building/smooth_sandstone_slab": true
 							}
 						}
 					}
 				}
 			}
 		},
-		"red_sand": {
+		"smooth_sandstone_stairs": {
 			"trigger": "minecraft:location",
 			"conditions": {
 				"player": {
@@ -362,7 +362,7 @@
 					"predicate": {
 						"type_specific/player": {
 							"advancements": {
-								"aia:collection/building/red_sand": true
+								"aia:collection/building/smooth_sandstone_stairs": true
 							}
 						}
 					}

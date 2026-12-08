@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "smooth_sandstone_stairs"
+			"id": "minecraft:smooth_sandstone_stairs"
 		},
 		"title": {
 			"text": "Smooth Sandstone Stairs",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"smooth_sandstone_stairs"
+							"minecraft:smooth_sandstone_stairs"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "rabbit_hide"
+			"id": "minecraft:rabbit_hide"
 		},
 		"title": {
 			"text": "Rabbit Hide",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"rabbit_hide"
+							"minecraft:rabbit_hide"
 						],
 						"count": {
 							"min": 1

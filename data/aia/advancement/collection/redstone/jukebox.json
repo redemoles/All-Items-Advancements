@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "jukebox"
+			"id": "minecraft:jukebox"
 		},
 		"title": {
 			"text": "Jukebox",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"jukebox"
+							"minecraft:jukebox"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "sticky_piston"
+			"id": "minecraft:sticky_piston"
 		},
 		"title": {
 			"text": "Sticky Piston",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"sticky_piston"
+							"minecraft:sticky_piston"
 						],
 						"count": {
 							"min": 1

@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "echo_shard"
+			"id": "minecraft:echo_shard"
 		},
 		"title": {
 			"text": "Echo Shard",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"echo_shard"
+							"minecraft:echo_shard"
 						],
 						"count": {
 							"min": 1
@@ -33,7 +33,7 @@
 			}
 		}
 	},
-	"parent": "aia:collection/miscellaneous/heavy_core",
+	"parent": "aia:collection/miscellaneous/experience_bottle",
 	"rewards": {
 		"function": "aia:advancement/item/echo_shard"
 	}

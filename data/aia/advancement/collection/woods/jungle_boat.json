@@ -1,7 +1,7 @@
 {
 	"display": {
 		"icon": {
-			"id": "jungle_boat"
+			"id": "minecraft:jungle_boat"
 		},
 		"title": {
 			"text": "Jungle Boat",
@@ -23,7 +23,7 @@
 				"items": [
 					{
 						"items": [
-							"jungle_boat"
+							"minecraft:jungle_boat"
 						],
 						"count": {
 							"min": 1
