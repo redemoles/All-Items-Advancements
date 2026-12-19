@@ -1,4 +1,3 @@
-
 # ──────────────────────────────────────────────────────────────────────────────
 #  RÈGLES GÉNÉRALES
 # ──────────────────────────────────────────────────────────────────────────────
@@ -9,6 +8,8 @@
 #  - La collection des collections est le dossier "aia". Ses fichiers sont numérotés : 02_woods, 03_tools...
 #  - Une collection divisée en plusieurs numéros (colored_blocks_1, colored_blocks_2) est aussi une collection (colored_blocks) qui rassemble tous ses numéros
 #    Toute catégorie dont l'id se termine par _1, _2, _3... est concernée : colored_blocks aujourd'hui, les autres si elles sont divisées un jour
+#  - Dans la liste des items, collection_name n'est écrit que dans les lignes type="root". Les autres lignes (items, lignes, défis...) n'en ont pas : elles prennent le collection_name du root qui a le même collection_id
+#  - La version du jeu est écrite une seule fois, dans la liste des items : game_version = dict(version="26.3"). À chaque lancement, le générateur la reprend dans pack.mcmeta et dans aia:function/text/load.mcfunction (voir la section 9)
 
 # ──────────────────────────────────────────────────────────────────────────────
 #  VARIABLES
@@ -19,11 +20,12 @@
 #  {criteria_scoreboard_1}                         quantité minimale du critère "requirement"
 #  {icon_components}  {item_components}            components de l'icône et de l'item (voir les modèles d'item)
 #  {enchantment_name}  {enchantment_level}         enchantement et niveau (collection Enchantment)
-#  {collection_id}  {collection_name}              id et nom de la collection (un numéro : colored_blocks_1)
+#  {collection_id}  {collection_name}              id et nom de la collection (un numéro : colored_blocks_1) ; le nom est celui du _root (voir règles ci-dessus)
 #  {collection_group}                              id de la collection sans son numéro (colored_blocks pour colored_blocks_1 et colored_blocks_2), pour le fichier aia/{number}_{collection_group} ; égal à {collection_id} si la collection n'est pas divisée
 #  {collection_count}                              nombre d'items d'une collection
 #  {icon_id}  {title}  {background}  {root_id}     icône, titre, fond et id des challenges et des _root
 #  {item_criteria}                                 liste des critères, un par item (ou par advancement) requis
+#  {game_version}                                  version du jeu, écrite dans la liste (game_version = dict(version=...))
 
 # ──────────────────────────────────────────────────────────────────────────────
 #  SOMMAIRE
@@ -35,6 +37,7 @@
 #  5. RECONNEXION - adv_check          aia:function/advancement/login/adv_check
 #  6. RECONNEXION - adv_bypass_check   aia:function/advancement/login/adv_bypass_check
 #  7. SCOREBOARD - add                 aia:function/advancement/scoreboard/add
+#  9. VERSION DU JEU                   pack.mcmeta et aia:function/text/load.mcfunction (fichiers existants, non générés)
 
 
 ################################################################################
@@ -644,4 +647,15 @@ return fail
 ## ── 8.2  Collection : retrait des advancements des collections ──
 r"""
 advancement revoke @s from aia:collection/{root_id}_{collection_id}
+"""
+
+################################################################################
+###  9. VERSION DU JEU
+###      pack.mcmeta et aia:function/text/load.mcfunction
+###      NOTE : ces 2 fichiers ne sont pas générés, ils existent déjà : le générateur n'y modifie que la version du jeu, et seulement si elle est différente
+################################################################################
+
+## ── 9.1  Version du jeu ──────────────────────────────────────────────────────
+r"""
+{"text":"MC {game_version}","color":"#3FE7FF"}
 """

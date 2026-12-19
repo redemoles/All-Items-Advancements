@@ -408,6 +408,7 @@ def save(path, content):
 
 # Read every line of data of aia_items_list.py (key -> data), in the order of the list.
 # The file is read as text and not imported: with an import, a variable name used twice in the list (an item and the icon of a collection, for example) keeps only the last line.
+game_version = None  # version of Minecraft written in the list ("game_version = dict(version=...)"), which has no "type"
 entries = {}
 variable_names = {}  # key of entries -> variable name in the list (the key differs from it only when the name is used several times)
 with open(items_list_path, encoding="utf-8") as items_list_file:
@@ -419,6 +420,9 @@ for node in items_list_tree.body:
 	if not (isinstance(call, ast.Call) and isinstance(call.func, ast.Name) and call.func.id == "dict" and not call.args and all(keyword.arg for keyword in call.keywords)):
 		continue
 	data = {keyword.arg: ast.literal_eval(keyword.value) for keyword in call.keywords}
+	if node.targets[0].id == "game_version":
+		game_version = str(data["version"])
+		continue
 	if not isinstance(data.get("type"), str):
 		continue
 	variable_name = node.targets[0].id
@@ -430,6 +434,14 @@ for node in items_list_tree.body:
 		print(f"Note: the name '{variable_name}' is used {number} times in aia_items_list.py (line {node.lineno}), every line is kept.")
 	entries[key] = data
 	variable_names[key] = variable_name
+
+# The name of a collection is written only in its root: every other line without "collection_name" takes the one of the root that has the same "collection_id"
+root_names = {data["collection_id"]: data["collection_name"] for data in entries.values() if data["type"] == "root"}
+for name, data in entries.items():
+	if "collection_name" not in data:
+		if data.get("collection_id") not in root_names:
+			raise SystemExit(f"ERROR: the line '{variable_names[name]}' of aia_items_list.py has no collection_name and no root has its collection_id ({data.get('collection_id')!r})")
+		data["collection_name"] = root_names[data["collection_id"]]
 position = {name: index for index, name in enumerate(entries)}
 
 # Collection of the collections: the one of "_root_01". The other collections are numbered by their root (_root_02, _root_03...)
@@ -826,5 +838,25 @@ if write_generated:
 		os.makedirs(os.path.dirname(os.path.join("generated", path)), exist_ok=True)
 		with open(os.path.join("generated", path), "w", encoding="utf-8", newline="\n") as file:
 			file.write(content)
+
+# Game version: the version of Minecraft written as "MC 26.3" in pack.mcmeta and in aia:text/load.mcfunction is replaced only when it differs from the "game_version" of the list (the other numbers of these files, like the version of the datapack, are not modified)
+game_version_files = [
+	os.path.normpath(os.path.join(output_folder, "..", "..", "pack.mcmeta")),
+	os.path.normpath(os.path.join(output_folder, "function", "text", "load.mcfunction")),
+]
+if game_version is not None:
+	for path in game_version_files:
+		if not os.path.isfile(path):
+			print(f"WARNING: {path} was not found, the game version is not written in it")
+			continue
+		with open(path, encoding="utf-8", newline="") as file:
+			content = file.read()
+		new_content, count = re.subn(r'("text"\s*:\s*"MC )[^"]*(")', lambda match: match.group(1) + game_version + match.group(2), content)
+		if count == 0:
+			print(f"WARNING: no text \"MC ...\" was found in {path}, the game version is not written in it")
+		elif new_content != content:
+			with open(path, "w", encoding="utf-8", newline="") as file:
+				file.write(new_content)
+			print(f"Game version {game_version} written in {path}")
 
 print("Done.")

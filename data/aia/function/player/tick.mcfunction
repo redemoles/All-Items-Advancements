@@ -7,7 +7,10 @@
 # @description		Fonction tick pour joueurs
 #
 
-## Vision Nocturne permanent
+## Trigger
+# Réinitialisation de la partie
+execute if score @s aia.admin.reset_game matches 1 run function aia:admin/reset_game
+# Vision Nocturne permanent
 execute if score @s aia.night_vision matches 1 run function aia:player/trigger/night_vision
 execute if entity @s[tag=aia.night_vision] run effect give @s minecraft:night_vision infinite 0 true
 

@@ -1,5 +1,5 @@
 
-#> aia:player/trigger/reset
+#> aia:player/trigger/team_join/reset
 #
 # @within			 aia:player/reset_effect
 #

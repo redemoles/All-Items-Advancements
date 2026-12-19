@@ -1,5 +1,5 @@
 
-#> aia:player/trigger/enable
+#> aia:player/trigger/team_join/enable
 #
 # @within			 aia:player/pre_game
 #

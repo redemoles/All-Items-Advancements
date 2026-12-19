@@ -10,4 +10,4 @@
 gamemode adventure @s
 effect give @s minecraft:saturation infinite 0 true
 
-function aia:player/trigger/enable
+function aia:player/trigger/team_join/enable
